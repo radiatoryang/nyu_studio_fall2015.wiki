@@ -1,5 +1,7 @@
 CLASS SLACK: We will use this INSTEAD OF E-MAIL for all class communications https://nyugamedevfall2015.slack.com/ (sign-up with your NYU.EDU e-mail)
 
+UNITY WEB PLAYER does NOT WORK IN CHROME. Download a second browser for this class. I recommend Firefox.
+
 RESOURCES:
 - [10PRINT PDF](http://10print.org/) 
 - [Unity Cheat Sheet](http://radiatoryang.github.io/unity-cheat-sheet/)
