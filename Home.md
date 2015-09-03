@@ -33,7 +33,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 - a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
 - accompanying school-appropriate music (http://docs.unity3d.com/Manual/class-AudioSource.html)
-- a Unity terrain with 3+ different texture types (http://docs.unity3d.com/Manual/script-Terrain.html) and 1+ grass and 1+ trees
+- a Unity terrain with 3+ different texture types (http://docs.unity3d.com/Manual/script-Terrain.html) and 1+ grass and 1+ trees... make sure you go to ASSETS > IMPORT PACKAGE > ENVIRONMENT to get grass and tree assets
 - add fog, look in the "Lighting" tab (http://docs.unity3d.com/Manual/GlobalIllumination.html)
 - use the default STATIC NON-INTERACTIVE CAMERA!... DO NOT use any Unity sample character or vehicle controllers or I will give you an F for this assignment
 - post a link to a working Unity web player, hosted on a web server, use Itch.io if you don't have a server
