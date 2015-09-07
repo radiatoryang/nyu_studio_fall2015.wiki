@@ -50,3 +50,5 @@ Michael Perez - http://duhmichael.itch.io/poetic-landscape-sun-hands
 Brandon Saunders - http://bas511.itch.io/hw1
 
 Nick Zheng - http://nzheng.itch.io/hw1
+
+Fay Koh - http://faykoh.itch.io/poetic-landscape
