@@ -52,3 +52,5 @@ Brandon Saunders - http://bas511.itch.io/hw1
 Nick Zheng - http://nzheng.itch.io/hw1
 
 Fay Koh - http://faykoh.itch.io/poetic-landscape
+
+Lucy Ungaro - http://lucyu.itch.io/poetic-landscape
