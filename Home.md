@@ -62,3 +62,5 @@ Jenny Jiao Hsia - http://q_dork.itch.io/homework-1-poetic-landscape
 Aaron Keeh - http://aaronconpollo.itch.io/poetic-landscape
 
 Abhinav Havaldar - http://havaldar.github.io
+
+Mila Mikhitarova - http://lm2745.itch.io/poetic-landscape-week-01
