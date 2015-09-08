@@ -54,3 +54,5 @@ Nick Zheng - http://nzheng.itch.io/hw1
 Fay Koh - http://faykoh.itch.io/poetic-landscape
 
 Lucy Ungaro - http://lucyu.itch.io/poetic-landscape
+
+Jenny Jiao Hsia - http://q_dork.itch.io/homework-1-poetic-landscape
