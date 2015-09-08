@@ -29,6 +29,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### WEEK 1
 
+### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-1,-due-SEPT-8
+
 ### HOMEWORK: "poetic landscape" (due on TUESDAY 9/8) must include:
 
 - a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
