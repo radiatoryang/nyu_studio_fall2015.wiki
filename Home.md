@@ -72,3 +72,5 @@ Andy Liu - http://azcryte.itch.io/hw01
 Matthew Pon - http://tuna.itch.io/assignment-01
 
 Aran Atsuo- http://xexexe.itch.io/landscape
+
+Léa Talbot - http://leatalbot.itch.io/poetic-landscape
