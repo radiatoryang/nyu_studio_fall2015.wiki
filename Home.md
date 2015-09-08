@@ -60,3 +60,5 @@ Lucy Ungaro - http://lucyu.itch.io/poetic-landscape
 Jenny Jiao Hsia - http://q_dork.itch.io/homework-1-poetic-landscape
 
 Aaron Keeh - http://aaronconpollo.itch.io/poetic-landscape
+
+Abhinav Havaldar - http://havaldar.github.io
