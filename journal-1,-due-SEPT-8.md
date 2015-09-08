@@ -62,3 +62,11 @@ To me game development is the bridge between game design and an actual game. For
 
 Game development seems the same to me as something like movie development, or theater development. All these important but different roles necessary being played to further the progress of the product (be it game, movie, or whatever). To be a developer one would have to either fill one of those necessary roles, or know about all of them to direct them. It could take either really precise skill in one area, such as programming, or a broad knowledge of all the interconnecting pieces that go together to make a game. Hard? Yes. Rewarding? We’ll see. I’m not sure what the difference is between development and design, but it sounds like design is more macro-based control of a game whereas development is micro. Or vice-versa. 
 Sincerely, Rameen
+
+***
+
+As a programmer, it was interesting to see the differentiation between varying types of artists, from concept to much more narrow aspects such as FX and Lighting roles. But on a personal level, gameplay programming, AI programming, and combat design seem most enticing. On the flip side, localization appears to be a specific kind of nightmare because of how awfully I flounder in other languages.
+
+Game development takes some form of interaction between the player and the game, and breaks it down into all these considerations on how this interaction should go about. These considerations: about how it should look; the context it happens in; how the player can act and how the game responds; all take differing creative skills (programming, modeling, sound creation). In addition, a varying array of communicative and management skills allow these creative skills to interplay and come together. Because it’s quite difficult to possess and be proficient in all of these disciplines and skillsets, game development is particularly difficult, especially so for a single person.
+
+Design is planning how the thing will work. Development is making the thing and watching all of your plans go awry. (Matthew Pon)
