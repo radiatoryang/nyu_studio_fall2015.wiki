@@ -29,7 +29,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### WEEK 2
 
-### JOURNAL: 
+### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-2,-due-SEPT-15
 
 ### DEVELOP: "text adventure lab" due on 9/15
 - follow the lab instructions, replace the text descriptions with your own
@@ -40,7 +40,6 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 PASTE LINKS TO TEXT ADVENTURE WEB PLAYERS BELOW HERE
 ***
 
-  
 
      
       
