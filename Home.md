@@ -32,6 +32,9 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ### JOURNAL: 
 
 ### DEVELOP: "text adventure lab" due on 9/15
+- follow the lab instructions, replace the text descriptions with your own
+- at the end of the lab, you'll be asked to mod it; add at least 1 more gate and 2 more rooms
+- example from last semester: http://dekay.itch.io/textadventure
 
 ***
 PASTE LINKS TO TEXT ADVENTURE WEB PLAYERS BELOW HERE
