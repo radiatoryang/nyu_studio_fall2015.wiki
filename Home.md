@@ -27,6 +27,22 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+### WEEK 2
+
+### JOURNAL: 
+
+### DEVELOP: "text adventure lab" due on 9/15
+
+***
+PASTE LINKS TO TEXT ADVENTURE WEB PLAYERS BELOW HERE
+***
+
+  
+
+     
+      
+       
+
 ### WEEK 1
 
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-1,-due-SEPT-8
