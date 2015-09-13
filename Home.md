@@ -42,7 +42,7 @@ PASTE LINKS TO TEXT ADVENTURE WEB PLAYERS BELOW HERE
 
 Kong Huang - http://konghuang.co/gamedev/week02hw/Builds.html
 
-     
+Andy Liu - http://azcryte.itch.io/hw02
       
        
 
