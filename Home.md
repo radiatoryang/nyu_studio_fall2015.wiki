@@ -40,6 +40,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 PASTE LINKS TO TEXT ADVENTURE WEB PLAYERS BELOW HERE
 ***
 
+Kong Huang - http://konghuang.co/gamedev/week02hw/Builds.html
 
      
       
