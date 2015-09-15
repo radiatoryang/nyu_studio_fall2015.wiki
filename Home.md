@@ -48,7 +48,9 @@ Fay Koh - http://faykoh.itch.io/text-adventure
 
 Nick Zheng - http://nzheng.itch.io/text-adventure
 
-Matthew Pon - http://tuna.itch.io/late-to-work      
+Matthew Pon - http://tuna.itch.io/late-to-work    
+
+Michael Perez - http://duhmichael.itch.io/text-adventure-dark-dream  
        
 
 ### WEEK 1
