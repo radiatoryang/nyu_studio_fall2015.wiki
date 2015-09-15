@@ -58,4 +58,4 @@ Without knowing the program beforehand it took me a while to understand its effe
 
 Platform studies focuses on the origins and design of hardware and how they relate to their concrete usage, while software studies has an interest in the conception of code in relation to larger cultural phenomena. Platform studies and software studies are both relevant to game development, since digital games rely on complex hardware that change from one studio or one year to the next, and are one of the most influential cultural media in the world at this point in history. (Léa Talbot)
 
-**
+***
