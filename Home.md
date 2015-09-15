@@ -61,6 +61,8 @@ Brandon Saunders - http://bas511.itch.io/hw2
 Rameen Shafiee - http://neemar.itch.io/textadventureproject
 
 Rafael Mota - http://photonmoton.itch.io/txtadv?secret=Ao3U3E67bfsCcmHRQERyV040Ek
+
+Samir Mohamed - http://igotdembombs.com/GameDevStudio/hw2/hw2.html
        
 
 ### WEEK 1
