@@ -58,7 +58,7 @@ Jenny Jiao Hsia - http://q_dork.itch.io/homework-2-text-adventure
 
 Brandon Saunders - http://bas511.itch.io/hw2
 
-Rameen Shafiee - file:///Users/rameenshafiee/Desktop/TextAdventure1/TextAdventFinal/TextAdventFinal.html
+Rameen Shafiee - http://neemar.itch.io/textadventureproject
        
 
 ### WEEK 1
