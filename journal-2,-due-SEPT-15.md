@@ -67,3 +67,11 @@ Platform studies focuses on a platform goes from code to output. Software studie
 
 
 ***
+
+The “10” in the 10 PRINT code refers to the starting line number in BASIC. It’s there because numbering lines in increments of 10 allowed for additional lines to be inserted more easily. Back then, these line numbers provided a convenient way to get back to an earlier part of the program especially without access to a scrolling full-screen editor. Today, we have access to much more robust editors that allow us to add and keep track of new lines easily. 
+
+When the program runs, the characters appear one at a time, left to right, and then top to bottom. The random function returns a (more or less) random number, one which is between 0 and 1 which is then added to the value 205.5. Since CHR$ requires an integer result, if more than 0.5 and less than 1 is added to 205.5, the integer result will be 206. This means the character printed will either be the one corresponding to 205 or the one corresponding to 206: \ or /. The program will continue to print one of these two characters and generate a maze-like pattern until it is interrupted. 
+
+While software studies can include the reading of code, it generally emphasizes the investigation of processes, focusing on function, form, and cultural context at a higher level of abstraction than any particular code. Platform studies, on the other hand, focuses on the lower computational levels, the platforms (hardware systems, operating system, virtual machines) on which the code runs. This is totally relevant to game development since we need to be aware of the capabilities and limitations of the platforms we’re designing for. (Jenny Jiao Hsia) 
+
+*** 
