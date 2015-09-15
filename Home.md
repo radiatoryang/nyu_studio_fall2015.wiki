@@ -67,7 +67,8 @@ Samir Mohamed - http://igotdembombs.com/GameDevStudio/hw2/hw2.html
 Lucy Ungaro - http://lucyu.itch.io/text-luv-adventure
 
 Léa Talbot - http://leatalbot.itch.io/text-adventure?secret=UkK36zO6WeHKyskPRrrxjIQHj0
-       
+  
+Madeline Falacci - http://flan.itch.io/librarianadventure
 
 ### WEEK 1
 
