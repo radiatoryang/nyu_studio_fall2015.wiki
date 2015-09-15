@@ -7,6 +7,11 @@
 ***
 add your responses below
 ***
+The “10” in the beginning of the code is the line number. Programmers often did line numbers in increments of 10 so they could go back and add more lines if need be, without having to shift all of the line numbers to match. We don’t use this anymore because line numbers are no longer a “language construct”—we don’t need them. Now we attach labels to target lines instead.
+This program starts at line 10 and prints out a pattern specified by the number that is a result of 205.5 added to a random number between 0 and 1. The result will be either 205 or 206. The code is then sent back to line 10 and repeats again, infinitely, until it is interrupted. 
+Software studies is related to more high level processes in computer programming, while platform studies is focused on platforms and hardware. I think both are relevant to game development. Software studies because cultural contexts of code, processes, and functions are all important in writing code for a game—no one wants to “reinvent” a method for a common practice in game programming when there’s already an accepted way to do so. The way I see it is game programmers have to always be updated on the most efficient ways to code certain generic processes for video games, the ones that are found in almost every game. Otherwise they would fall behind and their games’ code would be less efficient. Platform studies are important, too, because game developers have to account for the different platforms their games will be available on. (Lucy Ungaro)
+
+
 
 The 10 is the line number. Back then the numbers started from ten and increment in 10s because it allows developers to easily add more code between the lines later in development. Nowadays, we don't use similar coding practices because modern IDEs and editors let us add new lines and keep track of everything easily. The 10 PRINT code prints either a backslash or a forward slash randomly with each run. The random function generates a random number between 0 and 1 to add to the float 205.5, which is then converted by BASIC to an integer since CHR$ is used. Any number between 205 and 206 gets converted to 205, corresponding to the forward slash character, and any number greater than 206 gets converted to 206, corresponding to the back slash character.
 
