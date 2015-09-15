@@ -59,3 +59,11 @@ Without knowing the program beforehand it took me a while to understand its effe
 Platform studies focuses on the origins and design of hardware and how they relate to their concrete usage, while software studies has an interest in the conception of code in relation to larger cultural phenomena. Platform studies and software studies are both relevant to game development, since digital games rely on complex hardware that change from one studio or one year to the next, and are one of the most influential cultural media in the world at this point in history. (Léa Talbot)
 
 ***
+10 is a line number. Line numbers are convenient for console applications which do not have the ability to scroll up. They are no longer necessary. It also doesn’t make sense for object oriented programming languages.
+
+The code randomly choose a number between 0 and 1, adds it to 205.5, interprets the number as a character, and prints the character right next to the previously printed character (or on the next line if it runs out of space). It then repeats. 205.5 is used so that there is an equal chance of being truncated to 205 or 206 when a random number from 0-1 is added to it. 205 and 206 are interpreted as a forwardslash and backlsash respectively.
+
+Platform studies focuses on a platform goes from code to output. Software studies focuses on why code is the way it is. Software studies can help be a better team player I suppose, to make sure your code is uniform. Platform studies is helpful for having a game run efficiently on a given platform and for fixing platform specific bugs. (Samir Mohamed)
+
+
+***
