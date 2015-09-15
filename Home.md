@@ -53,6 +53,8 @@ Matthew Pon - http://tuna.itch.io/late-to-work
 Michael Perez - http://duhmichael.itch.io/text-adventure-dark-dream  
 
 Jenny Jiao Hsia - http://q_dork.itch.io/homework-2-text-adventure
+
+Brandon Saunders - http://bas511.itch.io/hw2
        
 
 ### WEEK 1
