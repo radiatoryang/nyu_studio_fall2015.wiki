@@ -66,7 +66,7 @@ Rafael Mota - http://photonmoton.itch.io/txtadv?secret=Ao3U3E67bfsCcmHRQERyV040E
 
 Samir Mohamed - http://igotdembombs.com/GameDevStudio/hw2/hw2.html
 
-Lucy Ungaro - http://lucyu.itch.io/text-luv-adventure
+Lucy Ungaro - http://lucyu.itch.io/text-luv-adventure?secret=zvIns4QwWwygph7eUJCcw2qVE
 
 Léa Talbot - http://leatalbot.itch.io/text-adventure?secret=UkK36zO6WeHKyskPRrrxjIQHj0
   
