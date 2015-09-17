@@ -90,6 +90,8 @@ Léa Talbot - http://leatalbot.itch.io/text-adventure?secret=UkK36zO6WeHKyskPRrr
   
 Madeline Falacci - http://flan.itch.io/librarianadventure
 
+Aran Atsuo - http://xexexe.itch.io/textadv
+
 ### WEEK 1
 
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-1,-due-SEPT-8
