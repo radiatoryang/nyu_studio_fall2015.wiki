@@ -35,7 +35,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - do the code worksheet #4/#5, we will go over it next week
 - start and finish the Treasure Hunt lab dev assignment
 
-### journal 3: 
+### journal 3: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-3,-due-Sept-22
 
 ***
 LINK TO TREASURE HUNT WEBPLAYERS + GITHUB REPOS BELOW
