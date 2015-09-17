@@ -27,6 +27,24 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+### WEEK 3
+
+### design / develop / code:
+- download sourcetree, initialize your github repo before the end of class... **from now on, you must also link to your homework project's github repo in the github wiki**
+- do the vector math worksheet, we will correct it ~20 minutes before the end of class
+- do the code worksheet #4/#5, we will go over it next week
+- start and finish the Treasure Hunt lab dev assignment
+
+### journal 3: 
+
+***
+LINK TO TREASURE HUNT WEBPLAYERS + GITHUB REPOS BELOW
+***
+
+       
+      
+          
+
 ### WEEK 2
 
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-2,-due-SEPT-15
