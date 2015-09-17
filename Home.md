@@ -19,9 +19,9 @@ TO TURN IN UNITY HOMEWORK:
 - make sure your web player links to the HTML at a publicly-accessible location!!
 - if you have problems with your web player URL, try deleting the S on HTTPS... also make sure you're connected to the internet
      
-for example:
-- Robert Yang
-- web player: https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
+Maya notes:
+- FOR EVERY NEW SCENE, turn on "Backface Culling" (in the Maya camera pane's menu bar under "Shading")
+- BEFORE GOING BACK INTO UNITY FROM MAYA, "Edit > Delete by Type > History" and "Modify > Freeze Transforms" to minimize glitches and bugs
 
 ***
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
