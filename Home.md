@@ -40,9 +40,10 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 LINK TO TREASURE HUNT WEBPLAYERS + GITHUB REPOS BELOW
 ***
-
+Kong Huang:
+http://konghuang.co/gamedev/week03hw/Builds.html
+https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week03
        
-      
           
 
 ### WEEK 2
