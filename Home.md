@@ -43,6 +43,10 @@ LINK TO TREASURE HUNT WEBPLAYERS + GITHUB REPOS BELOW
 Kong Huang:
 http://konghuang.co/gamedev/week03hw/Builds.html
 https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week03
+
+Mila Mikhitarova: 
+http://lm2745.itch.io/sunken-treasure
+https://github.com/lm2745/TreasureHunt
        
           
 
