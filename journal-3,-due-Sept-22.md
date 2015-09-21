@@ -37,3 +37,10 @@ The author argues that the variant in figure 15.5 is not as good as the original
 The sound section shows that it is much easier for Commodore 64 to deal with graphics than with sound, since the tones can't be easily accessed like the graphical characters. This can be seen in the code, since it takes six lines of code as opposed to one. (Kong Huang)
 
 ***
+
+The limitations of the Commodore 64 emulators are mostly because of the difference in hardware. Modern keyboards don't have the same layout or keys as the Commodore keyboards did, so input is not as intuitive. Also, the displays of modern screens are much sharper, and they create slightly different images from the ones that displayed on the screens the Commodore 64 would have been used with. However, it is much easier to save and transport information on a modern system. 
+
+The variant shown in figure 15.5 is a less elegant version of 10PRINT. Rather than diagonals, it uses lines on one of four sides of a box to create the walls of the maze. However, the input in the Commodore 64 to create that is much more complicated than the original 10PRINT, and makes for a less elegant line of code. Also, the output is not as evenly textured, as lines sometimes double up, and is not as visually pleasing. 
+
+The random sounds section brings up a program that was used to play tones of sound on the Commodore 64. The program uses similar commands to invoke randomness as 10PRINT does, however, because it is dealing with audio it takes a much more involved and complicated code. The Commodore 64 was designed to handle visuals primarily, so random sounds shows how much more effort is required to work with audio, and how much less elegant the code has to become to do so.
+(Madeline Falacci)
