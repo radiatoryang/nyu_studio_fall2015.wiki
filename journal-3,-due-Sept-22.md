@@ -44,3 +44,14 @@ The variant shown in figure 15.5 is a less elegant version of 10PRINT. Rather th
 
 The random sounds section brings up a program that was used to play tones of sound on the Commodore 64. The program uses similar commands to invoke randomness as 10PRINT does, however, because it is dealing with audio it takes a much more involved and complicated code. The Commodore 64 was designed to handle visuals primarily, so random sounds shows how much more effort is required to work with audio, and how much less elegant the code has to become to do so.
 (Madeline Falacci)
+
+***
+
+Compared to an actual Commodore 64, a modern PC running an emulator doesn't have Commodore 64 characters printed on the keyboard. Pixels drawn by the emulator appear overly crisp and an emulator allows the user to save states more easily. And because these limitations are rooted in the corresponding hardware, there are differences in experience that will be impossible to bridge, even if the software still acts the same.
+
+The "Four Walls" variant of 10PRINT in figure 15.5 comes off as a step backwards because of the significant degradation of code "elegance" which additionally results in a subjectively uglier output. The combination of unnecessary complexity to the code and likewise unnecessary complexity reflected in the output is off-putting compared to the clean elegance of the original 10PRINT.
+
+The take-away is that while emulation may be able to replicate some of the purpose, it is the marriage of software and hardware, designed to perform particular tasks, that represents the simplest and truest experience.
+
+(Matthew Pon)
+
