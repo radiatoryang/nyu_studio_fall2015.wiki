@@ -11,3 +11,13 @@ ADD YOUR JOURNALS BELOW HERE
 ***
 
 The Commodore 64 emulator does not give the experience of an actual machine. The difference is based on the hardware. Keyboards lack the graphics characters that the Commodore 64 machines have.  The pixels on an emulator are also much better. The 10PRINT variant in figure 15.5 is worse because the characters that create the four walls can be printed up against each other rather than being placed adjacent. The lack of an offset for the values results in a non-uniform and messy maze. The "Random Sounds" section demonstrates, albeit possible, how much more complex it is for the Commodore 64 to produce musical sounds than it is to generate graphics. (Nick Zheng)
+
+***
+
+The obvious major difference between the Commodore 64 and its emulator is the hardware. In both cases the user interacts with completely different interfaces: for one, the evolution of screen resolution makes that pixels look much crisper on modern computers, which means that the experience cannot be quite replicated visually. Tactilely we encounter the same problem: the keyboard layout is different, in addition to being difficult to remap on contemporary machines. I assume that the software has some limitations too: since it is not an official emulator, the fans who have put it together could only replicate the experience so much with what they had.
+
+The 15.5 variant is definitely a worse version of 10PRINT: it is both inelegant visually (the characters put next to each other create different levels of thickness which result in a messier and less easily readable layout) and code-wise (the corresponding ASCII numbers are not consecutive in the table, which means that the simple equation of the original 10PRINT has to be much more complex.)
+
+Finally, the “random sound” section examines the juxtaposition of the concept of 10PRINT from image to sound (with the Commodore playing different tones randomly one after the other.) However it proves definitely more difficult as the C64 is more compatible with visual display; there are no built-in indexes for sound like the ASCII for characters. Moreover, to produce the desired outcome, the code needs many more lines of code and several POKE commands, which sacrifices the simplicity of the 10PRINT version. (Léa Talbot)
+
+***
