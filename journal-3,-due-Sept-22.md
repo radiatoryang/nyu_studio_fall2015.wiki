@@ -27,3 +27,13 @@ The limitations that a Commodore 64 emulator has are are based in hardware. Comp
 The 10PRINT variant in figure 15.5. is a worse version of 10PRINT because of how blocky and pixelated it appears. It doesn’t look as neat or aesthetically pleasing as the original. Like the book says, it “lacks simplicity and elegance,” especially because of the way that the blocks fit together. Sometimes, they get “stuck” together to form one giant block that is ugly and out of place.
 
 The point of the “random sound” section at the end of the chapter is to explain why the Commodore 64 works better as a machine that displays graphical images rather than one that emits musical sounds. The use of the POKE command, that is required by the sound chip, invokes a complicated process of generating values that are not stored, but are still necessary in order to generate randomized tones. (Fay Koh)
+
+***
+
+One of the differences between the emulator and the actual computer is that today's modern keyboards are different in comparison to the Commodore 64 ones. In addition, today's screens are much better compared to screens from back then, which creates a different image than what you would see on the LED display of the Commodore 64. As such, much of the differences are based on hardware as opposed to software.
+
+The author argues that the variant in figure 15.5 is not as good as the original because it lacks elegance and simplicity. I personally think that both styles have their uses, and neither is really better than the other. While the original is seems to be more elegant as in a direct visual comparison, it might serve better uses to the programmer if a more irregular, glitchy, and maze-like visual style is desired.
+
+The sound section shows that it is much easier for Commodore 64 to deal with graphics than with sound, since the tones can't be easily accessed like the graphical characters. This can be seen in the code, since it takes six lines of code as opposed to one. (Kong Huang)
+
+***
