@@ -21,3 +21,9 @@ The 15.5 variant is definitely a worse version of 10PRINT: it is both inelegant 
 Finally, the “random sound” section examines the juxtaposition of the concept of 10PRINT from image to sound (with the Commodore playing different tones randomly one after the other.) However it proves definitely more difficult as the C64 is more compatible with visual display; there are no built-in indexes for sound like the ASCII for characters. Moreover, to produce the desired outcome, the code needs many more lines of code and several POKE commands, which sacrifices the simplicity of the 10PRINT version. (Léa Talbot)
 
 ***
+
+The limitations that a Commodore 64 emulator has are are based in hardware. Computers today don’t have Commodore 64 graphics characters printed on the keyboard and pixels on computer screens today are “overly crisp.” The most popular emulators are also not authorized or official products unless they are actual products of Commodore. Overall, though, the text seems to support emulators which can be used for teaching, reading, playing, studying, or researching, depending on which type is used.
+
+The 10PRINT variant in figure 15.5. is a worse version of 10PRINT because of how blocky and pixelated it appears. It doesn’t look as neat or aesthetically pleasing as the original. Like the book says, it “lacks simplicity and elegance,” especially because of the way that the blocks fit together. Sometimes, they get “stuck” together to form one giant block that is ugly and out of place.
+
+The point of the “random sound” section at the end of the chapter is to explain why the Commodore 64 works better as a machine that displays graphical images rather than one that emits musical sounds. The use of the POKE command, that is required by the sound chip, invokes a complicated process of generating values that are not stored, but are still necessary in order to generate randomized tones. (Fay Koh)
