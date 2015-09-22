@@ -74,6 +74,10 @@ Léa Talbot
 http://leatalbot.itch.io/treasure-hunt?secret=7I4gFZhT5EmugKPGCPxw8b2nBuE || 
 https://github.com/LeaTalbot/Fall2015Unity
 
+Aaron Keeth
+http://aaronconpollo.itch.io/treasure-hunt
+https://github.com/aaronconpollo/treasureHunt
+
 Madeline Falacci
 http://flan.itch.io/treasurehunt2
 https://github.com/madeline-falacci/treasure-hunt-game
