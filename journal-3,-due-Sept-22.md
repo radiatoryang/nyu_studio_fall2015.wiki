@@ -107,3 +107,11 @@ Limitations of a Commodore 64 emulator compared to an actual Commodore 64 machin
 The 10PRINT variant in figure 15.5 is definitely a worse version of 10PRINT because it lacks simplicity and elegance. It is distracting and messy to look at because top, bottom, left, and right lines are printed up against each other creating variations in the thickness of the walls. 
 
 The “random sounds” section at the end of the chapter describes the audio analogue of 10PRINT which is a more complex program. It also shows how much easier it is for Commodore 64 to work on graphic, rather than musical, elements. (Jenny Jiao Hsia)
+
+***
+Many of the limitations of the Commodore 64 emulator stem from the fact that it is software and not hardware.  There are many affordances that the hardware that the emulator sits in provides.  More memory, higher definition, and different input keys.
+
+To me the 15.5 version of the code is a less elegant version of the 10print code.  Looking at it closely, however, it has just about the same number of pathways and dead ends.  So as a programmer and game designer point of view it is just as good and largely dependant on the way I want my maze to look.
+
+The random sound section probably is used to show how simple and elegant the 10 print line of code is.  It also is probably thrown in to show the capabilities and limitations of the Commodore64.  The audio program probably takes alot of memory and effort and the reason why alot of early programs did not utilize it.
+(RAFAEL MOTA)
