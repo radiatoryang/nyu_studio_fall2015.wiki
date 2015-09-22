@@ -87,4 +87,10 @@ The author seems to consider it 'worse' pretty emphatically, saying both the cod
 
 The Random Sounds section demonstates the possibility of having a 10print 'equivalent' with sound instead of characters, although it is much more complicated on the Commodore 64 as there is no musical equivalent of the PETSCII character table. (Aran Atsuo)
 
+***
 
+Limitations of a Commodore 64 emulator compared to an actual Commodore 64 machine are mostly based in hardware. The modern PC keyboard doesn’t have the Commodore 64 graphics characters printed on the keys, and mapping those keys to a modern keyboard layout is not straightforward. Also, a composite video monitor or television display attached to a Commodore 64 do not function exactly like a modern LED flat panel (the pixels drawn by the emulator are much more crisp when compared to those seen on the original display). Finally, an emulator lets the user save to the current state of memory more easily than BASIC programs which can be saved and loaded from disk on the original hardware. 
+
+The 10PRINT variant in figure 15.5 is definitely a worse version of 10PRINT because it lacks simplicity and elegance. It is distracting and messy to look at because top, bottom, left, and right lines are printed up against each other creating variations in the thickness of the walls. 
+
+The “random sounds” section at the end of the chapter describes the audio analogue of 10PRINT which is a more complex program. It also shows how much easier it is for Commodore 64 to work on graphic, rather than musical, elements. (Jenny Jiao Hsia)
