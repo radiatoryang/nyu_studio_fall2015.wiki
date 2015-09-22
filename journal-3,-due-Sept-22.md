@@ -55,3 +55,13 @@ The take-away is that while emulation may be able to replicate some of the purpo
 
 (Matthew Pon)
 
+***
+The limitations of an emulator is that it just doesn't capture the original experience of using a Commodore 64. New screens/computers have a much crisper resolution, so the visuals don't really translate well. Most of the frequently used emulators also are not official ones. The limitations are based on the hardware of the Commodore 64, and newer computers.
+
+The 10PRINT variant in 15.5 is noticeably worse in comparison to the original. Visually, it isn't very clean or readable. The text itself refers it as "...[lacking] simplicity and elegance." It appears very blocky and pixelated, more like a corrupted image (or that MissingNo. Pokemon) than an actual maze..
+
+The "random sound" section at the end of the chapter illustrates how much more difficult it was to produce sound than it was to produce graphics. There weren't any built-in indexes for sound in the Commodore 64, and many POKE commands and lines of code would be needed for sound output, which goes against the simplicity of the original 10PRINT code.
+
+(Michael Perez)
+
+***
