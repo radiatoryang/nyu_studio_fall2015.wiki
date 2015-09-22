@@ -77,3 +77,14 @@ A major point of difference between an actual Commodore 64 machine and a Commodo
 The variant in Figure 15.5 is a worse version of 10PRINT because it is less legible due to the pixelated appearance and varying levels of thickness between the characters, and less organized due to the complexity of the code, especially when compared to the simple elegance of the original.
 
 The “random sound” section at the end of the chapter examines the Commodore 64’s superiority as a visual machine that displays graphical images as opposed to one that emits musical sounds. This is because there are no built-in indexes to access sounds like the ASCII for characters, and thus is takes more lines of code for the Commodore 64 to produce sound. (Mila Mikhitarova) 
+
+***
+
+
+The limitations are mainly on the side of hardware, as in the examples the author provides of modern PC keyboards not having Commodore 64 graphic characters, and pixels likely being printed more crisply on modern LED screens than in earlier setups, thereby changing the user's experience.  There are also likely to be slight divergences in software, as it is noted that there is no official emulator released by Commodore, and as such those who program these unofficial emulators would, no matter how effective an emulation, likely be unable to replicate the exact original code.
+
+The author seems to consider it 'worse' pretty emphatically, saying both the code and resulting image lack the "simplicity and elegance" of the original 10print code, which is hard to disagree with; that being said, I personally like the image better, as the original 10print is fairly generic whereas this one looks more nightmarish and irrational, and its maze is more convoluted.
+
+The Random Sounds section demonstates the possibility of having a 10print 'equivalent' with sound instead of characters, although it is much more complicated on the Commodore 64 as there is no musical equivalent of the PETSCII character table. (Aran Atsuo)
+
+
