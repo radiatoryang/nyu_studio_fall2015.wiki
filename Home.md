@@ -82,6 +82,10 @@ Madeline Falacci
 http://flan.itch.io/treasurehunt2
 https://github.com/madeline-falacci/treasure-hunt-game
 
+Michael Perez
+http://duhmichael.itch.io/treasure-hunt
+https://github.com/duhmichael/TreasureHunty
+
 ### WEEK 2
 
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-2,-due-SEPT-15
