@@ -58,6 +58,10 @@ Brandon Saunders:
 http://bas511.itch.io/hw3
 https://github.com/bas511/OART1612/
 
+Matthew Pon:
+http://tuna.itch.io/sunken-treasure
+https://github.com/hatsuna/Game-Dev/tree/master/Assignment_03
+
 ### WEEK 2
 
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-2,-due-SEPT-15
