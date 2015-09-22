@@ -71,3 +71,9 @@ The Commodore 64 emulator and the actual machine differ mostly in hardware. Most
 Figure 15.5 shows what seems to be a clunkier, less efficient way to try to produce what 10PRINT did. Unfortunately, the extra complexity does not make the image any better, as unevenness detracts from its maze-like appearance and makes it seem distorted or corrupted.  The “random sound” section succinctly demonstrates the difference in difficulty between dealing with randomness in images and randomness with sound. (Brandon Saunders)
 
 ***
+
+A major point of difference between an actual Commodore 64 machine and a Commodore 64 emulator is based in hardware. The interface that the user interacts with varies greatly due to screen resolution (which results in crisp pixels on computers), and a different keyboard layout. 
+
+The variant in Figure 15.5 is a worse version of 10PRINT because it is less legible due to the pixelated appearance and varying levels of thickness between the characters, and less organized due to the complexity of the code, especially when compared to the simple elegance of the original.
+
+The “random sound” section at the end of the chapter examines the Commodore 64’s superiority as a visual machine that displays graphical images as opposed to one that emits musical sounds. This is because there are no built-in indexes to access sounds like the ASCII for characters, and thus is takes more lines of code for the Commodore 64 to produce sound. (Mila Mikhitarova) 
