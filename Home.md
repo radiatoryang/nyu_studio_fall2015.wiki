@@ -48,7 +48,7 @@ Mila Mikhitarova:
 http://lm2745.itch.io/sunken-treasure
 https://github.com/lm2745/TreasureHunt
        
-          
+Fay Koh: http://faykoh.itch.io/treasure-hunt || https://github.com/fayyaf/hw03_treasurehunt          
 
 ### WEEK 2
 
