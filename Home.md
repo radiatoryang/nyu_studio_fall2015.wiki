@@ -70,6 +70,10 @@ Rafael Mota
 http://photonmoton.itch.io/treasurehunt?secret=4awXS30XHabu3TNTigSCrsaFSU || 
 https://github.com/PhotonMoton/TreasureHunt
 
+Léa Talbot
+http://leatalbot.itch.io/treasure-hunt?secret=7I4gFZhT5EmugKPGCPxw8b2nBuE
+https://github.com/LeaTalbot/Fall2015Unity
+
 ### WEEK 2
 
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-2,-due-SEPT-15
