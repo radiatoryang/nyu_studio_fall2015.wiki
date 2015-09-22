@@ -55,12 +55,15 @@ The take-away is that while emulation may be able to replicate some of the purpo
 
 (Matthew Pon)
 
+***
+
 The emulator limitations are almost entirely based in hardware. The differences mentioned are the character keys not being present on the keyboard, along with the difficulty to map the keys to a normal keyboard. Further, the difference in displays and graphic capabilities of the commodore vs current computers is based in hardware. Finally, the ease of memory retrieval on the emulator vs the disks from the commodore is also based in hardware. 
 
 It might not be any better or worse to the naked eye, but the coding is less efficient in this new version, because the original 10PRINT code used two characters as opposed to the four that the new code uses, and because of this, the code cannot use the single base value/offset combo that made the original code so simple and efficient. So, from a coding perspective, I would say this version is worse.
 
 The random sound section shows how much more brutal it is to make even the simplest of notes with an algorithm using BASIC, as opposed to the elegant simplicity that is producing graphics. Just by trying to employ the same-ish algorithm to produce sound, it becomes so much more muddled. (Aaron Keeth)
 	
+
 
 ***
 The limitations of an emulator is that it just doesn't capture the original experience of using a Commodore 64. New screens/computers have a much crisper resolution, so the visuals don't really translate well. Most of the frequently used emulators also are not official ones. The limitations are based on the hardware of the Commodore 64, and newer computers.
