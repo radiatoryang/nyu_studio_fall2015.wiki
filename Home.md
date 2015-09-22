@@ -62,6 +62,10 @@ Matthew Pon:
 http://tuna.itch.io/sunken-treasure  
 https://github.com/hatsuna/Game-Dev/tree/master/Assignment_03
 
+Jenny Jiao Hsia:
+http://q_dork.itch.io/homework-3-treasure-hunt
+https://github.com/cutedork/fall_2015_team_studio
+
 ### WEEK 2
 
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-2,-due-SEPT-15
