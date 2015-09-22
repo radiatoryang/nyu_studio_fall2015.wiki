@@ -9,6 +9,9 @@
 ***
 ADD YOUR JOURNALS BELOW HERE
 ***
+The Commodore 64 emulator is software by nature. The difference between contemporary hardware and the Commodore is the actual graphics characters on the keyboard, and mapping the differences is supposed to be difficult. Furthermore the Commodore has better looking pixel display. The 15.5 10PRINT variant is considered worse because the maze becomes sloppy, inconsistent, and looks unfinished. The "random sound" section at the end tried to show diversity and complexity to the 10PRINT. Not only is it incredibly malleable and visually pleasing (I guess), it can make "music."
+
+***
 
 The Commodore 64 emulator does not give the experience of an actual machine. The difference is based on the hardware. Keyboards lack the graphics characters that the Commodore 64 machines have.  The pixels on an emulator are also much better. The 10PRINT variant in figure 15.5 is worse because the characters that create the four walls can be printed up against each other rather than being placed adjacent. The lack of an offset for the values results in a non-uniform and messy maze. The "Random Sounds" section demonstrates, albeit possible, how much more complex it is for the Commodore 64 to produce musical sounds than it is to generate graphics. (Nick Zheng)
 
