@@ -65,3 +65,9 @@ The "random sound" section at the end of the chapter illustrates how much more d
 (Michael Perez)
 
 ***
+
+The Commodore 64 emulator and the actual machine differ mostly in hardware. Most noticeably, with the clearer resolution on the emulator, the original image sort of loses what it was going for. Also, the keyboard/input devices are different so there isn’t a similar experience as far as controls go.
+
+Figure 15.5 shows what seems to be a clunkier, less efficient way to try to produce what 10PRINT did. Unfortunately, the extra complexity does not make the image any better, as unevenness detracts from its maze-like appearance and makes it seem distorted or corrupted.  The “random sound” section succinctly demonstrates the difference in difficulty between dealing with randomness in images and randomness with sound. (Brandon Saunders)
+
+***
