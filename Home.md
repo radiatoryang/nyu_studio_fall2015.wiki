@@ -54,6 +54,10 @@ Nick Zheng:
 http://nzheng.itch.io/treasure
 https://github.com/xyzheng/Game-Development       
 
+Brandon Saunders:
+http://bas511.itch.io/hw3
+https://github.com/bas511/OART1612/
+
 ### WEEK 2
 
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-2,-due-SEPT-15
