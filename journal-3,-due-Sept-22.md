@@ -9,6 +9,11 @@
 ***
 ADD YOUR JOURNALS BELOW HERE
 ***
+The author argues that the Commodore 64 emulator is not lesser than a real Commodore 64 in terms of software. It can be a very effective way of understanding the computer, just on new technology. But there is a bit of information that is lost in translation. For example, Commodore 64 machines had graphics characters printed on their keys, something that we don’t get in our modern keyboards. These differences in hardware influence the experience but don’t make emulators bad. 
+The image in figure 15.5 lacks “elegance” in design and result. It cannot be created with a single base value plus an offset, so it’s not as simple to design. The resulting image is messy and “distracting” because of the variation in the thickness of walls. 
+The point of the sound section was to show how much easier it is for the Commodore 64 to work with graphics than sound. It takes one line of code to make intricate looking mazes; it takes several to play a sequence of random beeps. (Lucy Ungaro) 
+
+
 The Commodore 64 emulator is software by nature. The difference between contemporary hardware and the Commodore is the actual graphics characters on the keyboard, and mapping the differences is supposed to be difficult. Furthermore the Commodore has better looking pixel display. The 15.5 10PRINT variant is considered worse because the maze becomes sloppy, inconsistent, and looks unfinished. The "random sound" section at the end tried to show diversity and complexity to the 10PRINT. Not only is it incredibly malleable and visually pleasing (I guess), it can make "music."
 
 ***
