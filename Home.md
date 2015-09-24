@@ -108,6 +108,7 @@ https://github.com/duhmichael/TreasureHunty
 
 Aran Atsuo
 http://xexexe.itch.io/trasure
+https://github.com/xexexe999/TREASURE
 
 Lucy Ungaro
 http://lucyu.itch.io/treasure-hunt
