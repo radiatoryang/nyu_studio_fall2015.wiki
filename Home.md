@@ -27,6 +27,20 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+### WEEK 4
+
+RUBE GOLDBERG MACHINE
+- 7 phases / stages
+- you must model at least 2 objects in Maya, and use them as Mesh Colliders
+- Terrain tool is banned forever in this class
+- add school appropriate music (Ok GO is not school appropriate anymore)
+- no default Unity colors
+- camera: **NO USER CONTROL ALLOWED** static camera (zoomed out, sees everything, doesn't move)? parent camera to a physics object? pre-scripted controlled via code and vector math?
+
+***
+add webplayer links and github repo links below here
+***
+
 ### WEEK 3
 
 ### design / develop / code:
