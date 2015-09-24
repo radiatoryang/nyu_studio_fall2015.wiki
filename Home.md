@@ -37,6 +37,8 @@ RUBE GOLDBERG MACHINE
 - no default Unity colors
 - camera: **NO USER CONTROL ALLOWED** static camera (zoomed out, sees everything, doesn't move)? parent camera to a physics object? pre-scripted controlled via code and vector math?
 
+JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-4,-due-sept-29
+
 ***
 add webplayer links and github repo links below here
 ***
