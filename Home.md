@@ -42,6 +42,9 @@ JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-4,-due
 ***
 add webplayer links and github repo links below here
 ***
+Kong Huang:
+http://konghuang.co/gamedev/week04hw/Builds.html
+https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week04
 
 ### WEEK 3
 
