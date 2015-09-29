@@ -59,3 +59,11 @@ The random function of RND(1) was changed to RND(0) in the TRS-80 Color Computer
 Languages that reject clarity and efficiency in programming in favor of other values, instead of relying on the exploitation of conventions in existing, ‘normal’ languages they invent entirely new ones with their own aesthetic purposes. These languages exist to  test the limits of programming language design and comment on programming languages themselves.   (Michael Perez)
 
 ***
+
+As the author explains, it is not that easy to determine what makes a “good” port, as there are many different factors to take into account (not unlike translating foreign poetry.) Ideally, it would be as performant as the original version, and as faithful as it can be despite the languages’ differences: it should preserve the essential properties of the ported code.
+
+The Apple II with its own standard BASIC implementation is very similar to the Commodore 64, yet when trying to translate 10PRINT, it yields some interesting variations and end result. For one, the diagonal lines of the C64 are not available, and the ASCII numbers for “/” and “\”, 47 and 92, are not adjacent. A first random selection must be made of either 1 or 0 with a simple RND function, rounded with INT. Then the selected number must be multiplied by 45 and added 47. This version of 10PRINT makes the oneliner longer than its C64 counterpart. The result is also not as pleasing visually as on the Commodore, as the characters are too short to create an actual maze pattern: the “walls” don’t connect.
+
+Esoteric languages (also called “weird” languages) like PATH go purposefully against norms, expectations and often utility as they try to fulfil different aesthetic goals (like writing the shortest possible code, or using only a limited set of characters, etc.) They are never simple or efficient, as their names sometimes imply--- “Brainfuck” is one of them. (Léa Talbot)
+
+***
