@@ -51,3 +51,11 @@ A good port is a port which remains faithful to the original, while adapting it 
 When the authors made the port to Apple II, they had to use the slash and backslash characters for the maze walls, since the PETSCII diagonal-line characters are not available. This means that the effect is less visually pleasing, since the characters are not full height (spanning the entire square that bounds a character).  The empty space at the top and another at the bottom makes it so that the result doesn't particularly resemble a maze. In addition, the character codes are not adjacent, so the code needs to be more elaborate.
 
 Esoteric languages are languages that tests the limits of programming design, focusing more on aesthetics or minimalism rather than efficiency or practicality. (Kong Huang)
+
+***
+
+A good port would take into account what to preserve when a program is carried to a new platform. They must strike a balance in keeping the interface, usability, gameplay, aesthetic design, and other values in essence of the original. A programmer working on a port should also refrain from making changes due to emotions, ego, or personal bias which can lead to the product being very different from the original.
+The random function of RND(1) was changed to RND(0) in the TRS-80 Color Computer port. This was done because randomness is very important to the maze, and using RND(1) would only make the number 1 result in being chosen. RND(0) generates a float between 0 and 1. The Color Computer has different back/forward slashes however, so the maze doesn’t look quite right. In the CC, the \ and / occupy a 5 x 7 region on a larger 8 x 12 grid, which leaves space between all of the characters. It’s more of a pattern than a maze.
+Languages that reject clarity and efficiency in programming in favor of other values, instead of relying on the exploitation of conventions in existing, ‘normal’ languages they invent entirely new ones with their own aesthetic purposes. These languages exist to  test the limits of programming language design and comment on programming languages themselves.   (Michael Perez)
+
+***
