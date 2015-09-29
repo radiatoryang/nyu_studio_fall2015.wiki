@@ -60,6 +60,10 @@ Léa Talbot
 http://leatalbot.itch.io/rube-goldberg-machine?secret=lzyloazmqhuktPmHmqw9ik1M
 https://github.com/LeaTalbot/RubeGoldberg
 
+Jenny Jiao Hsia
+http://q_dork.itch.io/homework-4-rube-goldberg-machine
+https://github.com/cutedork/RubeGoldbergMachine/commits/master
+
 ### WEEK 3
 
 ### design / develop / code:
