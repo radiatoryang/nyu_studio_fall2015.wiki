@@ -46,6 +46,8 @@ Kong Huang:
 http://konghuang.co/gamedev/week04hw/Builds.html
 https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week04
 
+Fay Koh: http://faykoh.itch.io/rube-goldberg || https://github.com/fayyaf/hw04_rubegoldberg
+
 ### WEEK 3
 
 ### design / develop / code:
