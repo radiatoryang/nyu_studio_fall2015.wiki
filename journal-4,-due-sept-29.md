@@ -80,4 +80,6 @@ Javascript presents a graphical (or typographical) problem. The default font on 
 
 Esoteric programming languages (also known as “weird languages”) test the limits of programming language design and comment on programming languages themselves. Examples include PATH, Piet, and Brainfuck. The point of these programming languages is to confuse and amuse. We don’t need to understand the details of how the program works in order to appreciate its intriguing properties. (Jenny Jiao Hsia)
 
+***
+
 A “good” port mimics the original as accurately as possible taking into account the purpose and qualities of the original. What the porter prioritizes affects the quality of the port. The authors changed the numbers the RND function selected to generate a number between 0 and 2 to port 10PRINT to Applesoft BASIC. The slash and backslash ASCII values are 47 and 92 instead of the PETSCII values available in the Commodore 64 machine making the change necessary for the port. Esoteric languages are impractical programming languages designed to test limits of language design, concepts, or sometimes as a joke. (Nick Zheng)
