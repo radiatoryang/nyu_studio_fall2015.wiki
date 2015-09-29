@@ -36,7 +36,11 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - no comics, anime, or fantasy, or sci-fi, no licensed IP
 - no terrain tool, no unity water, no Unity controllers
 
-### journal 5A: 
+### journal 5A: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-5a,-due-oct-1
+
+***
+
+***
 
 ### WEEK 4
 
