@@ -89,6 +89,9 @@ Rafael Mota
 http://photonmoton.itch.io/rubegold?secret=LGtVH5DHggjLpphRV8qdkDMVReY
 https://github.com/PhotonMoton/RubeGold
 
+Lucy Ungaro 
+http://lucyu.itch.io/celestial-rube
+
 ### WEEK 3
 
 ### design / develop / code:
