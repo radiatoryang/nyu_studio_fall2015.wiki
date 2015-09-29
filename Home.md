@@ -48,6 +48,10 @@ https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week04
 
 Fay Koh: http://faykoh.itch.io/rube-goldberg || https://github.com/fayyaf/hw04_rubegoldberg
 
+Nick Zheng:
+http://nzheng.itch.io/rubegoldbergmachine?secret=oHrKynJaMcZZ5NnZmgQTyNqBQU
+https://github.com/xyzheng/GameDevStudio/tree/master/rubeGoldberg/rubeGoldbergMachine
+
 ### WEEK 3
 
 ### design / develop / code:
