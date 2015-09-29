@@ -52,6 +52,10 @@ Nick Zheng:
 http://nzheng.itch.io/rubegoldbergmachine?secret=oHrKynJaMcZZ5NnZmgQTyNqBQU
 https://github.com/xyzheng/GameDevStudio/tree/master/rubeGoldberg/rubeGoldbergMachine
 
+Michael Perez:
+http://duhmichael.itch.io/rube-goldberg-machine
+https://github.com/duhmichael/RubeGoldbergMachine
+
 ### WEEK 3
 
 ### design / develop / code:
