@@ -85,6 +85,10 @@ Andy Liu
 http://azcryte.itch.io/week04
 https://github.com/Azcryte/Game-Dev-week-4
 
+Rafael Mota
+http://photonmoton.itch.io/rubegold?secret=LGtVH5DHggjLpphRV8qdkDMVReY
+https://github.com/PhotonMoton/RubeGold
+
 ### WEEK 3
 
 ### design / develop / code:
