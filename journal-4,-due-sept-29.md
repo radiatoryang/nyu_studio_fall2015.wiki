@@ -73,3 +73,9 @@ The Apple II port of 10PRINT is a good example of this concept. Though the struc
 Esoteric languages are basically programming languages for the sake of programming languages. Though (as the name implies) they don’t see much usage in the mainstream, they can excel on some less-widely-used practices, like code golfing. (Brandon Saunders)
 
 ***
+
+Porting is always the act of translation and adaptation. A “good port” needs to be accurate and capture the essential qualities of the original code as well as its output and nuances when it is carried across to a new platform.
+
+Javascript presents a graphical (or typographical) problem. The default font on a Web page, viewed in a graphical user interface browser, is proportion--different letterforms have different widths. While slash and backslash are the same width, differences in kerning mean that the pair “/\” is wider than either “//” or “\\”. So the two symbols do not line up in a grid and the result is even less like a maze. The “\” character (the backslash) is used in combination with another character in Perl to print special characters such as the newline, which is indicated as “\n”. (The same is true in JavaScript.) Because of this, it is necessary to use “\\” to print a single backslash character. 
+
+Esoteric programming languages (also known as “weird languages”) test the limits of programming language design and comment on programming languages themselves. Examples include PATH, Piet, and Brainfuck. The point of these programming languages is to confuse and amuse. We don’t need to understand the details of how the program works in order to appreciate its intriguing properties. (Jenny Jiao Hsia)
