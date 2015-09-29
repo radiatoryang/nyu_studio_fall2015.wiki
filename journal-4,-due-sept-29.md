@@ -67,3 +67,9 @@ The Apple II with its own standard BASIC implementation is very similar to the C
 Esoteric languages (also called “weird” languages) like PATH go purposefully against norms, expectations and often utility as they try to fulfil different aesthetic goals (like writing the shortest possible code, or using only a limited set of characters, etc.) They are never simple or efficient, as their names sometimes imply--- “Brainfuck” is one of them. (Léa Talbot)
 
 ***
+
+Like a good translation of a work of literature or movie, one of the most important things to keep in mind when porting the game, or any code, is to maintain the original structure, intent, and function of the thing being ported. Sometimes, things such as hardware limitations should be considered when deciding to port a game, as external (non-software) related problems may arise.
+The Apple II port of 10PRINT is a good example of this concept. Though the structure remains the same, the forward- and backslash characters are not the 45 degree, full height characters that produce a visually pleasing maze like on the Commodore.
+Esoteric languages are basically programming languages for the sake of programming languages. Though (as the name implies) they don’t see much usage in the mainstream, they can excel on some less-widely-used practices, like code golfing. (Brandon Saunders)
+
+***
