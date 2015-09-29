@@ -27,3 +27,9 @@ When porting 10PRINT to Perl, the creators of the port were able to use a simila
 Esoteric programming languages exist outside the conventions and values of "traditional" programming languages, instead pressing the limits of programming language design. These languages can exist to express values of minimalism, of two-dimensional flow, and press these constraints upon the programming language itself. Within these limitations, esoteric languages can provide insight about pockets of programming that are often taken for granted.
 
 (Matthew Pon)
+
+***
+
+A good port in game development is one that is as accurate and as close to the original code as possible so that the output reflects the original by being both precise and eye-opening. The most important quality is that the programmer who ports stays as true to the original as possible without letting any personal bias or ego influence him/her from improving on or changing it so that it takes on a completely different form.
+The TRS-80 Color Computer port of 10PRINT changed the random function from RND(1) to RND(0) because using RND(1) would result in 1 as the only number to be chosen. Because randomness is the foundation for the maze, by using RND(0), a float between 0 and 1 is chosen instead. However, because the Color Computer’s black and forward slashes are shaped and spaced out differently, the result is a disconnected arrangement of slashes that never connect, and thus, never form a maze.
+An esoteric programming language is an invented language that contains aesthetic properties specific to it. They exist as weird languages that programmers use to play with the design of how a programming language is structured as well as make a commentary on these languages. Minimalist languages like Brainfuck, Piet, and PATH take on strange forms using basic symbols to represent text. (Fay Koh)
