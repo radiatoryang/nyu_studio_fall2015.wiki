@@ -56,6 +56,9 @@ Michael Perez:
 http://duhmichael.itch.io/rube-goldberg-machine
 https://github.com/duhmichael/RubeGoldbergMachine
 
+Léa Talbot
+https://github.com/LeaTalbot/RubeGoldberg
+
 ### WEEK 3
 
 ### design / develop / code:
