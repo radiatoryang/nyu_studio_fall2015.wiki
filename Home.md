@@ -79,6 +79,10 @@ https://github.com/bas511/OART1612
 Aran Atsuo
 http://xexexe.itch.io/rubegoldberg
 
+Andy Liu
+http://azcryte.itch.io/week04
+https://github.com/Azcryte/Game-Dev-week-4
+
 ### WEEK 3
 
 ### design / develop / code:
