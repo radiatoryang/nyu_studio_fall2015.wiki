@@ -91,3 +91,10 @@ Esoteric programming languages (also known as “weird languages”) test the li
 ***
 
 A “good” port mimics the original as accurately as possible taking into account the purpose and qualities of the original. What the porter prioritizes affects the quality of the port. The authors changed the numbers the RND function selected to generate a number between 0 and 2 to port 10PRINT to Applesoft BASIC. The slash and backslash ASCII values are 47 and 92 instead of the PETSCII values available in the Commodore 64 machine making the change necessary for the port. Esoteric languages are impractical programming languages designed to test limits of language design, concepts, or sometimes as a joke. (Nick Zheng)
+
+****************
+ A good port of a game is one that captures all the things the original creators wanted to get across. The examples in the book are all examples of the port getting worse. For example in the apple port (and most of the other ports) backslashes and forward slashes had to be used in place of the commodores diagonal lines. These lines don't connect with each other from one line to the next. This makes it look less like a maze because of all the holes.
+
+But ports can also be better than the original. 10 print is unique in that people care how the code looks in the ports. In any game, people would not care. If they did not care, the could have made a fine port in JavaScript by adding some sprites.
+
+Esoteric languages are meant to be simple, cool, and confusing. They exist as both efforts to simplify code and to entertain since they can end up as really hard to use. (Samir Mohamed)
