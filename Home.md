@@ -27,6 +27,17 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+### WEEK 5A (homework due on 10/1 THURS)
+
+#### midterm, conceptual requirements
+- make an autobiographical game... starring YOU
+- short 2 minute game, small game
+- about: you exploring a world, encountering an obstacle / gate, and reaching some kind of ending
+- no comics, anime, or fantasy, or sci-fi, no licensed IP
+- no terrain tool, no unity water, no Unity controllers
+
+### journal 5A: 
+
 ### WEEK 4
 
 RUBE GOLDBERG MACHINE
