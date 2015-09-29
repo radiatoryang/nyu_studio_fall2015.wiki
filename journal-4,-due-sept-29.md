@@ -11,7 +11,7 @@ add journals below here
 ***
 
 
-A good port strives to be as accurate a representation as possible, and to capture qualities and reveal nuances of the original code that might otherwise be overlooked. Different ports highlight constraints and affordances because what you choose to focus on affects the outcome in often unexpected ways. 
+A good port is defined by how much of a program's original aspects are preserved in the translation. This varies on what are the most essential factors in a program, be it its aesthetics or accessibility. On Applesoft BASIC the code is changed to accomodate the slight difference of program. PETSCII diagonal-line characters are unavailable on Applesoft. The slash and backlash characters have to be used as the maze walls and a new way to select 0 or 1 is needed. INT (RND(1)*2) is used to produce a floating point greater than 0 and less than 2 which is rounded to 0 or 1. An esoteric programming language is a form of exploring and exploiting current languages to make new experimental outcomes. It provides for a subjectivity normally found only in art, in that one can view code and interpret it and iterate on it in their own unique way that isn't objectively better or worse than another. (Rameen Shafiee)
 
 
 For the Color Computer, the RND parameter has to be made 0 because of the way random works on this computer. It selects a number from between 1 and the parameter passed to the RND function, so if the number were 1, it would select a number from between 1 and 1 and that wouldn’t be random at all. The number has to be 0 so the computer will select from 0 to 1, and the result will be what they need to get as close as possible to the original function. 
