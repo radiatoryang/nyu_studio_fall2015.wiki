@@ -68,6 +68,9 @@ Samir Mohamed
 http://igotdembombs.com/GameDevStudio/HW4/HW4.html
 https://github.com/SamirMohamedCS/Gold
 
+http://bas511.itch.io/hw4
+https://github.com/bas511/OART1612
+
 ### WEEK 3
 
 ### design / develop / code:
