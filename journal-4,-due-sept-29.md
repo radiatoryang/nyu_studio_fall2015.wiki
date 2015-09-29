@@ -38,6 +38,14 @@ An esoteric programming language is an invented language that contains aesthetic
 
 ***
 
+A good port is one that is able to embody all of the elements of the original version of the game, while effectively optimizing it for the hardware which it is being ported to. The player shouldn’t have to think of the how or why of the port, but instead enjoy the greatness of the original game on a new platform in a way that is as similar as possible to the original.
+
+For the TRS-80 Color Computer, the RND function had to be altered for it to work correctly. They changed it from RND(1) to RND(0), because if not, the number 1 would be the result every single time, while RND(1) pics a floating point number between 0 and 1, making it decidedly more random, and match more similar to the original.
+
+Esoteric languages focus more on testing the limits of programming, than solving traditional programming problems or challenges. They are not efficient or optimal and instead focus on aesthetics or weird challenges, just for the fun of it. (Aaron Keeth)
+
+***
+
 A “good” port in game development would be as accurate a representation as possible. The adaptation from one set of hardware to another should not result in a decrease in quality of play. Every platform has its strengths and limitations, and a port should cater specifically to each individual platform to provide a good gaming experience with minimal glitches and issues.
 
 A change the authors made to port 10PRINT to a different platform is the RND parameter for the TRS-80 Color Computer. The parameter for the random function had to be changed from RND(1) to RND(0), because RND(1) would result in only 1 being the number chosen. Using RND(0) instead allows for the computer to select a float between 0 and 1 instead, producing a result that will be as close as possible to the original function. 
