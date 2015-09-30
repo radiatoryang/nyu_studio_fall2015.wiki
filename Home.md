@@ -108,6 +108,9 @@ Lucy Ungaro
 http://lucyu.itch.io/celestial-rube
 https://github.com/lucyUngaro/rubegoldberg
 
+Mila Mikhitarova
+http://lm2745.itch.io/rube-goldberg-machine
+
 ### WEEK 3
 
 ### design / develop / code:
