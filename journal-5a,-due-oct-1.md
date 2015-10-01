@@ -24,6 +24,13 @@ This game is about how Fay is trying to reach an item on the top shelf at Trader
 
 ***
 
+My autobiographical game deals with a subway ride in which the scene outside the window/in the subway keeps changing and the player, who is listening to an in-game music player, must find the perfect song that fits the scene.
+The character object, me, will be staring out of the window, either backwards or forwards and the unique interaction deals with the selection of music, using keys probably, to switch songs to find that one special song for each scene.
+The world will have several scenes outside/inside the train that are changing, and the gate will be finding the correct song that fits the situation—not sure if I wanna actually pick a correct song because music taste is subjective, but I’ll figure that out once I start working.  So, it might be soft-gating and mostly experiential from scene to scene. (Aaron Keeth)
+
+
+***
+
 Kong is lost in the city and his phone is dead, so he has to wander the streets asking people for help at finding the nearest station. The character object has to talk with random people placed around the city and use their hints to figure out where to go.  The world will be similar layout to Manhattan, albeit much smaller scale, and some hints will be red herrings as not all stations are open. The skill to master the game will mostly deal with interpreting the clues from multiple sources and finding the correct exit. (Kong Huang)
 
 ***
