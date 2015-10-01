@@ -68,3 +68,7 @@ The character will just be a kindergarten student. The character and other chara
 ***
 
 Mini Léa reaaally wants to play video games. But it’s 10pm and she has school tomorrow. Her parents have stashed games and consoles away. The game would involve finding clues as to their locations in the house and looking around while making sure she is not spotted by them in a limited time. (Léa Talbot)
+
+***
+
+Your phone is going off, and you need to snooze it. You're in your room but you're having a hard time distinguishing between what is real and what is a dream because you're sleep walking. While part of the room is recognizable and realistic, other parts of your room are fragments of a dream. You can hear your alarm clock but its too dark to see much. (Matthew Pon)
