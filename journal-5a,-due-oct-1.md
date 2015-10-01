@@ -37,3 +37,6 @@ The game is about Mila trying to sneak her way into the kitchen after midnight s
 ***
 
 You are trying to get home. Along the way, control schemes will change. You will start being able to control how far your avatar tilts even though that will make it harder to move. The camera view will change. Objects will hit you and mess up your sense of direction. It will get progressively harder to see. The game starts at sunset and gets darker and darker. (Samir Mohamed)
+
+**
+Brandon has forgotten his homework, and it's due next period! He has to find where he left it before next period, or he'll be in trouble. The game world is basically a middle school, and the skills involve paying attention to what the people you interact with will say. (Brandon Saunders)
