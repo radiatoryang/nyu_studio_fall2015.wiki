@@ -31,7 +31,7 @@ The world will have several scenes outside/inside the train that are changing, a
 
 ***
 
-Kong is lost in the city and his phone is dead, so he has to wander the streets asking people for help at finding the nearest station. The character object has to talk with random people placed around the city and use their hints to figure out where to go.  The world will be similar layout to Manhattan, albeit much smaller scale, and some hints will be red herrings as not all stations are open. The skill to master the game will mostly deal with interpreting the clues from multiple sources and finding the correct exit. (Kong Huang)
+Kong is lost in the city and his phone is dead, so he has to wander the streets asking people for help at finding the nearest station. The character object has to talk with random people placed around the city and use their hints to figure out where to go.  The world will be similar layout to Manhattan, albeit much smaller scale, and some hints will be red herrings as not all stations are open. You'll also have to dodge cars that are on the streets. The skill to master the game will mostly deal with interpreting the clues from multiple sources and finding the correct exit. (Kong Huang)
 
 ***
 
