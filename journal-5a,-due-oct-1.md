@@ -40,7 +40,7 @@ You are trying to get home. Along the way, control schemes will change. You will
 
 ***
 
-Brandon has forgotten his homework, and it's due next period! He has to find where he left it before next period, or he'll be in trouble. The game world is basically a middle school, and the skills involve paying attention to what the people you interact with will say. (Brandon Saunders)
+Brandon has forgotten his homework, and it's due next period. He has to find where he left it before class time, or he'll be in trouble. The game world is basically a middle school, and the skills involve paying attention to what the people you interact with will say. (Brandon Saunders)
 
 ***
 The objective of my game is to get friends home after they get drunk. The character will be me carrying friends into a car and drive them to the destination spots. The obstacles will be the difficulty to carry drunk people into a car and trying to get them home. Once the characters reach the destination point, the player will have to drive a character model around.(Nick Zheng)
