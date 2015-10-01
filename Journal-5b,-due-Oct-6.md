@@ -2,7 +2,9 @@
 ### finish writing your development plan
 - 3+ user stories
 - all associated work tasks
+
 ***
+
 example concept: "learning to drive"
 example story: "As a player, I want to steer the car with my mouse."
 example dev tasks: 
