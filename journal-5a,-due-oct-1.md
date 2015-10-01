@@ -44,3 +44,6 @@ Brandon has forgotten his homework, and it's due next period! He has to find whe
 
 ***
 The objective of my game is to get friends home after they get drunk. The character will be me carrying friends into a car and drive them to the destination spots. The obstacles will be the difficulty to carry drunk people into a car and trying to get them home. Once the characters reach the destination point, the player will have to drive a character model around.(Nick Zheng)
+
+***
+The game will be about taking a driver’s license test. The character object will be the car that you control. The world will be a portion of a city, with obstacles that you will need to navigate around while using the driver’s controls. The goal of the game will be to score ‘points’ that will be awarded for safely, timely, and accurately overcoming the game’s obstacles.(Andy Liu)
