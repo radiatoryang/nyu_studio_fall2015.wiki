@@ -21,3 +21,7 @@ Kong is lost in the city and his phone is dead, so he has to wander the streets 
 The game is about Michael trying to get from his car to his house while avoiding the bear(s). Michael is also terrified of the dark, so he has to stay in somewhat lit areas. It's a somewhat open area, with trees, some vehicles, and a house. The interaction will be between the player and the environment. The player will have to observe the movement patters of the bear and slowly make their way towards the house. The main obstacle will be the bear, as well as staying in lit areas. (Michael Perez)
 
 ***
+
+The game is about Mila trying to sneak her way into the kitchen after midnight so that she can eat the cake her mom bought for some special occasion and isn't allowing her to have. Mila must stay cloaked in darkness and avoid any lit areas in case she is suddenly spotted. Obstacles will include furniture and other household items that can cause Mila to trip or trigger a noise that will wake up her mother, resulting in a game over. The player will also have to observe the movement patterns of Mila's cat, Mary, and navigate in such a way that she will avoid being seen by her, or else Mary will meow and wake up Mila's mother and Mila won't get any cake. (Mila Mikhitarova)
+
+***
