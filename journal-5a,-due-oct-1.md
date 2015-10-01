@@ -64,3 +64,7 @@ My idea is for a game based on being in a kindergarten~world where everything is
 
 The character will just be a kindergarten student. The character and other characters are visually abstracted in a simple way like in Gravity Bone. The solution will mostly be having to figure out what is going on and what you are expected to do, via observing other characters and the 'logic' of the world.
 (Aran Atsuo)
+
+***
+
+Mini Léa reaaally wants to play video games. But it’s 10pm and she has school tomorrow. Her parents have stashed games and consoles away. The game would involve finding clues as to their locations in the house and looking around while making sure she is not spotted by them in a limited time. (Léa Talbot)
