@@ -47,3 +47,6 @@ The objective of my game is to get friends home after they get drunk. The charac
 
 ***
 The game will be about taking a driver’s license test. The character object will be the car that you control. The world will be a portion of a city, with obstacles that you will need to navigate around while using the driver’s controls. The goal of the game will be to score ‘points’ that will be awarded for safely, timely, and accurately overcoming the game’s obstacles.(Andy Liu)
+
+***
+This game is about a sperm reaching an egg.  You will be the sperm trying to navigate the various pathways and tubes that are in-between you and becoming a person.  Your obstacles will be other sperm and organic material.  The other Sperm will be trying to reach the same goal and will do anything to prevent you as well.  BY anything I mean bouncing around like maniacs in enclosed spaces. (Rafael Mota)
