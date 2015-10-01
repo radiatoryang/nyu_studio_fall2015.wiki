@@ -50,3 +50,10 @@ The game will be about taking a driver’s license test. The character object wi
 
 ***
 This game is about a sperm reaching an egg.  You will be the sperm trying to navigate the various pathways and tubes that are in-between you and becoming a person.  Your obstacles will be other sperm and organic material.  The other Sperm will be trying to reach the same goal and will do anything to prevent you as well.  BY anything I mean bouncing around like maniacs in enclosed spaces. (Rafael Mota)
+
+***
+
+My idea is for a game based on being in a kindergarten~world where everything is semi-incomprehensible (I went to an all Chinese and mandarin-speaking kindergarten and I didn't understand or learn anything for 2 years).
+
+The character will just be a kindergarten student. The character and other characters are visually abstracted in a simple way like in Gravity Bone. The solution will mostly be having to figure out what is going on and what you are expected to do, via observing other characters and the 'logic' of the world.
+(Aran Atsuo)
