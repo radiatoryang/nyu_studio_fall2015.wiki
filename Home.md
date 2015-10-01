@@ -27,6 +27,21 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+### WEEK 5B (homework due 10/6 TUES )
+#### DEVELOP:
+- have a basic prototype with cubes / spheres / etc. (don't model anything in Maya yet)
+- the prototype should have basic character movement and interactions, or attempt to implement them
+- try to prototype your "unique interaction" or feature
+
+#### JOURNAL:
+- finish writing your development plan (3+ user stories, and all associated work tasks)
+
+***
+add links to unity webplayers and midterm project repos below
+***
+         
+       
+
 ### WEEK 5A (homework due on 10/1 THURS)
 
 #### midterm, conceptual requirements
