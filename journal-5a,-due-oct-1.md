@@ -17,3 +17,7 @@ This game is about how Fay is trying to reach an item on the top shelf at Trader
 Kong is lost in the city and his phone is dead, so he has to wander the streets asking people for help at finding the nearest station. The character object has to talk with random people placed around the city and use their hints to figure out where to go.  The world will be similar layout to Manhattan, albeit much smaller scale, and some hints will be red herrings as not all stations are open. The skill to master the game will mostly deal with interpreting the clues from multiple sources and finding the correct exit. (Kong Huang)
 
 ***
+
+The game is about Michael trying to get from his car to his house while avoiding the bear(s). Michael is also terrified of the dark, so he has to stay in somewhat lit areas. It's a somewhat open area, with trees, some vehicles, and a house. The interaction will be between the player and the environment. The player will have to observe the movement patters of the bear and slowly make their way towards the house. The main obstacle will be the bear, as well as staying in lit areas. (Michael Perez)
+
+***
