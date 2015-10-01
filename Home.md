@@ -33,7 +33,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - the prototype should have basic character movement and interactions, or attempt to implement them
 - try to prototype your "unique interaction" or feature
 
-#### JOURNAL:
+#### JOURNAL 5B: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/Journal-5b,-due-Oct-6
 - finish writing your development plan (3+ user stories, and all associated work tasks)
 
 ***
