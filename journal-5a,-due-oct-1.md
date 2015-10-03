@@ -72,3 +72,7 @@ Mini Léa reaaally wants to play video games. But it’s 10pm and she has school
 ***
 
 Your phone is going off, and you need to snooze it. You're in your room but you're having a hard time distinguishing between what is real and what is a dream because you're sleep walking. While part of the room is recognizable and realistic, other parts of your room are fragments of a dream. You can hear your alarm clock but its too dark to see much. (Matthew Pon)
+
+*** 
+
+I like doing yoga outside of making games, so you will play as me and you will have to move my arms and legs (using the keyboard) to match a particular pose on the screen with a limited amount of time (maybe 3-4 seconds). You will do a series of these poses which constitutes as a "session". If you run out of time before you make the correct pose, you lose "health" (?? Maybe represented as one of those yoga candles going out in the background). You get three candles (or 3 health) and if you mess up all three, you have to spend the remainder of your time in child's pose. (Jenny Jiao Hsia)
