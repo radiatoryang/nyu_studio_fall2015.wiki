@@ -39,7 +39,9 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 add links to unity webplayers and midterm project repos below
 ***
-         
+
+Kong Huang - http://konghuang.co/gamedev/week05hw_midtermProto/Builds.html
+https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/Midterm
        
 
 ### WEEK 5A (homework due on 10/1 THURS)
