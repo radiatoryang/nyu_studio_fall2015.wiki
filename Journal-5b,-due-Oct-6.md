@@ -70,3 +70,15 @@ Tasks:
 (Nick Zheng)
 
 ***
+concept: energy meter
+story: as a player, I want to know how much energy I have left
+tasks: Create an energy meter system and display onscreen. Figure out the timing of the energy depletion, and figure out how much energy should be replenished by each cat.
+
+concept: random cat movement
+story: as a player I want a challenging goal
+tasks: the player's targets, the cats, should move randomly. Figure out and create a script for this movement. Use vector math to replenish the player's energy when they do catch a cat, as well as show some sort of indication or message.  
+
+concept: doors
+story: as a player, I want to face each challenge with full energy
+tasks: when the player crosses through a door, their energy restores. Create doors and make them triggers that fill up the player's energy when the trigger is activated.
+(Madeline Falacci)
