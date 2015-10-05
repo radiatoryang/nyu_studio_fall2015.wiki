@@ -52,18 +52,21 @@ Tasks:
 - Prototype object positional change
 - Prototype indicator for which objects can be picked up
 - Add different sounds for picking up and dropping
+
 Concept: "Driving"
 Story: "As a player, I want to be able to drive a vehicle"
 Tasks:
 - Prototype car rigidbody controller
 - Prototype movement for controller
 - Model vehicles
+
 Concept: "Indication for when an event should happen"
 Story: "As a player, I want to know when I should proceed to drive the vehicle"
 Tasks:	
 - Prototype indicator
 - Prototype camera angle change when player gets into vehicle
 - Connect indicator with vehicle rigidbody
+
 (Nick Zheng)
 
 ***
