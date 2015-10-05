@@ -46,6 +46,8 @@ https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/Midterm
 Mila Mikhitarova - http://lm2745.itch.io/autobg-prototype
 https://github.com/lm2745/AutoBiographicalGame
        
+Jenny Jiao Hsia - http://q_dork.itch.io/midterm-prototype
+https://github.com/cutedork/YogaGameMidterm
 
 ### WEEK 5A (homework due on 10/1 THURS)
 
