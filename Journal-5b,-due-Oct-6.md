@@ -82,3 +82,19 @@ concept: doors
 story: as a player, I want to face each challenge with full energy
 tasks: when the player crosses through a door, their energy restores. Create doors and make them triggers that fill up the player's energy when the trigger is activated.
 (Madeline Falacci)
+
+
+***
+Concept: "Minimap"
+Story: As a player, I want to be able to know where I am in the city.
+Tasks: Create an orthographic camera of appropriate size. Place said camera at a reasonable location on the screen. Create tracking markers for player/npcs/stations. Create scripts to enable/disable markers.
+
+Concept: "NPC Interaction"
+Story: As a player, I want to be able to talk to NPCs for hints and other information.
+Tasks: Create a script to create a chat box above NPCs when you press space nearby. Create a custom canvas the size of the chat box to put text in. Use a custom font. Create a script to mark relevant locations on the minimap after talking to NPCs. EXTRA: Animation when chat box appears.
+
+Concept: "Win Conditions/Red Herrings"
+Story: As a player, I want to be able to win the game.
+Tasks: Create trigger box colliders for stations around the map. Create scripts that determine if the station is the correct station, if not, mark stations as invalid (NPCs can give false information). If the station is correct, end the game with a winning message.
+
+(Kong Huang)
