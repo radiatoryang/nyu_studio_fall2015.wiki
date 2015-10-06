@@ -5,6 +5,7 @@
 
 ***
 
+
 example concept: "learning to drive"
 example story: "As a player, I want to steer the car with my mouse."
 example dev tasks: 
@@ -16,6 +17,37 @@ example dev tasks:
 ***
 add your development plan below
 ***
+Concept: Balancing work, friends, and school before time runs out. 
+User stories:
+I want to control my character with WASD
+1) model a character
+2)create basic character rigidbody controller
+I want to "delete" my "schoolwork" with spacebar
+1) model schoolwork
+3)write script: timer
+4) when player presses space near schoolwork, it disappears
+4)new homework forms
+5) timer resets
+6) reset the player to original position after interacting
+7) when player has completed 3 homeworks, the school lane is won
+I want to interact with my friends with spacebar
+1) model a group of friends
+2) write script: friends move down lane continuously
+3) when player presses space near friends, they reset to their original location
+4) if the player doesn't press space in time, they fall off the lane and the player loses their friends
+5) reset the player to original position after interacting
+6) the player must interact with their friends three times to win the friend lane
+I want to earn money by pressing space near "jobs" 
+1) model "jobs"
+2) write script: when player presses space, money is collected
+3) the further away the job is down the lane, the more money the player earns
+4) if the player runs out of money, the work lane is lost
+5) the player must complete 3 jobs to win the job lane
+I want the player to get a score dependent on how many lanes they won
+1) if they won all three, they get the best score
+2) if they won 2, they get a good score
+3) if they won 1, they get an ok score
+4) if they lose all 3 lanes, the game ends (Lucy Ungaro)
 (1) I want to make my character projectile vomit ON COMMAND
 a. Prototype particle system for vomit color and particle consistency
 b. Align particle system with character's mouth and attach it to parent
