@@ -57,6 +57,8 @@ Rafael Mota - http://photonmoton.itch.io/spermanencetestbuild
 Michael Peresz - http://duhmichael.itch.io/midterm-prototype
 (no github cuz I'm a dingus and deleted all my files)
 
+Madeline Falacci- http://flan.itch.io/prototype
+
 ***
 
 ### WEEK 5A (homework due on 10/1 THURS)
