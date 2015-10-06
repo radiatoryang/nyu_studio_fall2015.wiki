@@ -181,3 +181,31 @@ CONCEPT Finish game
 STORY Pressing SPACE at a specific place causes platform to rise into sky
 TASKS Alter script from treasure hunt game, have time paused when game ends.
 (Aran Atsuo)
+
+***
+CONCEPT: Player Movement
+STORY: "As a player, I want to make my way to the goal"
+TASKS:
+ -make character model
+   -script basic WASD movement for character
+
+CONCEPT: Enemy collision
+STORY: "As a player, I want an obstacle/enemy to avoid"
+TASKS:
+ -make bear model
+   -script automatic movement for the bear (back and forth/side to side)
+   -make a trigger box for bear, game over if entered
+   -script respawn for player
+  
+CONCEPT: Lighting
+STORY: "As a player, I want to be able to walk in the light and avoid the darkness"
+TASKS:
+ -Block out the basic path/maze area
+ -Tinker with spotlight and skybox settings
+ -block off areas that aren't lit (colliding invisible blocks?)
+
+(Michael Perez)
+ 
+
+
+***
