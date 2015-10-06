@@ -266,3 +266,28 @@ As a player I want to dodge other sperm
 (2) implempent collision physics
 
 -Rafael Mota
+
+***
+
+Concept: "Immersion"
+Story: As a player, I want to feel like I'm actually driving a car.
+Tasks: 
+-place cameras to simulate rear and side view mirrors
+-allow movement of main camera to simulate looking left/right
+-implement signal lights
+-give players directions as though they are coming from a proctor
+
+Concept: "Obstacles"
+Story: As a player, I want to be challenged by obstacles during the game.
+Tasks:
+-prototype NPC rigidbodies
+-prototype simple directives for NPC rigidbodies to move around the map
+
+Concept: "Score"
+Story: AS a player, I want to be able to keep track of how well, or bad, I'm doing.
+Tasks:
+-implement score on UI that updates accordingly
+-score should be updated positively when tasks are performed successfully
+-score should be updated negatively when player collides or fails tasks
+
+(Andy Liu)
