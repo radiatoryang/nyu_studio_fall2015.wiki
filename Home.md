@@ -72,6 +72,7 @@ Aaron Keeth - http://aaronconpollo.itch.io/midterm-prototype |
 Nick Zheng - http://nzheng.itch.io/midterm?secret=zUTcQm9UvjIzVXbGerP0HcZHz7k
 https://github.com/xyzheng/GameDevStudio/tree/master/Midterm
 
+Brandon Saunders - https://github.com/bas511/OART1612/tree/master/midterm http://bas511.itch.io/midtermprototype
 
 ***
 
