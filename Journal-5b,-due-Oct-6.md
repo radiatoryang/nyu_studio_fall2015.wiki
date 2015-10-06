@@ -16,6 +16,20 @@ example dev tasks:
 ***
 add your development plan below
 ***
+(1) I want to make my character projectile vomit ON COMMAND
+a. Prototype particle system for vomit color and particle consistency
+b. Align particle system with character's mouth and attach it to parent
+c. Prototype getkey trigger to turn particle system on and off. 
+(2) I want to be able to see my bullets when I shoot a gun
+a. Prototype vector3 to subtract distance of gun from target
+b. attach to cube
+c. Prototype to make cube visible on getkey and be destroyed on collision
+d. Model bullet and replace the cube
+(3) I want my character to have lethal farts
+a. prototype command to duplicate transparent green box behind character
+b. Prototype trigger to destroy anything that passes through fart
+c. Add times to make fart death boxes disappear after 10 seconds.
+Sincerely, Rameen Shafiee
 
 CONCEPT: “Controlling character’s body” (unique interaction) 
 STORY: “As a player, I want to control my character’s limbs so I can create a lot of different yoga poses. 
