@@ -52,6 +52,8 @@ https://github.com/cutedork/YogaGameMidterm
 Léa Talbot - http://leatalbot.itch.io/midterm?secret=TP6OLiTkxrsryufdPc4zw7qk04E
 https://github.com/LeaTalbot/Midterm
 
+Rafael Mota - http://photonmoton.itch.io/spermanencetestbuild
+
 ***
 
 ### WEEK 5A (homework due on 10/1 THURS)
