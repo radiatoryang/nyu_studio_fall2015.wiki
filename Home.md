@@ -62,6 +62,8 @@ Madeline Falacci- http://flan.itch.io/prototype
 Lucy Ungaro- http://lucyu.itch.io/balance
 https://github.com/lucyUngaro/Balance
 
+Fay Koh - http://faykoh.itch.io/midterm-prototype | https://github.com/fayyaf/MidtermPrototype
+
 ***
 
 ### WEEK 5A (homework due on 10/1 THURS)
