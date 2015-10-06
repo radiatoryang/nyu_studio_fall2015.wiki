@@ -69,6 +69,9 @@ Fay Koh - http://faykoh.itch.io/midterm-prototype | https://github.com/fayyaf/Mi
 
 Aaron Keeth - http://aaronconpollo.itch.io/midterm-prototype | 
 
+Nick Zheng - http://nzheng.itch.io/midterm?secret=zUTcQm9UvjIzVXbGerP0HcZHz7k
+https://github.com/xyzheng/GameDevStudio/tree/master/Midterm
+
 
 ***
 
