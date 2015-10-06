@@ -54,6 +54,9 @@ https://github.com/LeaTalbot/Midterm
 
 Rafael Mota - http://photonmoton.itch.io/spermanencetestbuild
 
+Rameen Shafiee - http://neemar.itch.io/midtermprototype
+https://github.com/neemar/MidTerm
+
 Michael Peresz - http://duhmichael.itch.io/midterm-prototype
 (no github cuz I'm a dingus and deleted all my files)
 
