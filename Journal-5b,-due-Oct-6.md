@@ -175,6 +175,26 @@ Concept: Overarching goal to achieve | Story: As a player, I want to reach the i
 (Fay Koh)
 
 ***
+
+Concept: “Musical volume feedback based on movement.” When the player moves closer to a sound, the other sounds decrease in volume, while it increases in volume.
+Tasks:
+-create music
+-add audio source and tweak it correctly so it works the way I mentioned
+-find correct distance for optimal volume fluctuation
+
+Concept: “Create subway ‘gate’”
+Tasks:
+-make a metrocard model into some kind of trigger access thing
+-create trigger by gate
+-find good way to get metrocard there (probably just pushing bc scripting this stuff could get too tricky since I a spending a lot of time with sound)
+
+Concept: “Create subway performer interaction”
+Tasks:
+ -make a script for a button to be pushed and cause all other sounds to stop and start playing sound tied to model from the beginning
+-add a text box to have the model say something as the song starts
+
+***
+
 CONCEPT Sinkhole 
 STORY Player descends through 'water' tunnel
 TASKS Prototype sinking platform, simulate bubbles?, add glow to underwater things, figure out how to transition to next 'scene'
