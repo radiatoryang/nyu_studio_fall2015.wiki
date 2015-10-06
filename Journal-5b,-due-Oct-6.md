@@ -191,7 +191,7 @@ Tasks:
 Concept: “Create subway performer interaction”
 Tasks:
  -make a script for a button to be pushed and cause all other sounds to stop and start playing sound tied to model from the beginning
--add a text box to have the model say something as the song starts
+-add a text box to have the model say something as the song starts (Aaron Keeth)
 
 ***
 
