@@ -59,6 +59,9 @@ Michael Peresz - http://duhmichael.itch.io/midterm-prototype
 
 Madeline Falacci- http://flan.itch.io/prototype
 
+Lucy Ungaro- http://lucyu.itch.io/balance
+https://github.com/lucyUngaro/Balance
+
 ***
 
 ### WEEK 5A (homework due on 10/1 THURS)
