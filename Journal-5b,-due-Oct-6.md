@@ -312,3 +312,26 @@ As a player, I want to be able to interact with the world(s)
 - the player should have some idea about what objects are in inventory, or have been interacted with.
 
 (Matthew Pon)
+
+*****************
+You are trying to get home. Along the way, control schemes will change. You will start being able to control how far your avatar tilts even though that will make it harder to move. The camera view will change. Objects will hit you and mess up your sense of direction. It will get progressively harder to see. The game starts at sunset and gets darker and darker.
+
+User stories
+I start up the game. I want to know how to start moving. I start moving. I realize where to go. I want to jump over obstacles. I check if I can go all the way to the left or right of the screen. I check if I can go backwards.
+1)	WASD Keyboard interface
+2)	Buildings on the left and right
+3)	Jump button
+4)	3rd person camera
+
+I want a challenge
+1)	Implement many control schemes
+a.	Tank controls
+b.	Control angle you are facing with mouse – unfreeze rotation
+2)	Trigger the control scheme changes after distance traveled
+3)	Change the skybox color gradually
+
+I want to have confirmation that I won.
+1)	Create an end house model
+2)	Create trigger than ends game
+
+(Samir Mohamed)
