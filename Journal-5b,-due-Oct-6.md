@@ -367,3 +367,25 @@ I want to have confirmation that I won.
 2)	Create trigger than ends game
 
 (Samir Mohamed)
+
+***
+
+Concept: “Parental vision.” Story: “As a player, I want to avoid being noticed by my parents.”
+Create basic player controller;
+create trigger cone (for the parents’ vision) that will send player back to their room;
+Create parents and player models;
+OPTIONAL Create mini-dialogue with script Text (“What are you doing here!?”);
+
+Concept: “Hints and objects” Story: “As a player I want to pick up stuff and find hints”
+Create particle effect to indicate object possible location;
+Set particle effect to disappear with script, when trigger box to which it is parented collide with the player;
+Create a text script that appears when colliding with the player (“You found X!” “X is not there! It might be in the kitchen though…”)
+
+Concept: “Unlocking.” Story: “As a player I want to open closed doors and furniture.”
+Create doors that can be opened with a boolean scripted key;
+Steps of previous concept; associate keys with a different particle effect;
+Create text script that indicates at all time what keys and objects you have collected.
+
+(Léa Talbot)
+
+***
