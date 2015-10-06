@@ -106,3 +106,27 @@ Tasks: Create trigger box colliders for stations around the map. Create scripts 
 (Kong Huang)
 
 ***
+
+CONCEPT: “Tutorial” 
+STORY: “As a player, I want to learn how to play the game” 
+DEV TASKS: 
+-Prototype dialogue instructing the player on proper controls
+-Create script that initiates text on game start indicating which keys need to be pressed in order to control the player, and what the rules of the game are. 
+-Make sure to use text color that allows the instructions to be clearly visible.
+
+CONCEPT: “Enemy visibility”
+STORY: “As a player, I want to be able to see the line of sight of the enemy” 
+DEV TASKS: 
+-Model a cone in Maya and import into Unity
+-Create new material and change color of cone to yellow to imitate flashlight
+-Rotate it and connect it to the enemy AI cube so that it looks like the enemy’s line of sight
+
+CONCEPT: “Enemy movement”
+STORY: “As a player, I want to be challenged in obtaining my goal” 
+DEV TASKS:
+-Create 3D Object symbolizing enemy 
+-Model four walls around the plane to create an enclosed space
+-Create script to ensure that when enemy AI moves and hits a wall, they turn and continue moving
+-Model a cat in Maya and import it, replacing the prior 3D Object
+
+(Mila Mikhitarova)
