@@ -159,3 +159,25 @@ Concept: Overarching goal to achieve | Story: As a player, I want to reach the i
 4b1. Write script that displays a losing message
 
 (Fay Koh)
+
+
+CONCEPT Sinkhole 
+STORY Player descends through 'water' tunnel
+TASKS Prototype sinking platform, simulate bubbles?, add glow to underwater things, figure out how to transition to next 'scene'
+
+CONCEPT Pushed forwards in swarm
+STORY Player is pushed forward by multiple NPCs
+TASKS Make lots of said NPCs, figure out how to give them random-but-still-forward-moving motion, prototype script to have them activated when player is in their midst. 
+
+CONCEPT Eating 
+STORY Player has to eat a mound of meat
+TASKS Prototype script that deletes parts of meat upon keypress... or just progressively delete parts when oncollision.
+
+CONCEPT Sinkhole (2)
+STORY Same as first but with 'blood' fog
+TASKS Prototype script to increase fog levels & change colour when in sinkhole
+
+CONCEPT Finish game
+STORY Pressing SPACE at a specific place causes platform to rise into sky
+TASKS Alter script from treasure hunt game, have time paused when game ends.
+(Aran Atsuo)
