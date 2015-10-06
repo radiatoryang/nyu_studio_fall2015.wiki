@@ -53,6 +53,7 @@ Léa Talbot - http://leatalbot.itch.io/midterm?secret=TP6OLiTkxrsryufdPc4zw7qk04
 https://github.com/LeaTalbot/Midterm
 
 Rafael Mota - http://photonmoton.itch.io/spermanencetestbuild
+https://github.com/PhotonMoton/Spermanence
 
 Rameen Shafiee - http://neemar.itch.io/midtermprototype
 https://github.com/neemar/MidTerm
