@@ -74,6 +74,9 @@ https://github.com/xyzheng/GameDevStudio/tree/master/Midterm
 
 Brandon Saunders - https://github.com/bas511/OART1612/tree/master/midterm http://bas511.itch.io/midtermprototype
 
+Matthew Pon - http://tuna.itch.io/midterm-prototype?secret=gqPo2Q4NEOXGamU5W1goQgHsg
+https://github.com/hatsuna/Game-Dev/tree/master/week05
+
 ***
 
 ### WEEK 5A (homework due on 10/1 THURS)
