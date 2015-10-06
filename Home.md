@@ -67,6 +67,9 @@ https://github.com/lucyUngaro/Balance
 
 Fay Koh - http://faykoh.itch.io/midterm-prototype | https://github.com/fayyaf/MidtermPrototype
 
+Aaron Keeth - http://aaronconpollo.itch.io/midterm-prototype | 
+
+
 ***
 
 ### WEEK 5A (homework due on 10/1 THURS)
