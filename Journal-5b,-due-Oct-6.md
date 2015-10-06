@@ -294,21 +294,21 @@ Tasks:
 
 ***
 
-As a player I want to be both in a dream and wandering my room simultaneously
-	- The player is controlling two separate rigidbodies simultaneously 
-	- the two separate camera views must be attached to each rigid body
-	- the player must have a way to switch between bodies, either voluntarily or involuntarily
+As a player I want to be both in a dream and wandering my room simultaneously  
+- The player is controlling two separate rigidbodies simultaneously  
+- the two separate camera views must be attached to each rigid body  
+- the player must have a way to switch between bodies, either voluntarily or involuntarily
 
-As a player, I must be able to both fail and win
-	- Various objects in the real world may be hazardous to interact with
-		- walking out of the window
-		- falling into the tub
-		- falling down the stairs
-	- There must be an objective that the player can reach or accomplish
+As a player, I must be able to both fail and win  
+- Various objects in the real world may be hazardous to interact with  
+- walking out of the window  
+- falling into the tub  
+- falling down the stairs  
+- There must be an objective that the player can reach or accomplish
 
-As a player, I want to be able to interact with the world(s)
-	- on collision give UI hint that player can interact with object
-	- The player then presses a button to pick up the object that is in range
-	- the player should have some idea about what objects are in inventory, or have been interacted with.
+As a player, I want to be able to interact with the world(s)  
+- on collision give UI hint that player can interact with object  
+- The player then presses a button to pick up the object that is in range  
+- the player should have some idea about what objects are in inventory, or have been interacted with.
 
 (Matthew Pon)
