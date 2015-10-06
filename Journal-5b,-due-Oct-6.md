@@ -214,3 +214,21 @@ TASKS:
 
 
 ***
+Concept: Sperm Movement
+As a player I want to steer a sperm with my keyboard and mouse.
+(1) prototype rigid body sphere controller
+(2) model sperm head and tail
+(3) rotate tail in update()
+
+Concept: Timed context sensitive MiniGame
+As a player I want to fuse with an egg in a time limit
+(1) prototype egg trigger
+(2) model egg
+(3) implement button mash timer
+
+Concept: Sperm Obstacles
+As a player I want to dodge other sperm
+(1) prototype enemy sperm controller
+(2) implempent collision physics
+
+-Rafael Mota
