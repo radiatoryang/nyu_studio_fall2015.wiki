@@ -130,3 +130,38 @@ DEV TASKS:
 -Model a cat in Maya and import it, replacing the prior 3D Object
 
 (Mila Mikhitarova)
+
+***
+
+Concept: Player interaction with key items
+Story: As a player, I want to find packaging boxes/wooden crates for climbing.
+Tasks:
+1. Create a block out of the basic layout of the supermarket (aisles and shelves)
+2. Create cubes of different sizes in Unity
+3. Place cubes in different (somewhat hidden) places
+4. Model more realistic crates in Maya
+5. Replace cubes with models
+
+Concept: Stacking crates
+Story: As a player, I want to stack boxes on top of each other.
+Tasks:
+1. Create a player object
+2. Write a script that allows the player to pick up an object
+3. Place script on player
+4. ALSO,
+4a. Figure out weight of boxes and balancing
+4b. Some boxes are heavier and can’t be picked up and need to be pushed
+
+Concept: Overarching goal to achieve
+Story: As a player, I want to reach the item on the top shelf before time runs out
+Tasks:
+1. Create a textbox
+2. Write a script that counts down the seconds (about 2 minutes, give or take)
+3. Place script in game
+4. Win/Lose conditions:
+4a. Win
+4a1. Write script that displays a winning message
+4b. Lose
+4b1. Write script that displays a losing message
+
+(Fay Koh)
