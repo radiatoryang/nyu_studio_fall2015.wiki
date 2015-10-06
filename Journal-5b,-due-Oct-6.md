@@ -186,23 +186,28 @@ TASKS Alter script from treasure hunt game, have time paused when game ends.
 CONCEPT: Player Movement
 STORY: "As a player, I want to make my way to the goal"
 TASKS:
-*  -make character model
-*    -script basic WASD movement for character
+*  -Make character model
+*    -Script basic WASD movement for character
 
 CONCEPT: Enemy collision
 STORY: "As a player, I want an obstacle/enemy to avoid"
 TASKS:
-*  -make bear model
-*    -script automatic movement for the bear (back and forth/side to side)
-*    -make a trigger box for bear, game over if entered
-*    -script respawn for player
+*  -Make bear model
+*    -Script automatic movement for the bear (back and forth/side to side)
+*    -Make a trigger box for bear, game over if entered
+*    -Script respawn for player
   
 CONCEPT: Lighting
 STORY: "As a player, I want to be able to walk in the light and avoid the darkness"
 TASKS:
 *  -Block out the basic path/maze area
 *  -Tinker with spotlight and skybox settings
-*  -block off areas that aren't lit (colliding invisible blocks?)
+*  -Block off areas that aren't lit (colliding invisible blocks?)
+
+CONCEPT: End State
+STORY: "As a player, I want to be able to complete the game"
+TASKS:
+*  -Script a 'You Won" text thing upon reaching the house
 
 (Michael Perez)
  
