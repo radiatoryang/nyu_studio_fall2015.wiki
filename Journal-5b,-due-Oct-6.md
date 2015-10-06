@@ -354,17 +354,27 @@ I start up the game. I want to know how to start moving. I start moving. I reali
 2)	Buildings on the left and right
 3)	Jump button
 4)	3rd person camera
-
 I want a challenge
-1)	Implement many control schemes
-a.	Tank controls
-b.	Control angle you are facing with mouse – unfreeze rotation
-2)	Trigger the control scheme changes after distance traveled
-3)	Change the skybox color gradually
-
+	I don’t want to get used to a control scheme
+		Implement many control schemes
+i.	Tank controls
+ii.	Control angle you are facing with mouse – unfreeze rotation
+iii.	Trigger the control scheme changes after distance traveled
+iv.	Change the skybox color gradually
+	I want to get lost in a crowd
+		1)Nice people
+			Detects player and stops when you are close
+		2)People in a rush
+			Stops after bumping into you
+		3)Rude
+			People keep walking
+I want to feel like I’m on a sidewalk
+	Simple buildings on one side
+	Parked cars on another side
 I want to have confirmation that I won.
 1)	Create an end house model
 2)	Create trigger than ends game
+
 
 (Samir Mohamed)
 
