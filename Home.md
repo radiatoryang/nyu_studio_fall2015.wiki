@@ -78,6 +78,8 @@ Brandon Saunders - https://github.com/bas511/OART1612/tree/master/midterm http:/
 Matthew Pon - http://tuna.itch.io/midterm-prototype?secret=gqPo2Q4NEOXGamU5W1goQgHsg  
 https://github.com/hatsuna/Game-Dev/tree/master/week05
 
+Samir Mohamed - https://github.com/SamirMohamedCS/GDSMidterm
+
 ***
 
 ### WEEK 5A (homework due on 10/1 THURS)
