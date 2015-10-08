@@ -80,6 +80,8 @@ https://github.com/hatsuna/Game-Dev/tree/master/week05
 
 Samir Mohamed - https://github.com/SamirMohamedCS/GDSMidterm
 
+Aran Atsuo- https://github.com/xexexe999/mmmmm
+
 ***
 
 ### WEEK 5A (homework due on 10/1 THURS)
