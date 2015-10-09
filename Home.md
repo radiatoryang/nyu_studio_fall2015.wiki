@@ -33,7 +33,15 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - on Thursday: you will present and debrief on your midterm projects via informal presentations (you demoing your game and talking about it, no powerpoint or anything involved)
 - FINISH YOUR DARN MIDTERM... remember, "kill your darlings"
 
-### journal 6: 
+### journal 6: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-6,-due-oct-15
+
+***
+ADD LINKS TO MIDTERM WEBPLAYERS AND GITHUB REPOS BELOW
+***
+
+       
+       
+            
 
 ***
 
