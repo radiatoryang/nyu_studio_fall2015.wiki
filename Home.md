@@ -31,7 +31,9 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - your midterm is due next week (Thursday)
 - we only have class on Thursday next week (Tuesday runs on a Monday schedule)
 - on Thursday: you will present and debrief on your midterm projects via informal presentations (you demoing your game and talking about it, no powerpoint or anything involved)
-- no journal; FINISH YOUR DARN MIDTERM... remember, "kill your darlings"
+- FINISH YOUR DARN MIDTERM... remember, "kill your darlings"
+
+### journal 6: 
 
 ***
 
