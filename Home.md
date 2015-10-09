@@ -27,6 +27,14 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+### WEEK 6
+- your midterm is due next week (Thursday)
+- we only have class on Thursday next week (Tuesday runs on a Monday schedule)
+- on Thursday: you will present and debrief on your midterm projects via informal presentations (you demoing your game and talking about it, no powerpoint or anything involved)
+- no journal; FINISH YOUR DARN MIDTERM... remember, "kill your darlings"
+
+***
+
 ### WEEK 5B (homework due 10/6 TUES )
 #### DEVELOP:
 - have a basic prototype with cubes / spheres / etc. (don't model anything in Maya yet)
