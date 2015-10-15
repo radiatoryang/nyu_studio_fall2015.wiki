@@ -27,6 +27,8 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
+
 ### WEEK 6
 - your midterm is due next week (Thursday)
 - we only have class on Thursday next week (Tuesday runs on a Monday schedule)
