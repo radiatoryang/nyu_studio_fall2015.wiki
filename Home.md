@@ -40,7 +40,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 ADD LINKS TO MIDTERM WEBPLAYERS AND GITHUB REPOS BELOW
 ***
-
+Mila Mikhitarova: http://lm2745.itch.io/cake-consumer
+https://github.com/lm2745/Cake-Consumer
        
        
             
