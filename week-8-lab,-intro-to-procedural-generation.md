@@ -7,15 +7,12 @@ Make sure you model on the grid so that objects align perfectly.
 - Hold [X] before moving a vertex / etc. to constrain to grid increments. 
 - Hold [D] to edit a pivot point. Go to Modify >> Center Pivot to center the pivot.
 
-### Make a wall module (5x5x5 cube)
-- place pivot point at center of bottom face.
-
 ### Make a floor module (5x1x5 flat cube)
 - place pivot point at center of top face.
 
 # STEP 2) make modules into prefabs in Unity
 
-Drag the wall and floor objects into a scene, then make them into prefabs by dragging them into the Project tab. The object names should now appear in blue in the Hierarchy tab.
+Drag the floor object into a scene, then make it into a prefab by dragging it into the Project tab. The object names should now appear in blue in the Hierarchy tab.
 
 # STEP 3) make a new script called "Pathmaker.cs", and translate this pseudocode into C# code:
 
@@ -38,5 +35,16 @@ If counter is less than 50, then:
     Increment counter;
 Else:
     Destroy self;
-// when you are done, save the cube as a prefab and test it
 </pre>
+
+# STEP 4) test it, tune it
+- put pathmaker.cs on a sphere, configure all the prefabs, and test it to make sure it works
+- what % chance is there for a pathmaker to make a pathmaker? is that too high or too low?
+- randomize 2 more variables in Pathmaker.cs
+
+# STEP 5) art pass, usability pass
+- move the game camera to a position high in the world, and then point it down, so we can see your world
+- CHANGE THE DEFAULT UNITY COLORS
+- add more detail to your original floorTile model in Maya
+- add a simple in-game restart button, let us press [R] to reload the scene and see a new level
+- with UI Text, name your proc generation system ("AwesomeGen", "RobertGen", etc.) and display text that tells us we can press [R]
