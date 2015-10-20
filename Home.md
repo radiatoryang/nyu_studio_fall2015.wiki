@@ -44,6 +44,8 @@ ADD LINKS TO MIDTERM WEBPLAYERS AND GITHUB REPOS BELOW
 Mila Mikhitarova: http://lm2745.itch.io/cake-consumer // https://github.com/lm2745/Cake-Consumer
 
 Jenny Jiao Hsia http://q_dork.itch.io/midterm | https://github.com/cutedork/YogaGameMidterm
+
+Rameen Shafiee http://neemar.itch.io/midtermfinal
        
 Kong Huang http://konghuang.co/gamedev/midterm/Builds.html | https://github.com/wheressswaldo/NYU-Game-Dev-Studio
 
