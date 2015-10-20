@@ -54,6 +54,8 @@ Fay Koh http://faykoh.itch.io/souper-shopper | https://github.com/fayyaf/Midterm
 
 Michael Perez http://duhmichael.itch.io/bearly-home | still haven't had the courage to set up a new one help plz
 
+Léa Talbot: http://leatalbot.itch.io/midterm?secret=TP6OLiTkxrsryufdPc4zw7qk04E || https://github.com/LeaTalbot/Midterm
+
 ***
 
 ### WEEK 5B (homework due 10/6 TUES )
