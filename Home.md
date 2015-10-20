@@ -65,6 +65,8 @@ https://github.com/xyzheng/GameDevStudio/tree/master/Midterm
 
 Brandon Saunders https://github.com/bas511/OART1612 http://bas511.itch.io/midterm
 
+Aaron Keeth: http://aaronconpollo.itch.io/another-commute | https://github.com/aaronconpollo/midtermProjectMusic
+
 Samir Mohamed: http://igotdembombs.com/WebBuild/WebBuild.html
 https://github.com/SamirMohamedCS/GDSMidterm
 ***
