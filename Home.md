@@ -27,6 +27,22 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 8
+- REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
+
+### journal 8: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-8,-due-oct-27
+
+### make a proc gen tech demo: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/week-8-lab,-intro-to-procedural-generation
+
+***
+add links to proc gen demos below
+***
+
+   
+    
+      
+
+
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
 
 ### WEEK 6
