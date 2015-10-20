@@ -37,3 +37,21 @@ The project actually was prototyped with the player navigating two worlds relati
 If I had more time, I would have liked to develop the dream world more, to make it more surreal and strange. As well as offering objectives to complete in the dream world to allow the player to choose the option to wake up and start their day instead of going back to sleep.
 
 (Matthew Pon)
+
+***
+
+-talk about what your initial concept was
+  My initial concept was to make a game about making your way home while avoiding bears. It was supposed to be a very rigid maze, where you could only walk in lit areas to make it home. I eventually abandoned that idea due to my limited knowledge of coding, but found a good middle ground between my original concept and what I was able to make.
+
+-what difficulties did you face? how did you solve them, or did you never solve them?
+  The most difficult thing was getting the darn bears to face the right way while walking, and making sure they rotated correctly when turning around. Tweaking the numbers for time moving and movement speed was a lot tougher than i thought it would be. I solved them by getting Robert to help me for the most part...but Google and the Unity ref pages helped a lot too.
+
+-how did your project change over time? what design decisions did you make?
+  I originally started with a square area and I was really unhappy with how that looked in the orthographic view. I ended up scrapping my original layout for a rectangular one and I'm really happy with the outcome.
+
+-if you had more time, what else would you do?
+  I would have definitely added a lot more sound. I would've also made it so that the character would face whichever direction he's moving in, but I tried to focus on the bigger problems first. I would also make the map bigger, so that it wasn't so clear how to get to the end, as well as adding different kinds of routes for the bears. Making them chase you once you fall into their field of vision would be interesting, but I have no idea how I would even begin to code that, and it would turn into a different kind of game.
+
+Michael Perez
+
+***
