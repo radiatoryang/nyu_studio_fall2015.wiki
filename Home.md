@@ -45,8 +45,9 @@ Mila Mikhitarova: http://lm2745.itch.io/cake-consumer // https://github.com/lm27
 
 Jenny Jiao Hsia http://q_dork.itch.io/midterm | https://github.com/cutedork/YogaGameMidterm
        
-Kong Huang http://konghuang.co/gamedev/midterm/Builds.html | https://github.com/wheressswaldo/NYU-Game-Dev-Studio    
-            
+Kong Huang http://konghuang.co/gamedev/midterm/Builds.html | https://github.com/wheressswaldo/NYU-Game-Dev-Studio
+
+Matthew Pon http://tuna.itch.io/parasomnia | https://github.com/hatsuna/Game-Dev/tree/master/week05-07
 
 ***
 
