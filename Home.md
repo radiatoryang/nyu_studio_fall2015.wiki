@@ -47,7 +47,8 @@ Jenny Jiao Hsia http://q_dork.itch.io/midterm | https://github.com/cutedork/Yoga
        
 Kong Huang http://konghuang.co/gamedev/midterm/Builds.html | https://github.com/wheressswaldo/NYU-Game-Dev-Studio
 
-Matthew Pon http://tuna.itch.io/parasomnia | https://github.com/hatsuna/Game-Dev/tree/master/week05-07
+Matthew Pon http://tuna.itch.io/parasomnia   
+https://github.com/hatsuna/Game-Dev/tree/master/week05-07
 
 ***
 
