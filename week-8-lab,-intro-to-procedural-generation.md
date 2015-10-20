@@ -39,6 +39,7 @@ Else:
 
 # STEP 4) test it, tune it
 - put pathmaker.cs on a sphere, configure all the prefabs, and test it to make sure it works
+- tweak all the probabilities that you want
 - what % chance is there for a pathmaker to make a pathmaker? is that too high or too low?
 - randomize 2 more variables in Pathmaker.cs
 
