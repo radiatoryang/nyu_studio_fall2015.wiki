@@ -24,3 +24,16 @@ My initial concept was about a game about exploration in a city, where you had t
 ***
 
 My initial concept was a game where the player could move the character and would be able to control another object if an event occurred. One of the problems I encountered was that when the colliders of my rigidbody objects overlapped, one object would get pushed back constantly by another object. I didn't solve the problem but I could have just used only colliders on one object instead of rigidbodies on both. I was too far into the project to change the code though. At first, I wanted to model a bunch of different houses but as the project progressed, I discovered that I cannot, for the life of me, do anything properly or quick enough on Maya. I decided to create only one model of a house and duplicated it across the field. If I had more time, I would create better intro and outro screens and probably solve some of the problems I had. (Nick Zheng)
+
+***
+
+
+My initial concept came from an experience that at some level or another, I go through every morning. Teetering on the precipice of wakefulness and lucid dreaming, your alarm and real life calls you to wake up, but at an instinctual level, all you want to do is go back to sleep. While being pulled in both of these directions, you need to perform basic functions so that you can choose to either go back to sleep or get up and start your day. All the while being forced to navigate both your dream and your own apartment simultaneously.
+
+The largest difficulty I faced was having the player interacting and picking up objects. Eventually I just settled for a simpler system, and drastically reduced the amount of things the player could pick up.
+
+The project actually was prototyped with the player navigating two worlds relatively quickly. But outside of this feature, I didn't have a really good idea of what I wanted the player to do. Because of this, the game became a relatively simple "find the (not really) hidden objects" game.
+
+If I had more time, I would have liked to develop the dream world more, to make it more surreal and strange. As well as offering objectives to complete in the dream world to allow the player to choose the option to wake up and start their day instead of going back to sleep.
+
+(Matthew Pon)
