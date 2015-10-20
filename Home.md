@@ -45,7 +45,7 @@ Mila Mikhitarova: http://lm2745.itch.io/cake-consumer // https://github.com/lm27
 
 Jenny Jiao Hsia http://q_dork.itch.io/midterm | https://github.com/cutedork/YogaGameMidterm
 
-Rameen Shafiee http://neemar.itch.io/midtermfinal
+Rameen Shafiee http://neemar.itch.io/midtermfinal | https://github.com/neemar/MidTerm
        
 Kong Huang http://konghuang.co/gamedev/midterm/Builds.html | https://github.com/wheressswaldo/NYU-Game-Dev-Studio
 
@@ -54,7 +54,7 @@ https://github.com/hatsuna/Game-Dev/tree/master/week05-07
 
 Fay Koh http://faykoh.itch.io/souper-shopper | https://github.com/fayyaf/MidtermPrototype
 
-Michael Perez http://duhmichael.itch.io/bearly-home | https://github.com/duhmichael/MidtermProject
+Michael Perez http://duhmichael.itch.io/bearly-home | still haven't had the courage to set up a new one help plz
 
 Léa Talbot: http://leatalbot.itch.io/midterm?secret=TP6OLiTkxrsryufdPc4zw7qk04E || https://github.com/LeaTalbot/Midterm
 
