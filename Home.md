@@ -50,6 +50,8 @@ Kong Huang http://konghuang.co/gamedev/midterm/Builds.html | https://github.com/
 Matthew Pon http://tuna.itch.io/parasomnia   
 https://github.com/hatsuna/Game-Dev/tree/master/week05-07
 
+Fay Koh http://faykoh.itch.io/souper-shopper | https://github.com/fayyaf/MidtermPrototype
+
 ***
 
 ### WEEK 5B (homework due 10/6 TUES )
