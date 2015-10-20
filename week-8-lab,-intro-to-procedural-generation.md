@@ -41,7 +41,7 @@ Else:
 - put pathmaker.cs on a sphere, configure all the prefabs, and test it to make sure it works
 - tweak all the probabilities that you want
 - what % chance is there for a pathmaker to make a pathmaker? is that too high or too low?
-- randomize 2 more variables in Pathmaker.cs
+- randomize 2 more variables in Pathmaker.cs, made do it in "Start()" ?
 
 # STEP 5) art pass, usability pass
 - move the game camera to a position high in the world, and then point it down, so we can see your world
