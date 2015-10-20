@@ -57,6 +57,9 @@ Michael Perez http://duhmichael.itch.io/bearly-home | still haven't had the cour
 Léa Talbot: http://leatalbot.itch.io/midterm?secret=TP6OLiTkxrsryufdPc4zw7qk04E || https://github.com/LeaTalbot/Midterm
 
 Rafael Mota:http://photonmoton.itch.io/spermanencetestbuild
+
+Nick Zheng: http://nzheng.itch.io/midterm?secret=zUTcQm9UvjIzVXbGerP0HcZHz7k
+
 ***
 
 ### WEEK 5B (homework due 10/6 TUES )
