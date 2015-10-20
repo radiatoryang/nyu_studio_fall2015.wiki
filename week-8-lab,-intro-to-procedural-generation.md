@@ -21,7 +21,8 @@ Drag the floor object into a scene, then make it into a prefab by dragging it in
 DECLARE CLASS MEMBER VARIABLES:
 Declare a private integer called counter that starts at 0;
 Declare a public Transform called floorPrefab, assign the prefab in inspector;
-Declare a public Transform called pathmakerPrefab, assign the prefab in inspector;
+Declare a public Transform called pathmakerPrefab, assign the prefab in inspector; 
+// you'll have to make a "pathmaker" prefab later
 
 UPDATE:
 If counter is less than 50, then:
