@@ -55,3 +55,12 @@ If I had more time, I would have liked to develop the dream world more, to make 
 Michael Perez
 
 ***
+
+My initial concept was a game about stacking objects and jumping on them in order to reach a platform where the goal was. I had a lot of difficulty with the movement controls and fine-tuning of the weight of the boxes and the player’s jump drag. I was able to solve them by changing and tweaking a lot of the numbers until the game felt right. I wasn’t sure about the character’s somewhat floaty movement and I was initially going to fix it, but a lot of my playtestsers liked the movement so I ended up keeping it.
+
+My project didn’t change all that much over time. I was able to implement mostly everything that I wanted. I added an opening scene and two different ending scenes which I hadn’t originally considered in my initial concept. Design-wise, I originally wanted the boxes to look more like crates and also wanted a more realistic look, but I found that it didn’t fit with the more abstract models I made in Maya.
+
+If I had more time, I would make a door that the player would exit through once they grab the goal object (soup). I would also play around with player perspective and see how the game would look and feel from a first person point of view.
+(Fay Koh)
+
+***
