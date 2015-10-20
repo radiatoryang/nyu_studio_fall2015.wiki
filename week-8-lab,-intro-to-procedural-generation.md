@@ -31,7 +31,7 @@ If counter is less than 50, then:
     ... Else if number is 0.95f-1.0f, then instantiate a pathmakerPrefab clone at current position;
 
     Instantiate a floorPrefab clone at current position;
-    Move forward (in local space) by 5 units;
+    Move forward (in local space, relative to direction I'm facing) by 5 units;
     Increment counter;
 Else:
     Destroy self;
