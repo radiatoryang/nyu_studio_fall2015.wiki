@@ -52,6 +52,8 @@ https://github.com/hatsuna/Game-Dev/tree/master/week05-07
 
 Fay Koh http://faykoh.itch.io/souper-shopper | https://github.com/fayyaf/MidtermPrototype
 
+Michael Perez http://duhmichael.itch.io/bearly-home | still haven't had the courage to set up a new one help plz
+
 ***
 
 ### WEEK 5B (homework due 10/6 TUES )
