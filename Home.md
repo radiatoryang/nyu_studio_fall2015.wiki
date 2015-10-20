@@ -72,6 +72,9 @@ https://github.com/SamirMohamedCS/GDSMidterm
 
 Andy Liu: http://azcryte.itch.io/drivers-license-test-simulator
 https://github.com/Azcryte/Drivers-Test-Simulator
+
+Lucy Ungaro: http://lucyu.itch.io/balance
+https://github.com/lucyungaro/balance
 ***
 
 ### WEEK 5B (homework due 10/6 TUES )
