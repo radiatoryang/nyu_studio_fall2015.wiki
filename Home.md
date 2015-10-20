@@ -64,6 +64,9 @@ Nick Zheng: http://nzheng.itch.io/midterm?secret=zUTcQm9UvjIzVXbGerP0HcZHz7k
 https://github.com/xyzheng/GameDevStudio/tree/master/Midterm
 
 Brandon Saunders https://github.com/bas511/OART1612 http://bas511.itch.io/midterm
+
+Samir Mohamed: http://igotdembombs.com/WebBuild/WebBuild.html
+https://github.com/SamirMohamedCS/GDSMidterm
 ***
 
 ### WEEK 5B (homework due 10/6 TUES )
