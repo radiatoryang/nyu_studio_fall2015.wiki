@@ -38,6 +38,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 add links to proc gen demos below
 ***
 
+Nick Zheng - http://nzheng.itch.io/procedural-generation?secret=S9JVAC5XyTkxBEgRv1lMdGCDA
+https://github.com/xyzheng/GameDevStudio/tree/master/Procedural
    
     
       
