@@ -91,6 +91,9 @@ https://github.com/Azcryte/Drivers-Test-Simulator
 
 Lucy Ungaro: http://lucyu.itch.io/balance
 https://github.com/lucyungaro/balance
+
+Aran Atsuo: http://xexexe.itch.io/shower
+https://github.com/xexexe999/MIDTERM
 ***
 
 ### WEEK 5B (homework due 10/6 TUES )
