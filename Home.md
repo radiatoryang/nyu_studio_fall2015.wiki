@@ -41,7 +41,8 @@ add links to proc gen demos below
 Nick Zheng - http://nzheng.itch.io/procedural-generation?secret=S9JVAC5XyTkxBEgRv1lMdGCDA
 https://github.com/xyzheng/GameDevStudio/tree/master/Procedural
    
-    
+Kong Huang - http://konghuang.co/gamedev/week08hw/Builds.html
+https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week08
       
 
 
