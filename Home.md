@@ -53,6 +53,10 @@ Mila Mikhitarova - http://lm2745.itch.io/procedural-generation //  https://githu
 Andy Liu - http://azcryte.itch.io/procedural-generation-demo
 https://github.com/Azcryte/Game-Dev---Procedural-Generation-Demo
 
+Aran Atsuo- http://xexexe.itch.io/proc
+https://github.com/xexexe999/proce.git 
+
+
 ***
 
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
