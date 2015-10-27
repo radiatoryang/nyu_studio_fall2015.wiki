@@ -98,3 +98,11 @@ I don't believe he spent too much time on this problem.  However, the Blue Noise
 (Rafael Mota)
 
 ***
+He named this issue the Nebraska problem after driving through Nebraska and seeing the ways rows of crops create gaps at certain angles. His Blue Noise patterns also created row shaped gaps. 
+
+His position at a AAA company might be core engineer programmer, because he's creating code that will span throughout the whole game. He has an interesting position because he has to think both from a STEM point of view and from an aesthetic one, and blend the two to achieve his goals. 
+
+The solution that he finally went with was to re-approach from the beginning. Instead of creating fixes, he went back and re-did it entirely. He used staggered concentric circles rather than leaving it up to randomness, because in the end randomness always created strange artifacts and he wanted to be able to control the look more to get a really even feel. 
+
+He definitely spent a lot of time and stress on this problem. Honestly, I don't feel like having some slight linear gaps in plants makes them not look realistic. I'm sure there's a lot that I don't know that might make it a larger problem later though. In the end it was worth it for him to have this problem-solving experience, if anything more to understand his thinking better than the actual outcome of the game. 
+(Madeline Falacci)
