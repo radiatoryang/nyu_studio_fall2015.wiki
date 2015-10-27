@@ -62,3 +62,9 @@ He said it himself that oftentimes it pays to ask why he’s doing things the wa
 
 Michael Perez
 ***
+
+Muratori calls it "The Nebraska Problem" because the grass placement in the Witness resembled the gaps between corn rows as seen during his trip to Nebraska. As for Muratori's AAA job title, I think he would be an engine programmer because he mainly works on algorithms and optimization.
+
+In the end he ended up using a concentric intersection pattern with staggered rings as opposed to lines, which causes a more irregular and natural appearance. I believe that he spent too much time on this problem, but the work done on this problem probably gave him insights for future development, so I think it was worth the time invested. (Kong Huang)
+
+***
