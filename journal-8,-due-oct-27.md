@@ -27,3 +27,11 @@ I think it probably was a bit too much time spent on this problem when it comes 
 (Léa Talbot)
 
 ***
+
+Muratori refers to this as the "Nebraska Problem" because it reminded him of driving through Nebraska roads looking out at the cornfields, which while appeared dense, there were select angles from which one could notice the gaps between rows.
+
+The description for "The Door Problem" that fits Muratori the closest seems to be Core Engine Programmer- he's working on optimizing getting a 'random' feel to the plants (i.e., without gaps) without putting too much of a strain on the system performance.
+
+In the end, Muratori aligns the bushes in concentric circles, but staggering every third row. This way, he can cover gaps but still use less bushes than a random algorithm. I think Muratori spent exactly the right amount of time on this project. Though it seems disproportinate when looking at the small picture, this problem is pretty modular and now there is an easier way to solve countless are problems that fit this archetype. (Brandon Saunders)
+
+***
