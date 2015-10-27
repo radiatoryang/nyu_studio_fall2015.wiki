@@ -40,3 +40,12 @@ In the end, Muratori aligns the bushes in concentric circles, but staggering eve
 Muratori calls this “The Nebraska Problem” in reference to when he was driving on a highway in Nebraska and noticed that at certain angles, one could see the narrow gaps between dense rows of corn. In reference to “The Door Problem,” Muratori’s job description fits that of a Core Engine Programmer, because he worked to optimize code that allowed for more believable grass patterns. The implementation Muratori used in the end was Staggered Concentric Intersection Packing, which is a regular pattern formed by small concentric rings staggering every third row and reducing the gaps between the grass. I personally believe that Muratori could have concentrated his efforts on something more detrimental to the project, but the notion that he set out to resolve an issue that no one else had attempted to figure out is very admirable. (Mila Mikhitarova) 
 
 ***
+
+
+He calls it that because he was in Nebraska driving past cornfields and noticed that "from many angles, they just look like a field of corn, but as you hit just the right angle, they suddenly look very regular and you can see the long, narrow gap between rows". This resembled a problem that he perceived with the blue noise patttern-generation method he was using to place grass in "The Witness", namely that the grass placement tended to leave visible gaps which would be visible even from a not-overly-downward angle. 
+
+He'd be a programmer of some sort, since hes working with the code that runs the game.
+
+He chose to use the 'staggered concentric intersection' method. It fufilled his requirements of providing even coverage without appearing overly regular or requiring an excessive number of points.
+
+He did seem to be spending an obsessive amount of time and energy on it, relative to the amount of change he affected from the initial blue noise plan. On the other hand, it might be worth it in the context of a game like "The Witness", in which the player's 'immersion' seems to be at a premium. The solution fits the 'artificially natural' aesthetic of the game, both visually and in its method.  Furthermore, it is likely that there will be many similar situations in making "The Witness" that will require some form of pattern generation, so preemptively going through the various permutations and getting a feel for their differences seems worthwhile. (Aran Atsuo)
