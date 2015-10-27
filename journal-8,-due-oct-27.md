@@ -35,3 +35,8 @@ The description for "The Door Problem" that fits Muratori the closest seems to b
 In the end, Muratori aligns the bushes in concentric circles, but staggering every third row. This way, he can cover gaps but still use less bushes than a random algorithm. I think Muratori spent exactly the right amount of time on this project. Though it seems disproportinate when looking at the small picture, this problem is pretty modular and now there is an easier way to solve countless are problems that fit this archetype. (Brandon Saunders)
 
 ***
+
+
+Muratori calls this “The Nebraska Problem” in reference to when he was driving on a highway in Nebraska and noticed that at certain angles, one could see the narrow gaps between dense rows of corn. In reference to “The Door Problem,” Muratori’s job description fits that of a Core Engine Programmer, because he worked to optimize code that allowed for more believable grass patterns. The implementation Muratori used in the end was Staggered Concentric Intersection Packing, which is a regular pattern formed by small concentric rings staggering every third row and reducing the gaps between the grass. I personally believe that Muratori could have concentrated his efforts on something more detrimental to the project, but the notion that he set out to resolve an issue that no one else had attempted to figure out is very admirable. (Mila Mikhitarova) 
+
+***
