@@ -50,6 +50,9 @@ Léa Talbot - http://leatalbot.itch.io/procedural-generation?secret=YJ6yA07CYd9Y
 
 Mila Mikhitarova - http://lm2745.itch.io/procedural-generation //  https://github.com/lm2745/ProceduralGeneration 
 
+Andy Liu - http://azcryte.itch.io/procedural-generation-demo
+https://github.com/Azcryte/Game-Dev---Procedural-Generation-Demo
+
 ***
 
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
