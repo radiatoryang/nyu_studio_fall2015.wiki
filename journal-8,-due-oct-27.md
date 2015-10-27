@@ -49,3 +49,16 @@ He'd be a programmer of some sort, since hes working with the code that runs the
 He chose to use the 'staggered concentric intersection' method. It fufilled his requirements of providing even coverage without appearing overly regular or requiring an excessive number of points.
 
 He did seem to be spending an obsessive amount of time and energy on it, relative to the amount of change he affected from the initial blue noise plan. On the other hand, it might be worth it in the context of a game like "The Witness", in which the player's 'immersion' seems to be at a premium. The solution fits the 'artificially natural' aesthetic of the game, both visually and in its method.  Furthermore, it is likely that there will be many similar situations in making "The Witness" that will require some form of pattern generation, so preemptively going through the various permutations and getting a feel for their differences seems worthwhile. (Aran Atsuo)
+
+***
+
+Muratori spent a lot of time in the back seat of a car driving down a Nebraska highway, and while looking out the window he noticed that at just the right angle you could see long gaps between the rows in the cornfields.
+
+If this were “The Grass Problem” he’d be somewhere between Core Engine programmer and Tools Programmer.
+
+In the end he realized that randomization is actually contributing to the problem, instead of helping against it. He realized that if he were to use curves, straight lines would never form. The final implementation he used is ‘staggered concentric intersection’ which is a bunch of tech words I don’t fully understand, but I think it basically boils down to a bunch of smaller curves/rings, and every few curves they’re staggered so that the distribution looks more natural and not so stiff.
+
+He said it himself that oftentimes it pays to ask why he’s doing things the way he’s doing it, and it seems like he learned a lot from working through this problem and probably helped a lot of his readers learn something as well. Perhaps once the game comes out we’ll know if it was worth it or not, but he reached his goal and is content with the outcome so I don’t see it as wasting or spending too much time.
+
+Michael Perez
+***
