@@ -76,3 +76,9 @@ Muratori’s AAA title would be the core engine programmer, because he takes on 
 I think that Muratori’s time was well spent on resolving this problem. However, the decision to push back his deadline would depend on the consequences of that delay. For example, I believe that if the release of the game would need to be pushed back, the better decision would have been to shelve the issue for resolving for a future optimization patch, if possible. (Andy Liu)
 
 ***
+
+Nebraski is full of boring corn fields that when viewed at certain angles, makes the some of the corn look linear which makes the gaps between the corn more apparent.
+Muratori would be the Lead Environment Engine Programmer (I made a new title just for him).
+In the end, Muratori went with the original solution, which was based on blue noise. He decides that his new algorithm, staggered concentric circles, is best, but doesn’t use it because there are too many things to consider when implementing it. He says “…nor am I sure it’s worth it to go back and put it into The Witness, due to the potential complexity of making it work with all the other grass planting features.”
+In terms of being a good learned person and programmer, I would say Muratori spent an appropriate amount of time. He followed his passion which is cool. In terms of the project, if he had to be compensated for that time (which is unclear, it seems like he spends a lot of his free time on it), I would definitely say he spent way too much time on it considering he’s probably not going to use his new solution anyway. If he could leave both solutions in and let a designer decide when to use which one, I think that would be best.
+(Samir Mohamed)
