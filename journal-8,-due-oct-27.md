@@ -85,3 +85,16 @@ In the end, Muratori went with the original solution, which was based on blue no
 
 In terms of being a good learned person and programmer, I would say Muratori spent an appropriate amount of time. He followed his passion which is cool. In terms of the project, if he had to be compensated for that time (which is unclear, it seems like he spends a lot of his free time on it), I would definitely say he spent way too much time on it considering he’s probably not going to use his new solution anyway. If he could leave both solutions in and let a designer decide when to use which one, I think that would be best.
 (Samir Mohamed)
+
+***
+
+Muratori calls his dilemma "The Nebraska Problem" because it reminded him of when he was driving past a corn field in Nebraska. Depending on the angle in which he faced the field there was a chance to encounter an empty row.  The same problem cropped up in his random generator algorithm "blue noise."  Depending on the angle of the camera there were various gaps that appeared further out.
+
+His position would most likely be core engine programmer.
+
+In the end he opts to use a staggered concentric pattern.  He had found that using the brute-force random algorithm there was alot less control in the hands of the designer leading to undesired or less optimal results.  The best thing to get around it was to provide the illusion of randomness to allow for some control of the space.
+
+I don't believe he spent too much time on this problem.  However, the Blue Noise implementation basically did what he needed. So, if this were a case of pushing the deadline for release of the game over this, I would not have done it.  He solved a great problem that I myself will definitely use and take into consideration;however, it definitely feels like a problem I would work on on my own time not one that I would risk the development of the rest of a game on. 
+(Rafael Mota)
+
+***
