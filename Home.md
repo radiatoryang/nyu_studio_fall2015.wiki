@@ -72,6 +72,8 @@ Lucy Ungaro - http://lucyu.itch.io/horrogen
 Samir Mohamed - http://igotdembombs.itch.io/poofloormaker
 https://github.com/SamirMohamedCS/PooFloorMaker
 
+Matthew Pon - http://tuna.itch.io/procedural-levelmaker   
+https://github.com/hatsuna/Game-Dev/tree/master/week08
 ***
 
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
