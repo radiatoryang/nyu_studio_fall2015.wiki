@@ -116,3 +116,12 @@ He definitely spent a lot of time and stress on this problem. Honestly, I don't 
 ***
 
 Moratoria calls it “The Nebraska Problem” because he was pondering in his car in Nebraska when he noticed that cornfields have gaps between rows, similar to the issue in The Witness. Moratoria seems to closest to the description of a Core Engine Programmer. He tried to avoid using excessive points and covered gaps from a distance. In the end, he used a concentric intersection packing, staggering every third row. I feel he spent just enough time on the problem because he created a solution others could use for the same problem and perhaps he has other uses for it in the future. (Nick Zheng)
+
+***
+
+It’s called the Nebraska Problem because Muratori was sitting in the back seat of a car in Nebraska and looked out the window at the cornfields and noticed that the rows of corn have exactly the same property: when he looked at them at a particular angle, the cornrows suddenly look very regular and he could see these long, narrow gaps between the rows. In this case, it totally gave away this illusion of dense coverage. 
+I think Muratori’s AAA job title would be a cross between environment artist and some sort of programmer. I guess he would have to do (or at least be pretty familiar with) some of the core engine programming too. 
+In the end, he uses staggered concentric intersection packing because it gave him the look he wanted. 
+I definitely think it was worth it. He even says so himself: “In this case, I’m very glad I did [push], because it opened up a new way of thinking about patterns for me, and I strongly suspect that, even if I don’t use this particular pattern in the future, my deeper appreciation for regular vs. randomized approaches in general will likely pay dividends in a number of other contexts.” (Jenny Jiao Hsia)
+
+***
