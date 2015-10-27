@@ -83,6 +83,17 @@ I think that Muratori’s time was well spent on resolving this problem. However
 
 ***
 
+The Nebraska Problem refers to a problem with the game’s blue noise generation and the fact that it leaves visible gaps if seen from the right angle, very similar to cornfields in Nebraska that for the most part look like full fields of corn. But if seen from a certain angle, you can see straight down the rows causing a gap in the cohesive feel of the cornfield. This also can affect the way someone perceives the world and grass in The Witness.
+
+Muratori’s job title would probably be something along the lines of a core engine programmer. The post talks a lot about optimization and algorithms and all the stuff I’m not interested in, so that’s a hundred percent the job of an engine programmer or something similar.
+
+Muratori ended up using concentric circles to solve the problem. He arranged the grass in these circles than staggered every third row. This covers the gaps, where still being more optimized than a more complicated algorithm. 
+
+He definitely spent too much time on the problem. Like, it’s great that the grass doesn’t have noticeable gaps, but there HAD to be more pressing issues that he could have been working on. From a business perspective, if he was paid for all this, that’s a really expensive fix for a problem that isn’t that important. (Aaron Keeth)
+
+
+***
+
 Nebraski is full of boring corn fields that when viewed at certain angles, makes the some of the corn look linear which makes the gaps between the corn more apparent.
 
 Muratori would be the Lead Environment Engine Programmer (I made a new title just for him).
