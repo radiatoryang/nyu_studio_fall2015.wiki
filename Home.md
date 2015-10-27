@@ -67,7 +67,7 @@ Jenny Jiao Hsia - http://q_dork.itch.io/proc-gen-picnic-gen | https://github.com
 
 Rafael Mota - http://photonmoton.itch.io/procedural
 
-Lucy Ungaro - http://lucyu.itch.io/horrogen
+Lucy Ungaro - http://lucyu.itch.io/horrogen  | https://github.com/lucyUngaro/HorrorGen
 
 Samir Mohamed - http://igotdembombs.itch.io/poofloormaker
 https://github.com/SamirMohamedCS/PooFloorMaker
