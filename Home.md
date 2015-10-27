@@ -59,6 +59,7 @@ https://github.com/xexexe999/proce.git
 Michael Perez- http://duhmichael.itch.io/procedural-generations
 https://github.com/duhmichael/proceduralgeneration
 
+Fay Koh - http://faykoh.itch.io/procedural-generator | https://github.com/fayyaf/proceduralgeneration
 ***
 
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
