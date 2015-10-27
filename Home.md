@@ -48,6 +48,8 @@ Brandon Saunders - bas511.itch.io/hw8
    
 Léa Talbot - http://leatalbot.itch.io/procedural-generation?secret=YJ6yA07CYd9YdY3bMkOSsSZ27s || https://github.com/LeaTalbot/Procedural-Generation   
 
+Mila Mikhitarova - http://lm2745.itch.io/procedural- //  https://github.com/lm2745/ProceduralGeneration 
+
 ***
 
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
