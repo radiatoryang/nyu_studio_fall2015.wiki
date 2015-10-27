@@ -18,3 +18,12 @@ Muratori’s AAA job title would probably be a Core Engine Programmer because he
 Muratori uses Staggered Concentric Intersection Packing in the end. The way that it is set up, offsetting the radius of every third concentric ring reduces the gap between the grass and also the regularity of the pattern. Thus. Muratori got the result that he was looking for: grass that covered an area without obvious rows or weird gaps except at the current position the player is standing.
 
 While Muratori did spend a lot of time on this problem, I think that his efforts were worthwhile in the long run (short term, it might not have been worth it especially since he had a deadline). He spent a decent amount of time on this problem because, as he mentions, he didn’t know of any noise theories that could fix it; he chose to experiment with different methods in order to solve an issue that no one else had tried to figure out before. (Fay Koh)
+
+***
+
+Muratori refers to the pattern produced by the perfectly aligned cornfields of Nebraska to define a problem he encountered while programming: as he was trying to create a natural looking patch of grass, he noticed it was actually difficult to avoid the same aligned effect that would betray the presence of the underlying algorithm. He finally realized that to create the illusion of a random pattern, randomness is not actually the best option (or the most optimal one.) He ended up using a “staggered concentric intersection packing” which basically creates a regular pattern of small concentric rings (it vaguely looks like scales) that does the job.
+I think it probably was a bit too much time spent on this problem when it comes to the project he was working on; a lot of this energy could have been relocated somewhere else where it was more needed. However, if that’s the thing he likes to do in his spare time, by all means he could have spent a lifetime on it.
+“Core Engine Programmer” sounds a bit similar to what he's doing here. He was working with the code to make a believable grass pattern using as little points as possible, obviously for the other people working on the project to use. 
+(Léa Talbot)
+
+***
