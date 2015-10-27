@@ -63,6 +63,8 @@ Fay Koh - http://faykoh.itch.io/procedural-generator | https://github.com/fayyaf
 
 Jenny Jiao Hsia - http://q_dork.itch.io/proc-gen-picnic-gen | https://github.com/cutedork/ProcGenAssignment
 
+Rafael Mota - http://photonmoton.itch.io/procedural
+
 ***
 
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
