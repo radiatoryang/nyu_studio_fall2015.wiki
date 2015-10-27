@@ -43,8 +43,10 @@ https://github.com/xyzheng/GameDevStudio/tree/master/Procedural
    
 Kong Huang - http://konghuang.co/gamedev/week08hw/Builds.html
 https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week08
-      
+   
+Léa Talbot - http://leatalbot.itch.io/procedural-generation?secret=YJ6yA07CYd9YdY3bMkOSsSZ27s || https://github.com/LeaTalbot/Procedural-Generation   
 
+***
 
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
 
