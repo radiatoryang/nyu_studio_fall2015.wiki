@@ -56,6 +56,8 @@ https://github.com/Azcryte/Game-Dev---Procedural-Generation-Demo
 Aran Atsuo- http://xexexe.itch.io/proc
 https://github.com/xexexe999/proce.git 
 
+Michael Perez- http://duhmichael.itch.io/procedural-generations
+https://github.com/duhmichael/proceduralgeneration
 
 ***
 
