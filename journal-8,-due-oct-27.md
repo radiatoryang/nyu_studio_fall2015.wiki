@@ -68,3 +68,11 @@ Muratori calls it "The Nebraska Problem" because the grass placement in the Witn
 In the end he ended up using a concentric intersection pattern with staggered rings as opposed to lines, which causes a more irregular and natural appearance. I believe that he spent too much time on this problem, but the work done on this problem probably gave him insights for future development, so I think it was worth the time invested. (Kong Huang)
 
 ***
+
+Muratori calls his problem “The Nebraska Problem” because the gaps between his generated grass reminded him of the gaps between the rows of corn that he saw while in a car while it drove down highways in Nebraska. 
+
+Muratori’s AAA title would be the core engine programmer, because he takes on the job of optimizing the grass generating algorithm so that it resulted in a more aesthetically pleasing scene as well as fewer grass textures to render. In order to achieve this, Muratori took a concentric intersection implementation and offset the radius every third ring. The result is a staggered concentric intersection pattern. This pattern got rid of the avoidable gaps as well as needing a fewer number of points to do it. 
+
+I think that Muratori’s time was well spent on resolving this problem. However, the decision to push back his deadline would depend on the consequences of that delay. For example, I believe that if the release of the game would need to be pushed back, the better decision would have been to shelve the issue for resolving for a future optimization patch, if possible. (Andy Liu)
+
+***
