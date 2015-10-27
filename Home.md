@@ -69,6 +69,9 @@ Rafael Mota - http://photonmoton.itch.io/procedural
 
 Lucy Ungaro - http://lucyu.itch.io/horrogen
 
+Samir Mohamed - http://igotdembombs.itch.io/poofloormaker
+https://github.com/SamirMohamedCS/PooFloorMaker
+
 ***
 
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
