@@ -112,3 +112,7 @@ The solution that he finally went with was to re-approach from the beginning. In
 
 He definitely spent a lot of time and stress on this problem. Honestly, I don't feel like having some slight linear gaps in plants makes them not look realistic. I'm sure there's a lot that I don't know that might make it a larger problem later though. In the end it was worth it for him to have this problem-solving experience, if anything more to understand his thinking better than the actual outcome of the game. 
 (Madeline Falacci)
+
+***
+
+Moratoria calls it “The Nebraska Problem” because he was pondering in his car in Nebraska when he noticed that cornfields have gaps between rows, similar to the issue in The Witness. Moratoria seems to closest to the description of a Core Engine Programmer. He tried to avoid using excessive points and covered gaps from a distance. In the end, he used a concentric intersection packing, staggering every third row. I feel he spent just enough time on the problem because he created a solution others could use for the same problem and perhaps he has other uses for it in the future. (Nick Zheng)
