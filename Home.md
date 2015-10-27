@@ -65,6 +65,8 @@ Jenny Jiao Hsia - http://q_dork.itch.io/proc-gen-picnic-gen | https://github.com
 
 Rafael Mota - http://photonmoton.itch.io/procedural
 
+Lucy Ungaro - http://lucyu.itch.io/horrogen
+
 ***
 
 ### UPDATE, Oct 14: MIDTERM IS NOW DUE NEXT-NEXT WEEK (TUESDAY, 10/20)
