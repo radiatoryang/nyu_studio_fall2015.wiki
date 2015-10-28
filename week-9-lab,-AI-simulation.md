@@ -1,0 +1,91 @@
+### summary:
+
+Make an "AI simulation" tech demo, consisting of a Cat and a Mouse.
+* If the Mouse sees the Cat, it will turn 180 degrees and run away.
+* If the Cat sees the Mouse, it will run toward the Mouse.
+* If the Cat catches the Mouse, teleport the Mouse to a new position.
+
+# prototype - basic movement
+
+Both the Cat and the Mouse will use the same basic movement script.
+Translate this pseudocode into C#:
+
+<pre>
+Movement.cs script:
+
+FIXED UPDATE:
+Add a physics force going forward (to always move forward)
+Raycast 3 units in front of me:
+	if Raycast is TRUE, then randomly turn 45 degrees left or right (around Y axis)
+</pre>
+
+Put the script on a Cube with a Rigidbody. Make it into a prefab.
+Configure any Rigidbody constraints or properties, and test.
+Make a simple maze using Unity cubes, like we practiced in class.
+
+***
+
+# prototype - AI senses
+
+Make two copies of the PREFAB. We will use it as a base for 2 different prefabs:
+"Cat" and "Mouse"... Give the Cat a "Cat" tag, and give Mouse a "Mouse" tag.
+
+Then translate this pseudocode into C#, prototype, and test.
+* TIP: To calculate the angle between two directions, use Vector3.Angle() ... look it up
+
+The MOUSE should have a "Movement.cs" script AND a "Mouse.cs" script on it!
+
+<pre>
+Mouse.cs script:
+
+declare a public variable, of type Transform, called "cat"
+
+FIXED UPDATE:
+declare a var of type Vector3, called "directionToCat", set to a vector that goes from [current position] to [cat's current position]
+if the angle between [current forward direction] vs. [directionToCat] is less than 180 degrees, then...
+	declare a var of type Ray, called "mouseRay" that starts from [current position] and goes toward [cat's current position]
+	declare a var of type RaycastHit, called "mouseRayHitInfo"
+	if raycast with mouseRay and mouseRayHitInfo is TRUE, then...
+		if mouseRayHitInfo.collider.tag is exactly equal to the word "Cat"...
+			rotate 180 degrees around Y axis (tell mouse to run away!)
+</pre>
+
+The CAT should have a "Movement.cs" script AND a "Cat.cs" script on it!
+
+<pre>
+Cat.cs script:
+
+declare a public variable, of type Transform, called "mouse"
+
+FIXED UPDATE:
+declare a var of type Vector3, called "directionToMouse", set to a vector that goes from [current position] to [mouse's current position]
+if the angle between [current forward direction] vs. [directionToMouse] is less than 90 degrees, then...
+	declare a var of type Ray, called "catRay" that starts from [current position] and goes toward [mouse's current position]
+	declare a var of type RaycastHit, called "catRayHitInfo"
+	if raycast with catRay and catRayHitInfo is TRUE...
+		if catRayHitInfo.collider.tag is exactly equal to the word "Mouse"...
+			if catRayHitInfo.distance is less than 5...
+				then teleport the mouse to a random position in the level (caught the mouse!)
+			else...
+				apply more physics force TOWARD [mouse's current position] (chase it!)
+</pre>
+
+Configure, test, and tune in Unity. Make sure they're working.
+You might have to make the maze simpler or more complex for your tests.
+
+***
+
+# tune it
+- give the Mouse and Cat different movement speeds, but keep them using the same Movement.cs script! DO NOT make copies like "MouseMovement.cs" etc. that is exactly the opposite of what we're trying to learn to do
+- tune the Cat and Mouse vision cones... what variable controls how widely they can see? which values feel good to you?
+- OPTIONAL: give the Cat and/or Mouse an additional distance check, so that they only react if they are within __ units of each other
+		
+***
+		
+# personalize it / art pass it
+- move the Main Camera into a top-down view so we can get a good view of the action
+- in Maya, and model and paint a "CAT" and a "MOUSE"... be creative, the CAT can be a DONALD TRUMP and the MOUSE can be MONEY, etc.
+- add a Restart button with a UI Button element, that we can click to restart
+- add a cat sound for when it sees the mouse (find on FreeSound.org, generate with BFXR, or record on your own mic with Audacity)
+- add a mouse sound for when it sees the cat
+- add a sound for when the cat catches the mouse
