@@ -1,14 +1,13 @@
 ### summary:
 
 Make an "AI simulation" tech demo, consisting of a Cat and a Mouse.
-* If the Mouse sees the Cat, it will turn 180 degrees and run away.
+* If the Mouse sees the Cat, it will run away.
 * If the Cat sees the Mouse, it will run toward the Mouse.
-* If the Cat catches the Mouse, teleport the Mouse to a new position.
+* If the Cat catches the Mouse, destroy the Mouse object.
 
 # prototype - basic movement
 
-Both the Cat and the Mouse will use the same basic movement script.
-Translate this pseudocode into C#:
+Both the Cat and the Mouse will use the same basic movement script. Translate this pseudocode into C#:
 
 <pre>
 Movement.cs script:
@@ -20,7 +19,7 @@ if Raycast with moveRay for 3 units is TRUE... (if there is an obstacle in front
      then randomly turn 90 degrees left or right (around Y axis)
 </pre>
 
-* Put the script on a SPHERE with a Rigidbody. Make it into a prefab.
+* Put the script on a SPHERE with a Rigidbody.
 * Configure any Rigidbody constraints or properties, and test with this script.
 * Make a simple maze using Unity cubes, like we practiced in class.
 
@@ -28,7 +27,7 @@ if Raycast with moveRay for 3 units is TRUE... (if there is an obstacle in front
 
 # prototype - AI senses
 
-Make two copies of the PREFAB. We will use it as a base for 2 different prefabs:
+Make two copies of the Sphere you prototyped... we are using it as a base for 2 different prefabs:
 "Cat" and "Mouse"... Give the Cat a "Cat" tag, and give Mouse a "Mouse" tag.
 
 Then translate this pseudocode into C#, prototype, and test.
