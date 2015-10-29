@@ -21,7 +21,7 @@ if Raycast with moveRay for 3 units is TRUE... (if there is an obstacle in front
 
 * Put the script on a SPHERE with a Rigidbody.
 * Configure any Rigidbody constraints. Set rigidbody's Collision Detection to "Continuous Dynamic". Test with this script.
-* Make a Physics material with very low friction values, and set friction combine to "minimum", then assign the physics material to the sphere collider. This will help prevent it from getting stuck on walls.
+* Make a Physics Material with very low friction values, and set friction combine to "minimum", then assign the physics material to the sphere collider. This will help prevent it from getting stuck on walls.
 * Make a simple maze using Unity cubes, like we practiced in class.
 
 ***
