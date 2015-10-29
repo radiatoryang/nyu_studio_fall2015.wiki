@@ -85,8 +85,8 @@ You might have to make the maze simpler or more complex for your tests.
 		
 # personalize it / art pass it
 - move the Main Camera into a top-down view so we can get a good view of the action
-- in Maya, and model and paint a "CAT" and a "MOUSE"... be creative, the CAT can be a DONALD TRUMP and the MOUSE can be MONEY, etc.
-- add a Restart button with a UI Button element, that we can click to restart
+- in Maya, model and paint a "CAT" and a "MOUSE"... be creative!!!! for example, the CAT can be a DONALD TRUMP and the MOUSE can be TRUMP'S DAD'S MONEY, etc.
+- add a Restart button with a UI Button element, that the player can click to restart the whole thing
 - add a cat sound for when it sees the mouse (find on FreeSound.org, generate with BFXR, or record on your own mic with Audacity)
 - add a mouse sound for when it sees the cat
 - add a sound for when the cat catches the mouse
