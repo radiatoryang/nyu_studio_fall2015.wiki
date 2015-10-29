@@ -89,7 +89,7 @@ You might have to make the maze simpler or more complex for your tests.
 # personalize it / art pass it
 - move the Main Camera into a top-down view so we can get a good view of the action
 - in Maya, model and paint a "CAT" and a "MOUSE"... be creative!!!! for example, the CAT can be a DONALD TRUMP and the MOUSE can be TRUMP'S DAD'S MONEY, etc. (TIP: parent your Maya model to your Cat or Mouse object, then just hide the Sphere Mesh Renderer!)
-- add a Restart button with a UI Button element, that the player can click to restart the whole thing (if you need to refresh how to use UI Buttons, see https://www.youtube.com/watch?v=J5ZNuM6K27E )
+- add a Restart button with a UI Button element, that the player can click to restart the whole thing (if you need to refresh how to use UI Buttons, see https://www.youtube.com/watch?v=J5ZNuM6K27E ) ... REMEMBER that Unity Editor is crashing when you Destroy the mouse and it will PAUSE on error, if you want to disable this go to the Console tab and click "ERROR PAUSE" to disable it.
 - add a cat sound for when it sees the mouse (find on FreeSound.org, generate with BFXR, or record on your own mic with Audacity) ... if it's not a cat, this doesn't not have to be a literal cat sound, etc.
 - add a mouse sound for when it sees the cat
 - add a sound for when the cat catches the mouse
