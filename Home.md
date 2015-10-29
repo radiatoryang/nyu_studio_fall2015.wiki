@@ -30,7 +30,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 # week 9
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-9,-due-Nov-3
 ### LAB: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/week-9-lab,-AI-simulation
-### LAB SAMPLE: [tba]
+### LAB SAMPLE: https://dl.dropboxusercontent.com/u/19887116/AI_lab_sample/AI_lab_sample.html
 * MAKE SURE YOU ARE UPLOADING YOUR PROJECTS TO GITHUB! KEEP PRACTICING!
 * IF YOU NEED HELP WITH GITHUB, ASK ME OR AARON
 
