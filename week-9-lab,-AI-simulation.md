@@ -14,14 +14,14 @@ Translate this pseudocode into C#:
 Movement.cs script:
 
 FIXED UPDATE:
-Add a physics force going forward (to always move forward)
+set rigidbody velocity equal to [current forward direction] * 10f + Physics.gravity
 declare a var of type Ray, called "moveRay" that starts from [current position] and goes [current forward direction]
-if Raycast with moveRay for 3 units is TRUE...
+if Raycast with moveRay for 3 units is TRUE... (if there is an obstacle in front of us...)
      then randomly turn 90 degrees left or right (around Y axis)
 </pre>
 
-* Put the script on a Sphere with a Rigidbody. Make it into a prefab.
-* Configure any Rigidbody constraints or properties, and test.
+* Put the script on a SPHERE with a Rigidbody. Make it into a prefab.
+* Configure any Rigidbody constraints or properties, and test with this script.
 * Make a simple maze using Unity cubes, like we practiced in class.
 
 ***
@@ -35,6 +35,7 @@ Then translate this pseudocode into C#, prototype, and test.
 * TIP: To calculate the angle between two directions, use Vector3.Angle() ... look it up
 
 The MOUSE should have a "Movement.cs" script AND a "Mouse.cs" script on it!
+* ALSO, make sure you assign the Mouse.cs "cat" variable in the Unity inspector
 
 <pre>
 Mouse.cs script:
@@ -44,11 +45,11 @@ declare a public variable, of type Transform, called "cat"
 FIXED UPDATE:
 declare a var of type Vector3, called "directionToCat", set to a vector that goes from [current position] to [cat's current position]
 if the angle between [current forward direction] vs. [directionToCat] is less than 180 degrees, then...
-	declare a var of type Ray, called "mouseRay" that starts from [current position] and goes toward [cat's current position]
+	declare a var of type Ray, called "mouseRay" that starts from [current position] and goes along [directionToCat]
 	declare a var of type RaycastHit, called "mouseRayHitInfo"
-	if raycast with mouseRay and mouseRayHitInfo for 100 units is TRUE, then...
-		if mouseRayHitInfo.collider.tag is exactly equal to the word "Cat"...
-			rotate 180 degrees around Y axis (tell mouse to run away!)
+	if raycast with mouseRay and mouseRayHitInfo for 100 units is TRUE, then... 
+		if mouseRayHitInfo.collider.tag is exactly equal to the word "Cat"... (mouse sees cat!)
+			add force on rigidbody, along [-directionToCat.normalized * 1000f] (run away!)
 </pre>
 
 The CAT should have a "Movement.cs" script AND a "Cat.cs" script on it!
@@ -61,14 +62,14 @@ declare a public variable, of type Transform, called "mouse"
 FIXED UPDATE:
 declare a var of type Vector3, called "directionToMouse", set to a vector that goes from [current position] to [mouse's current position]
 if the angle between [current forward direction] vs. [directionToMouse] is less than 90 degrees, then...
-	declare a var of type Ray, called "catRay" that starts from [current position] and goes toward [mouse's current position]
+	declare a var of type Ray, called "catRay" that starts from [current position] and goes along [directionToMouse]
 	declare a var of type RaycastHit, called "catRayHitInfo"
 	if raycast with catRay and catRayHitInfo for 100 units is TRUE...
-		if catRayHitInfo.collider.tag is exactly equal to the word "Mouse"...
+		if catRayHitInfo.collider.tag is exactly equal to the word "Mouse"... (Cat sees the mouse!)
 			if catRayHitInfo.distance is less than or equal to 5...
-				then teleport the mouse to a random position in the level (caught the mouse!)
+				then destroy the mouse gameObject (we caught the mouse!)
 			else...
-				apply more physics force TOWARD [mouse's current position] (chase it!)
+				add force on rigidbody, along [directionToMouse.normalized * 1000f] (chase it!)
 </pre>
 
 Configure, test, and tune in Unity. Make sure they're working.
