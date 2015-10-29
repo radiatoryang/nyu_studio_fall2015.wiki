@@ -79,7 +79,7 @@ You might have to make the maze simpler or more complex for your tests.
 # tune it
 - give the Mouse and Cat different movement speeds, but keep them using the same Movement.cs script! DO NOT make copies like "MouseMovement.cs" etc. that is exactly the opposite of what we're trying to learn to do
 - tune the Cat and Mouse vision cones... what variable controls how widely they can see? which values feel good to you?
-- OPTIONAL: give the Cat and/or Mouse an additional distance check, so that they only react if they are within __ units of each other
+- give the Cat and/or Mouse an additional distance check, so that they only react if they are within __ units of each other
 		
 ***
 		
