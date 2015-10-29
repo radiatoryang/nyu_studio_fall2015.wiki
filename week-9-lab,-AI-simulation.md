@@ -20,9 +20,9 @@ if Raycast with moveRay for 1 unit is TRUE...
      then randomly turn 45 degrees left or right (around Y axis)
 </pre>
 
-Put the script on a Cube with a Rigidbody. Make it into a prefab.
-Configure any Rigidbody constraints or properties, and test.
-Make a simple maze using Unity cubes, like we practiced in class.
+* Put the script on a Sphere with a Rigidbody. Make it into a prefab.
+* Configure any Rigidbody constraints or properties, and test.
+* Make a simple maze using Unity cubes, like we practiced in class.
 
 ***
 
