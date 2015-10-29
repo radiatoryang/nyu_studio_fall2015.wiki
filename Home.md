@@ -27,6 +27,21 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 9
+### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-9,-due-Nov-3
+### LAB: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/week-9-lab,-AI-simulation
+### LAB SAMPLE: [tba]
+* MAKE SURE YOU ARE UPLOADING YOUR PROJECTS TO GITHUB! KEEP PRACTICING!
+* IF YOU NEED HELP WITH GITHUB, ASK ME OR AARON
+
+***
+add links to AI sim webplayers below
+***
+    
+
+     
+      
+
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
 
