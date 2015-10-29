@@ -35,6 +35,7 @@ Then translate this pseudocode into C#, prototype, and test.
 * TIP: To calculate the angle between two directions, use Vector3.Angle() ... look it up
 
 The MOUSE should have a "Movement.cs" script AND a "Mouse.cs" script on it!
+* MAKE SURE MOUSE.CS IS BELOW MOVEMENT.CS !!! (in Unity inspector, click on Mouse.cs gear icon, and click Move Down)
 * ALSO, make sure you assign the Mouse.cs "cat" variable in the Unity inspector
 
 <pre>
