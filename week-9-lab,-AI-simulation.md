@@ -20,7 +20,7 @@ if Raycast with moveRay for 3 units is TRUE... (if there is an obstacle in front
 </pre>
 
 * Put the script on a SPHERE with a Rigidbody.
-* Configure any Rigidbody constraints or properties, and test with this script.
+* Configure any Rigidbody constraints. Set rigidbody's Collision Detection to "Continuous Dynamic". Test with this script.
 * Make a simple maze using Unity cubes, like we practiced in class.
 
 ***
