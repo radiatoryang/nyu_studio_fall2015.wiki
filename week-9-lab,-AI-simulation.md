@@ -23,6 +23,7 @@ if Raycast with moveRay for 3 units is TRUE... (if there is an obstacle in front
 * Configure Rigidbody constraints (FREEZE X/Y/Z ROTATIONS!). Set rigidbody's Collision Detection to "Continuous Dynamic". Test with this script.
 * Make a Physics Material with very low friction values, and set friction combine to "minimum", then assign the physics material to the sphere collider. This will help prevent it from getting stuck on walls.
 * Make a simple maze using Unity cubes, like we practiced in class.
+* If you are having a lot of problems with Spheres getting stuck on walls, and it's bothering you a lot, then try using Spherecast instead, which is like a "thick Raycast"... use Physics.Spherecast( Ray ray, float radius, float distance ) instead of Physics.Raycast()
 
 ***
 
