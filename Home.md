@@ -143,6 +143,8 @@ https://github.com/lucyungaro/balance
 
 Aran Atsuo: http://xexexe.itch.io/shower
 https://github.com/xexexe999/MIDTERM
+
+Madeline Falacci: http://flan.itch.io/cats-are-weird
 ***
 
 ### WEEK 5B (homework due 10/6 TUES )
