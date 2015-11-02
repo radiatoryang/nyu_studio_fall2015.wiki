@@ -39,8 +39,6 @@ add links to AI sim webplayers below
 ***
     
 Kong Huang - http://konghuang.co/gamedev/week09hw/Builds.html | https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week09
-    
-Kevin Peng - http://kevinpe951.itch.io/my-text-game?secret=PNz5pU7peaqNnZibnqr0HvbpvJo 
 
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
