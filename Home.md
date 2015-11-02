@@ -42,6 +42,8 @@ Kong Huang - http://konghuang.co/gamedev/week09hw/Builds.html | https://github.c
 
 Andy Liu - http://azcryte.itch.io/ai-simulation | https://github.com/Azcryte/Game-dev---AI-simulation
 
+Jenny Jiao Hsia - http://q_dork.itch.io/the-banana-killer | https://github.com/cutedork/AISimAssignment
+
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
 
