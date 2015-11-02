@@ -40,6 +40,8 @@ add links to AI sim webplayers below
     
 Kong Huang - http://konghuang.co/gamedev/week09hw/Builds.html | https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week09
 
+Andy Liu - http://azcryte.itch.io/ai-simulation | https://github.com/Azcryte/Game-dev---AI-simulation
+
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
 
