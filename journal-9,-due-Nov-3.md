@@ -54,3 +54,7 @@ Step 2 uses raycasting in radar, lasers, and cameras. The lasers are used to bui
 The self-driving car is good at making decisions really quickly and noticing small details. It sucks at making decisions that it’s not entirely comfortable with. It will always air on the side of caution which I think is a good thing. It also cannot understand other people. If everyone drives a self-driving car, this shouldn’t matter that much. It also needs google maps. The map provides more detail than just the best route, it also includes things like speed limit and number of lanes. If you wanted to go camping or use apple maps you might die. (Samir Mohamed)
 
 ***
+
+The second step of the six described in the article uses raycasting- the lasers emitted and the sensors all use what could be construed as raycasting to sense obstacles, pedestrians, etc. The car is good at general sensing for obstacles and determining what to do procedurally, i.e., anything an AI system would be generally good at. Like all AI, however, sometimes the system can get tripped up if it has information, putting it in a position where it is unsure of what it should do-especially because in this instance, the car will not act if it is not 100% sure. (Brandon Saunders)
+
+***
