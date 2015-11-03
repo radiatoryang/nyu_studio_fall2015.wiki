@@ -21,3 +21,11 @@ One limitation is that the car relies a lot on very precise and detailed maps (m
 (Léa Talbot)
 
 ***
+
+The second (continuing through the fourth) step of Google’s driving algorithm uses “raycasting” because the car collects data about other cars on the road, pedestrians, road construction, etc., through radar, lasers, and cameras. In a process that is similar to raycasting, the car uses these tools to estimate various data such as the speed, size, and trajectory of these objects; after doing so, the car calculates its next move which could be anything from changing lanes, accelerating, decelerating, or turning the wheel.
+
+The self-driving car is good at being a model conservative driver on surface streets and obeying traffic rules. It follows the speed limit to a T; doesn't turn on a red light; doesn't immediately go on a green light; pays attention to pedestrians, bikers, and biker signals; and understands how to drive around construction zones. It is bad at being a human driver. Essentially, it doesn't make any movements that it is one hundred percent confident in. This is less of a concern in situations where there is a human monitoring the car, but it could be detrimental if the car was driving sans human and was forced to make a decision in a split-second, life-or-death situation that required quick-thinking and calculated risk-taking.
+
+The car's limitations are that in order for the car to function, it must be driving in a city that has been mapped with great precision and minute attention, more so than even Google Maps. It also needs to be able to detect some very human cues or actions, such as drivers that weave through traffic, drivers that communicate through eye contact in order to merge into a lane, and drivers that honk. Lastly, by the end of Summer 2014, Google hopes that the car will roam Mountain View. Driving through this college town is a great accomplishment in and of itself, but it is nothing compared to navigating much denser and traffic-leaden metropolis' like Los Angeles or New York City. (Fay Koh)
+
+***
