@@ -59,6 +59,8 @@ Lucy Ungaro - http://lucyu.itch.io/rabbit-vs-missile
 
 Rafael Mota - http://photonmoton.itch.io/tim-sherry
 
+Fay Koh - http://faykoh.itch.io/mouse-chase
+
 ***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
