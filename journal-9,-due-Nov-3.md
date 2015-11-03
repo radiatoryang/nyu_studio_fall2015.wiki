@@ -44,6 +44,12 @@ The cars limitations are that it needs a lot of pre-determined data to be able t
 
 ***
 
+The step that uses raycasting is the second step, in which the car collects information about its surroundings-- cars, construction, moving elements, and other elements that could affect its drive-- using cameras, radar, and lasers. The raycasting allows the car to better perform, as better analysis leads to better awareness and performance. 
+Defensive driving is the car's speciality. It basically is always in Driver's Ed being a star pupil. It can react pretty quickly to unexpected situations. Also, the car is a big fan of cyclists-- can understand cycle cues and takes note of where they come from. That care isn't great at interpreting nuanced human cues for making decisions. It can't make eye contact with people, and therefore certain road rules, behavior and decisions that are dictated by human-to-human interaction are missed. 
+As far as limitations go, while it can make certain decisions by itself, it relies heavily on it's mapping and raycasting to guide it-- even more so than google maps. Also any car that can't understand honking is a lil limited if you ask me. -Aaron Keeth
+
+***
+
 The second step uses “raycasting” because the car collects sensor dating from its radar, lasers, and cameras which help it track all the moving parts of a city that no map can know ahead of time. In general, the car is good at classifying objects around it (it can tell the difference between a car from a pedestrian and determine their travel paths), machine vision (the car not only reacts to signals it expects, such as traffic lights, but those that it doesn’t, such as the SLOW / STOP sign), and lastly, machine learning (the system’s ability to interpret data and resolve a problem on its own). However, there are still some other problems: the car is not very good at dealing with smaller streets  where there is less room to maneuver and more difficult intersections. The car probably won’t do well in any major metro area where traffic is so tightly packed and street behavior so wildly unpredictable because it will suffer paralysis by indecision. Finally, some of the main limiting factors is that any city where the self-driving car can go must first be mapped with a precision far greater than what even Google Maps achieves. Right now, the car can’t detect a driver trying to wave it into a lane or someone requesting a merge through eye contact. It also still can’t understanding honking. 
 (Jenny Jiao Hsia)
 
