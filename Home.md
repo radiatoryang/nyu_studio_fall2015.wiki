@@ -63,6 +63,9 @@ Rafael Mota - http://photonmoton.itch.io/tim-sherry
 
 Fay Koh - http://faykoh.itch.io/mouse-chase
 
+Matthew Pon - http://tuna.itch.io/duck-ai   
+https://github.com/hatsuna/Game-Dev/tree/master/week09
+
 ***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
