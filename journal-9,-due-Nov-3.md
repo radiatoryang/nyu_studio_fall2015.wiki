@@ -9,6 +9,10 @@ add journal entries below
 
 ***
 
+The car uses raycasting when it “collects sensor data from its radar, lasers, and cameras”. This step helps build the car’s vision of the world around it. The first step, locating itself via GPS, builds the general world map, but that doesn’t account for miscellaneous objects, pedestrians, bicyclists, etc. So the car has to sense if there are other objects around it, and where they are, and if they are moving, and that uses raycasting. The car is good at “failing gracefully”—if there’s some doubt as to whether it can successfully perform the thing it needs to perform, it will err on the conservative side and stop, allowing the human driver to take over. This is really important for safety. However, sometimes because it’s making the conservative choice, it’ll stop in a situation where it really doesn’t need to. It needs to be able to account for an almost infinite number of situations, which is possible, but the car still gets tripped up by situations it doesn’t know how to handle. One of the limitations is that in order to traverse a city, the car needs much more detail than what Google maps will give it. Also, the car would not do so well in more chaotic situations than what you’d find in a small college town like Mountain View.  (Lucy Ungaro)
+
+***
+
 The second step uses raycasting as its many cameras to scan its environments and determine the most likely paths and obstacles it will have to deal with. The car seems great at adapting to what seem like unpredictable events, but their level of realistic simulation takes it beyond adaptation. Its like it already knows. It is bad, however, at making clearly logical decisions like diverting from orange cones, because it cant comprehend it. So far it is only mapped to Mountain View in California, so a lot more mapping has to be done to take it anywhere. Furthermore, it can't analyze cultural and social cues. (Rameen Shafiee)
 
 ***
