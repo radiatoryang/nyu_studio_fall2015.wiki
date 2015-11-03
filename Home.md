@@ -55,6 +55,8 @@ Brandon Saunders - https://github.com/bas511/OART1612 https://bas511.itch.io/hw9
 Michael Perez - http://duhmichael.itch.io/cat-and-mouse-alien-birthday (not running on my computer soooo idk)
 https://github.com/duhmichael/CatAndMouse
 
+Lucy Ungaro - http://lucyu.itch.io/rabbit-vs-missile
+
 ***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
