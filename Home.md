@@ -66,6 +66,8 @@ Fay Koh - http://faykoh.itch.io/mouse-chase | https://github.com/fayyaf/hw06_ais
 Matthew Pon - http://tuna.itch.io/duck-ai   
 https://github.com/hatsuna/Game-Dev/tree/master/week09
 
+Nick Zheng - http://nzheng.itch.io/aisim?secret=4ytyM3oCa4REvS3Iv5fM58cFXwE
+
 ***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
