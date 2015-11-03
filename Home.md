@@ -58,6 +58,7 @@ Michael Perez - http://duhmichael.itch.io/cat-and-mouse-alien-birthday
 https://github.com/duhmichael/CatAndMouse
 
 Lucy Ungaro - http://lucyu.itch.io/rabbit-vs-missile
+https://github.com/lucyUngaro/BunnyVsMissile
 
 Rafael Mota - http://photonmoton.itch.io/tim-sherry
 
