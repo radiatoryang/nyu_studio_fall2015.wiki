@@ -61,7 +61,7 @@ Lucy Ungaro - http://lucyu.itch.io/rabbit-vs-missile
 
 Rafael Mota - http://photonmoton.itch.io/tim-sherry
 
-Fay Koh - http://faykoh.itch.io/mouse-chase
+Fay Koh - http://faykoh.itch.io/mouse-chase | https://github.com/fayyaf/hw06_aisimulation
 
 Matthew Pon - http://tuna.itch.io/duck-ai   
 https://github.com/hatsuna/Game-Dev/tree/master/week09
