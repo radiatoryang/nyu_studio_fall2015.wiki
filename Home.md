@@ -48,6 +48,8 @@ Léa Talbot - http://leatalbot.itch.io/ai-simulation?secret=mroKyVZ0iPjPEtJt8Eln
 
 Madeline Falacci - http://flan.itch.io/cat-and-mouse
 
+Mila Mikhitarova - http://gamejolt.com/games/ai-simulation/106100 // https://github.com/lm2745/ai-simulation
+
 ***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
