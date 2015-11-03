@@ -54,7 +54,7 @@ Mila Mikhitarova - http://gamejolt.com/games/ai-simulation/106100 // https://git
 
 Brandon Saunders - https://github.com/bas511/OART1612 https://bas511.itch.io/hw9
 
-Michael Perez - http://duhmichael.itch.io/cat-and-mouse-alien-birthday (not running on my computer soooo idk)
+Michael Perez - http://duhmichael.itch.io/cat-and-mouse-alien-birthday
 https://github.com/duhmichael/CatAndMouse
 
 Lucy Ungaro - http://lucyu.itch.io/rabbit-vs-missile
