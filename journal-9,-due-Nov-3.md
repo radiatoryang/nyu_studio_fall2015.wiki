@@ -48,3 +48,9 @@ The second step uses “raycasting” because the car collects sensor dating fro
 (Jenny Jiao Hsia)
 
 ***
+
+Step 2 uses raycasting in radar, lasers, and cameras. The lasers are used to build a 3d map of the surrounding area. The radar is used to detect more subtle and longer range details of the environment. Cameras are used for specific details such as traffic lights. The camera is the odd one out of the three, because it does not send out a signal, hit an object, and get information back based on where it hits. Instead it’s more like a raycast sensor, sensing whether it is getting rays from a red, yellow, or green light.
+
+The self-driving car is good at making decisions really quickly and noticing small details. It sucks at making decisions that it’s not entirely comfortable with. It will always air on the side of caution which I think is a good thing. It also cannot understand other people. If everyone drives a self-driving car, this shouldn’t matter that much. It also needs google maps. The map provides more detail than just the best route, it also includes things like speed limit and number of lanes. If you wanted to go camping or use apple maps you might die. (Samir Mohamed)
+
+***
