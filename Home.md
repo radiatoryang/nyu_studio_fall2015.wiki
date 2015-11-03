@@ -61,7 +61,7 @@ Lucy Ungaro - http://lucyu.itch.io/rabbit-vs-missile
 
 Rafael Mota - http://photonmoton.itch.io/tim-sherry
 
-Aaron Keeth - http://aaronconpollo.itch.io/green-arrow-chase | https://github.com/aaronconpollo/CatNMouse
+Aaron Keeth - http://aaronconpollo.itch.io/green-arrow | https://github.com/aaronconpollo/CatNMouse
 
 Fay Koh - http://faykoh.itch.io/mouse-chase | https://github.com/fayyaf/hw06_aisimulation
 
