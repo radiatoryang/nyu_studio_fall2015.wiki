@@ -6,6 +6,11 @@
 
 ***
 add journal entries below
+
+***
+
+The second step uses raycasting as its many cameras to scan its environments and determine the most likely paths and obstacles it will have to deal with. The car seems great at adapting to what seem like unpredictable events, but their level of realistic simulation takes it beyond adaptation. Its like it already knows. It is bad, however, at making clearly logical decisions like diverting from orange cones, because it cant comprehend it. So far it is only mapped to Mountain View in California, so a lot more mapping has to be done to take it anywhere. Furthermore, it can't analyze cultural and social cues. (Rameen Shafiee)
+
 ***
 
 Step two uses raycasting because the car needs to collect information on its surroundings and the "moving parts of the city" to determine the best course of action. The self-driving car is good at evaluating situations and determining the best action to keep everyone involved safe. In general, the car is bad at predicting the behaviors of humans and their unpredictable actions in tightly packed metro areas. The need for precise maps of areas to be mapped out before the car takes a drive in the areas limit its range currently. The car also cannot comprehend subtle social cues and honks. (Nick Zheng)
