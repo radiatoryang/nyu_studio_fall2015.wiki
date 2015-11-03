@@ -46,6 +46,8 @@ Jenny Jiao Hsia - http://q_dork.itch.io/the-banana-killer | https://github.com/c
 
 Léa Talbot - http://leatalbot.itch.io/ai-simulation?secret=mroKyVZ0iPjPEtJt8ElnTcTgw | https://github.com/LeaTalbot/AI-Simulation
 
+Madeline Falacci - http://flan.itch.io/cat-and-mouse
+
 ***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
