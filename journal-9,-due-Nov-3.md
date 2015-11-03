@@ -15,6 +15,12 @@ The second step, after the car locates itself with maps, it sends out signals th
 
 ***
 
+The step that uses raycasting is the second step of Google’s driving algorithm. This is because in the second step, the car collects data on its surroundings (including information about other cars, construction, and moving objects) so that it can calculate the trajectory of such objects as cyclists and pedestrians, and determine the safest course of action. For example, the self-driving car is able to react to real-time situations by accelerating or changing lanes, as needed. 
+
+This car is generally good at being the ideal model for drivers, in the sense that it obeys traffic laws, speed limits, and pays special attention to cyclists, pedestrians, and construction zones – which many actual drivers tend to overlook. It is also good at quickly evaluating situations. However, it is lacking in its ability to prepare for unpredictable situations due to its lack of being able to read social cues (such as honking) and human gestures. Another limitation is that the area the car is driving in must be fully mapped out before it can function, which greatly restricts the car’s range of operations. (Mila Mikhitarova)
+
+***
+
 The car uses raycasting during the second step of the algorithm, to visualize its near vicinity and make decisions depending on the current situation. Raycasting keeps it informed of the position in space and time of everything around, especially the objects that are moving.
 This process is something that the car is very good at. It is now also very capable of distinguishing cyclists from pedestrians and other vehicles, and is much better at spotting them when they come from the right side, where most drivers usually don’t look that often. It’s not as good when it comes to the many unpredictable situations that are bound to arise (like blocked lanes due to construction). The car is very defensive, and it can be a bit of a problem in a bigger city with intense traffic and very aggressive drivers.
 One limitation is that the car relies a lot on very precise and detailed maps (more so than Google Maps) which restricts its areas of operation considerably, at least for the moment. Moreover, there are still a lot of social cues (like waving or eye contact) that the car cannot pick up, and it still does not quite know how to interpret honking.
