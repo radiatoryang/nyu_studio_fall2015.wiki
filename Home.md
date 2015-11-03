@@ -69,6 +69,8 @@ https://github.com/hatsuna/Game-Dev/tree/master/week09
 Nick Zheng - http://nzheng.itch.io/aisim?secret=4ytyM3oCa4REvS3Iv5fM58cFXwE
 https://github.com/xyzheng/GameDevStudio/tree/master/aiSimulator
 
+Samir Mohamed - http://igotdembombs.itch.io/thing1and2
+
 ***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
