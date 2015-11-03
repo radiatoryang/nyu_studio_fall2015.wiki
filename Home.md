@@ -50,6 +50,9 @@ Madeline Falacci - http://flan.itch.io/cat-and-mouse
 
 Mila Mikhitarova - http://gamejolt.com/games/ai-simulation/106100 // https://github.com/lm2745/ai-simulation
 
+Michael Perez - http://duhmichael.itch.io/cat-and-mouse-alien-birthday (not running on my computer soooo idk)
+https://github.com/duhmichael/CatAndMouse
+
 ***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
