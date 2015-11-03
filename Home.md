@@ -44,6 +44,9 @@ Andy Liu - http://azcryte.itch.io/ai-simulation | https://github.com/Azcryte/Gam
 
 Jenny Jiao Hsia - http://q_dork.itch.io/the-banana-killer | https://github.com/cutedork/AISimAssignment
 
+Léa Talbot - http://leatalbot.itch.io/ai-simulation?secret=mroKyVZ0iPjPEtJt8ElnTcTgw | https://github.com/LeaTalbot/AI-Simulation
+
+***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
 
