@@ -35,3 +35,11 @@ The self-driving car is good at being a model conservative driver on surface str
 The car's limitations are that in order for the car to function, it must be driving in a city that has been mapped with great precision and minute attention, more so than even Google Maps. It also needs to be able to detect some very human cues or actions, such as drivers that weave through traffic, drivers that communicate through eye contact in order to merge into a lane, and drivers that honk. Lastly, by the end of Summer 2014, Google hopes that the car will roam Mountain View. Driving through this college town is a great accomplishment in and of itself, but it is nothing compared to navigating much denser and traffic-leaden metropolis' like Los Angeles or New York City. (Fay Koh)
 
 ***
+
+The second step uses raycasting, in that the car collects sensor data and tracks the moving parts around it, and in the third step it classifies the information to predict possible obstructions. This is useful because the car can constantly react and adapt to shifting environments.
+The car is very good at being an ideal defensive driver, and always takes a cautious approach to situations. It can read signs and adapt to new restrictions of the fly, so it doesn't have to rely on pre-determined maps and data, and can even interpret hand signals from bikers. However, due to it's cautious nature, it sometimes will not make any decision whatsoever if it isn't completely sure it's safe. Due to this, manual override might sometimes be necessary, and this brings up the problem of life or death situations, or something like being cut off, where the driver might have to intervene.
+The cars limitations are that it needs a lot of pre-determined data to be able to efficiently navigate through an area. For example, an area with no clear and extensive maps, road signs, and data already collected might make for a slower ride due to the cautious nature of the car. More nuanced things like human signals, sounds, honking, also have yet to be analyzed well.
+
+(Michael Perez)
+
+***
