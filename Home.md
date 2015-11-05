@@ -44,6 +44,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - change the Cat.cs to check every mouse in the GameManager's list of mouses (hint: use for() to check through the list of mice)
 - change the Mouse.cs to check every cat in the GameManager's list of cats (hint: add an "OnDestroy" function that will remove the mouse from the list of mice http://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDestroy.html)
 - add cursor-based raycasting to the GameManager... left-click should instantiate a cat AND add cat to the list of cats, etc.
+
 3) build a big empty room with 4 walls; re-purpose the "FloorMaker" script from before into a "WallMaker" script, tune it for shorter runs, etc.
 
 ***
