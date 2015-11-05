@@ -4,7 +4,6 @@
 4. typical player reactions or strategy?
 5. is it a good party game? short or simple? fun to watch? why or why not?
 
-<!--
 * Madeline  research "PewPewPewPewPewPewPewPewPew"
 * Kong:  research "Choice Chamber"
 * Andy:  research "Dear Esther"
@@ -22,4 +21,3 @@
 * Lucy:  research "Punch the Custard"
 * Aran:  research "Sonic Dreams"
 * Nick:  research "Super Tapfighter"
--->
