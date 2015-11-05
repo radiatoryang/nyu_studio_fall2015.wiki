@@ -1,8 +1,15 @@
+## RESEARCH "PUBLIC" GAMES
+
+- ideally, play the game for a bit
+- at the very least, understand and explain the game
+
 1. link to a YouTube video or screenshot of the game (don't embed)
 2. how the game generally works? controls?
 3. are there any procedural aspects to it? was it easy or hard to code?
 4. typical player reactions or strategy?
 5. is it a good party game? short or simple? fun to watch? why or why not?
+
+***
 
 * Madeline  research "PewPewPewPewPewPewPewPewPew"
 * Kong:  research "Choice Chamber"
@@ -21,3 +28,7 @@
 * Lucy:  research "Punch the Custard"
 * Aran:  research "Sonic Dreams"
 * Nick:  research "Super Tapfighter"
+
+***
+add journals below
+***
