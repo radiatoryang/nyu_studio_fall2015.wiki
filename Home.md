@@ -35,6 +35,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ## develop: PROCEDURAL CAT/MOUSE (basically, combine the last 2 weeks projects)
 - let us left-click to instantiate a cat at cursor position, right-click to instantiate a rat
+- any cat should detect any mouse, any mouse should detect any cat
 - procedurally generate some or all of the maze layout (how? you could randomly instantiate walls; you could make a "WallMaker", etc. )
 
 ### suggested workflow:
