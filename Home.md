@@ -39,6 +39,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### suggested workflow:
 1) make sure you finished last week's cat/mouse project... if you had problems, take my code on GitHub and use that
+
 2) try to do the cat / rat upgrades first, which will be the hardest part of this
 - make a "GameManager" script, have it keep "public static" lists of cats and rats
 - change the Cat.cs to check every mouse in the GameManager's list of mouses (hint: use for() to check through the list of mice)
