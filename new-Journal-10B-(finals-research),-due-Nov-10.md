@@ -33,7 +33,7 @@
 add journals below
 ***
 
-1. tapfight.png
+1. http://sophieh.itch.io/tapfighter
 2. Each player tries to hit the button that appears on the screen before the other player until their health bar runs out. The controls are keyboard letters.
 3. It doesn’t look like there are any procedural aspects to it. It seems simple to code because there isn’t many aspects to the game.
 4. Typical player strategy is to remove the other player from the keyboard or distract them physically. 
