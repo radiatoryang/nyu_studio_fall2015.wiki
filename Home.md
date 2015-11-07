@@ -108,6 +108,8 @@ https://github.com/xyzheng/GameDevStudio/tree/master/aiSimulator
 Samir Mohamed - http://igotdembombs.itch.io/thing1and2
 https://github.com/SamirMohamedCS/CatAndMouse
 
+Aran Atsuo- http://xexexe.itch.io/catmouse https://github.com/xexexe999/CATM.git
+
 ***
 # week 8
 - REMEMBER: NO CLASS ON THURSDAY (robert is away in los angeles for Indiecade)
