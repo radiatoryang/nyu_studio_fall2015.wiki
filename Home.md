@@ -53,7 +53,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 add links to procedural cat/mouse sims below
 ***
 
-    
+Nick Zheng - http://nzheng.itch.io/proceduralcatmouse?secret=lk13ggBgIyufurlJSo3Lh03xE4
+https://github.com/xyzheng/GameDevStudio/tree/master/proceduralCatMouse
 
 
        
