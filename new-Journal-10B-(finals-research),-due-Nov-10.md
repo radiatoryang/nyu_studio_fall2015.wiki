@@ -35,8 +35,8 @@ add journals below
 
 1. http://sophieh.itch.io/tapfighter
 2. Each player tries to hit the button that appears on the screen before the other player until their health bar runs out. The controls are keyboard letters.
-3. It doesn’t look like there are any procedural aspects to it. It seems simple to code because there isn’t many aspects to the game.
+3. It doesn’t look like there are any procedural aspects to it. It seems simple to code because there aren't many aspects to the game.
 4. Typical player strategy is to remove the other player from the keyboard or distract them physically. 
-5. I think it’s a good party game. It is short and simple, the gameplay is not very fun to watch but I reckon the player reactions are more entertaining because there isn’t many gameplay options the game has to offer. From what I can see, the point of the game is to elicit player reactions. (Nick Zheng)
+5. I think it’s a good party game. It is short and simple, the gameplay is not very fun to watch but I reckon the player reactions are more entertaining because there aren't many gameplay options the game has to offer. From what I can see, the point of the game is to elicit player reactions. (Nick Zheng)
 
 ***
