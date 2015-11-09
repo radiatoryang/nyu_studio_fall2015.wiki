@@ -51,3 +51,14 @@ Wheels of Aurelia
 (Léa Talbot)
 
 ***
+
+Elbow Room
+
+1. https://www.youtube.com/watch?time_continue=40&v=jHbiEsMCIJA
+2. Elbow Room is a party game in which as many players that can fit around a keyboard control a single button. A spinner shows up on the screen and the only interaction that players have is to press down on their button when the spinner spins towards the area of their key. Players can tap once to keep the spinner going or double tap to reverse the spinner; if they miss the tap while the spinner is in their direction, they’re out.
+3. I think that the colors are randomized, but I don’t think anything is procedurally generated. Most (if not all), of the game is dependent on the number of players in any given game. The hardest thing to code was probably the spinner which has to respond to any key that a player is using; the UI also had to be readable, especially since some players are going to use keys with longer strings such as the DownArrow or Keypad. 
+4. Players would try to reverse the spinner to trick other players who weren’t paying as close attention to the game. For the most part, players would begin by following the spinner, and then once they became more familiar with the simple tapping mechanic, begin double-tapping to reverse directions. Player reactions were typical of party games: a lot of laughter, cheers, and yelling and screaming.
+5. I think that it’s a good party game for a short amount of time. It does get old and boring to watch for longer than a couple of minutes, even if you’re part of it, because tapping isn’t a super engaging mechanic. Also, because the game is limited to how many people can fit around a keyboard, it can get uncomfortable pretty quickly.
+(Fay Koh)
+
+***
