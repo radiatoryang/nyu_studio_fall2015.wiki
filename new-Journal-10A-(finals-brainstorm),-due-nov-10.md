@@ -12,3 +12,11 @@ e.g. "At a ____ party, a user wants to seem (ADJECTIVE)..." // "To seem (ADJECTI
 ***
 PUT YOUR RESPONSES BELOW HERE
 ***
+
+
+- I don’t want the players to have any hard feelings. Therefore the game should be competitive, but also rely on chance.
+- I want the players to feel relaxed. In order to defuse tension, games should not be too punishing and easy to learn.
+- I want players to collaborate. The game should allow large group of users to play together and on occasion have shared goals.
+(Léa Talbot)
+
+***
