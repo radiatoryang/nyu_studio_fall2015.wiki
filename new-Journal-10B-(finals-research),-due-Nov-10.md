@@ -45,7 +45,7 @@ Wheels of Aurelia
 
 1.	https://www.youtube.com/watch?v=62eziNk-HrM
 2.	The game describes itself as an old-school isometric arcade racer, but it is actually more of a road trip simulator where chatting with your passengers propels the story forward. The player has one hand on the mouse to control the car, and the other hand controlling dialogues.
-3.	There seem to have some procedural elements, like the other cars that are driving on the road, birds, and perhaps the buildings and scenery surrounding the road. However, it is a fairly linear game aside from that. The driving around and narrative aspects were probably not too hard to code, perhaps to have the procedural cars to follow the road was a little bit trickier.
+3.	There seems to be some procedural elements, like the other cars that are driving on the road, birds, and perhaps the buildings and scenery surrounding the road. However, it is a fairly linear game aside from that. The driving around and narrative aspects were probably not too hard to code, perhaps to have the procedural cars to follow the road was a little bit trickier.
 4.	There is obviously no real strategy here: you talk with the passengers, which leads you to one of the ten endings the game offer. 
 5.	Despite being a “racing” game with scoreboards and completion times, Wheels of Aurelia is completely narrative-driven. The goal of the game is not to go the fastest or to arrive anywhere first. It seems pretty short, straightforward and easy to learn, but I don’t think that it would make a good party game because the story is its most salient aspect. 
 (Léa Talbot)
