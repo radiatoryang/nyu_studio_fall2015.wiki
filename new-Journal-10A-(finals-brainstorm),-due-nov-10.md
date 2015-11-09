@@ -20,3 +20,9 @@ PUT YOUR RESPONSES BELOW HERE
 (Léa Talbot)
 
 ***
+
+At a birthday party, a user wants to feel like they’re the star of the show. To get the user to feel like they’re the VIP, the game will let them control the biggest/most important character or action that is significantly different from the gameplay of other characters. (Think multi-player Wii U Nintendo Land games)
+
+At a dinner party, I want everyone to talk to and get to know each other. To get everyone to talk and get to know each other, the game will be inclusive and team-based because being in teams means communication and collaboration.
+
+At a garden party, I want everyone to feel important. To get everyone to feel important, the game will let people customize and individualize their characters to their own unique preferences. (Fay Koh)
