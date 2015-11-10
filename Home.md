@@ -78,7 +78,7 @@ Fay Koh - http://faykoh.itch.io/mouse-chase-pt-ii | https://github.com/fayyaf/hw
 
 Michael Perez - http://duhmichael.itch.io/procedural-cat-and-mouse | https://github.com/duhmichael/ProceduralCat
 
-Aran Atsuo- http://xexexe.itch.io/ttt
+Aran Atsuo- http://xexexe.itch.io/ttt  https://github.com/xexexe999/CATM.git
 
 ***
 # week 9
