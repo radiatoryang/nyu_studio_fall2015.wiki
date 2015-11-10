@@ -97,6 +97,7 @@ HOT DATE
 
 ***
 
+PANORAMICAL
 
 https://vimeo.com/88946422
 You manipulate abstract musical landscapes and morph both visuals and sounds using either: a mouse and keyboard (keys QWE, ASD, ZXC), a gamepad, or a midi-controller 
