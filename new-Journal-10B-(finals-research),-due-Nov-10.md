@@ -99,11 +99,12 @@ HOT DATE
 
 PANORAMICAL
 
-https://vimeo.com/88946422
-You manipulate abstract musical landscapes and morph both visuals and sounds using either: a mouse and keyboard (keys QWE, ASD, ZXC), a gamepad, or a midi-controller 
-Yes, there are many procedural aspects to it. It seems like there’s a base structure / mood in each landscape and you can manipulate different components using your controller. Things that were procedural: the music, colors, models (seems like there was a lot of vertex manipulation), particles, shaders… Probably pretty difficult to code since it seems like they built their own engine to support all these crazy shaders and stuff. Also probably required a lot of math and tweaking the controls to make the game feel right. 
-Not like a “traditional” game… so there aren’t any strategies really… very experimental and it’s all about finding your own pace. The game encourages you to take screenshots and share via social media. Visually distinct and beautiful. 
-Yes...and no. It’s definitely very spectator-friendly. Anyone can play the game. The game is very appealing to people who wouldn’t normally play games. You don’t necessarily need to invest a ton of thought or focus to figure out how to control the game, yet it still looks really impressive to spectators. A drawback might be the sound, you definitely need to be able to hear the sound experience the game fully. Also, I believe it lends itself as a different experience when you’re playing it alone vs playing it with a group of friends. (Jenny Jiao Hsia)
+1. https://vimeo.com/88946422
+2. You manipulate abstract musical landscapes and morph both visuals and sounds using either: a mouse and keyboard (keys QWE, ASD, ZXC), a gamepad, or a midi-controller 
+3. Yes, there are many procedural aspects to it. It seems like there’s a base structure / mood in each landscape and you can manipulate different components using your controller. Things that were procedural: the music, colors, models (seems like there was a lot of vertex manipulation), particles, shaders… Probably pretty difficult to code since it seems like they built their own engine to support all these crazy shaders and stuff. Also probably required a lot of math and tweaking the controls to make the game feel right. 
+4. Not like a “traditional” game… so there aren’t any strategies really… very experimental and it’s all about finding your own pace. The game encourages you to take screenshots and share via social media. Visually distinct and beautiful. 
+5. Yes...and no. It’s definitely very spectator-friendly. Anyone can play the game. The game is very appealing to people who wouldn’t normally play games. You don’t necessarily need to invest a ton of thought or focus to figure out how to control the game, yet it still looks really impressive to spectators. A drawback might be the sound, you definitely need to be able to hear the sound experience the game fully. Also, I believe it lends itself as a different experience when you’re playing it alone vs playing it with a group of friends. 
+
 
 ***
 Bubsy 3D: Bubsy Visits the James Turrell Retrospective 
