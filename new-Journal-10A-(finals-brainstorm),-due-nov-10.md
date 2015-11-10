@@ -12,8 +12,11 @@ e.g. "At a ____ party, a user wants to seem (ADJECTIVE)..." // "To seem (ADJECTI
 ***
 PUT YOUR RESPONSES BELOW HERE
 ***
-
-
+At a party, people want the chance to show off, so the game should have a definitive winner.
+But also, one person shouldn't be winning every time, so it shouldn't be 100% skill based
+People also want to laugh at parties, so there should be elements of the game that are silly/funny to interact with.
+(Madeline Falacci)
+***
 - I don’t want the players to have any hard feelings. Therefore the game should be competitive, but also rely on chance.
 - I want the players to feel relaxed. In order to defuse tension, games should not be too punishing and easy to learn.
 - I want players to collaborate. The game should allow large group of users to play together and on occasion have shared goals.
