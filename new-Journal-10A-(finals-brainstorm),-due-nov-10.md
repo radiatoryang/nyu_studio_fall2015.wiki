@@ -97,3 +97,12 @@ At a party, there shouldn't be a lot of restricting rules. To make the game foll
 At a party, people should be able to interact with other partygoers if they so choose. Therefore, the game should include the capability to interact with other characters in the game. (Brandon Saunders)
 
  ***
+
+At a random party, a user who's alone (for whatever reason and duration) wants something to do to avoid appearing awkward.  The game might be visually interesting (so its ok to just watch 'interestedly'), generate talking points, and/or have many intervals/a quick turnover (so many people can have the chance to play).
+
+At a college party, a user who's a ____ major wants to feel like what they're learning is valuable in some immediate social way. The game might explicitly require knowledge from various fields of study, so as to temporarily validate multiple partygoers academic decisions.
+
+At a party among people who know each other and like being socially affiliated, users want to have funny/'cool'/memorable pictures taken. The game might facilitate this by using the laptop camera.
+(Aran Atsuo)
+
+***
