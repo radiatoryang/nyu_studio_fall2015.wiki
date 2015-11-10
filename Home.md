@@ -65,7 +65,7 @@ Jenny Jiao Hsia - http://q_dork.itch.io/evil-bananas-part-2 | https://github.com
 
 Andy Liu - http://azcryte.itch.io/cats-vs-butterflies | https://github.com/Azcryte/Game-dev---AI-simulation
 
-Samir Mohamed - C:\Users\IGDB\Documents\Development\ProcThings\WebBuild
+Samir Mohamed - http://igotdembombs.com/GameDevStudio/ProcThings/ProcThings.html
 https://github.com/SamirMohamedCS/Week10
 
 Rafael Mota - http://photonmoton.itch.io/tim-sherry-procedural | https://github.com/PhotonMoton/Tim-Sherry
