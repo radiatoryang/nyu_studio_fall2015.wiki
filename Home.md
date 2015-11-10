@@ -63,7 +63,7 @@ Kong Huang - http://konghuang.co/gamedev/week10hw/Builds.html | https://github.c
 
 Jenny Jiao Hsia - http://q_dork.itch.io/evil-bananas-part-2 | https://github.com/cutedork/EvilBananasPart2
 
-
+Andy Liu - http://azcryte.itch.io/cats-vs-butterflies | https://github.com/Azcryte/Game-dev---AI-simulation
 
 # week 9
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-9,-due-Nov-3
