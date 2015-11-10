@@ -100,6 +100,6 @@ A multitude of keys on the keyboard do seemingly arbitrary functions to change t
 
 Although the result image is usually the same, that image that you start with at the beginning seems to be procedurally generated. In addition, during the tutorial mode, the game seems to also make random decisions for you to follow along with.
 
-Initial player reaction is often confusion, and a decent strategy is to trial and error each key at a time, undoing it if it doesnt improve your score. But the decision space is so large that its pretty hard to remember what each key does early on.
+Initial player reaction is often confusion, and a decent strategy is to trial and error each key at a time, undoing it if it doesn't improve your score. But the decision space is so large that its pretty hard to remember what each key does early on.
 
-If the purpose is to frustrate and confuse, then I guess it would make a good party game. Gameplay sessions will probably be pretty short because the user will give up. However the music and visuals are sort of jarring which makes it slightly difficult to spectate.
+If the purpose is to frustrate and confuse, then I guess it would make a good party game. Gameplay sessions will probably be pretty short because the user will give up. However the music and visuals are sort of jarring which makes it slightly difficult to spectate. (Matthew Pon)
