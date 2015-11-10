@@ -134,3 +134,17 @@ If the purpose is to frustrate and confuse, then I guess it would make a good pa
 
 5. This looks like a great game, but probably not a good party game. Firstly, there are only two players. Also, the game seems to take a long time. Because the game is centered around hiding information, watching might be interesting but might also be confusing; also those watching wouldn't be able to talk with other watchers without risking affecting gameplay. (Brandon Saunders)
 ***
+
+SPACE TEAM
+1. https://www.youtube.com/watch?v=y3fsvKnIVJg
+
+2. It plays with 2-4 players. 2 is okay from what I've played, 3 is best, haven't tried 4. Ideally you'd all sit around a table, but on the floor or standing is fine. The game starts off seemingly simple, all you have to do is call out instructions to each other and press, pull, or switch corresponding buttons. The difficulty quickly amps up, adding commands like flipping your phones over or shaking them vigorously to avoid worm holes and meteor showers. It'll also scramble words, make buttons pop off their hinges, and cause electrical chargers that block off parts of buttons.
+
+3. Most button names, settings, and functions seem to be procedurally generated. So basically...everything. I can't remember ever having the same setup twice. At first glance it seems like a simple game to make but I imagine it must take a lot of code to make it all mesh correctly. Also, I have no idea what kind of code is used to make up to four phones work together so that's pretty cool too.
+
+4. I've yet to find a strategy that actually works consistently...sometimes we'll try and go in order announcing what needs to be done but it quickly turns to chaos as the modifiers stack up and make the game more difficult. Everyone I've played with always has a good time and wants to play another round.
+
+5.I think it's the perfect party game. For all the people playing it's quick (usually only 5-10 minutes for a group of 2 or 3), easy to understand, and quick to start up. I'm not sure how fun it is to spectate, since everyone playing is generally hunched over their phones..
+
+(Michael Perez)
+***
