@@ -61,6 +61,8 @@ https://github.com/hatsuna/Game-Dev/tree/master/week10
 
 Kong Huang - http://konghuang.co/gamedev/week10hw/Builds.html | https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week09
 
+Jenny Jiao Hsia - http://q_dork.itch.io/evil-bananas-part-2 | https://github.com/cutedork/EvilBananasPart2
+
 
 
 # week 9
