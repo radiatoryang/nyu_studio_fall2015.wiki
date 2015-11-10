@@ -106,3 +106,13 @@ At a party among people who know each other and like being socially affiliated, 
 (Aran Atsuo)
 
 ***
+
+At a BIRTHDAY party, the host wants to be the CENTER OF ATTENTION. To get them ATTENTION, the game will allow them to make a lot of noise.
+
+At a FAREWELL party, everyone wants to REMEMBER the person leaving. To REMEMBER memories, the game will allow players to INPUT several words (ad lib style) and generate new ones.
+
+At a DINNER party, everyone wants to be HUNGRY before the big meal. To become HUNGRY, the game will randomly generate different dishes depending on choices players make. (Maybe like Scribblenauts but with only a handful of phrases/words to choose from). 
+
+(Michael Perez)
+
+***
