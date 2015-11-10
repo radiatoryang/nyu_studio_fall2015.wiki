@@ -169,3 +169,10 @@ SPACE TEAM
 (Madeline Falacci)
 
 ***
+
+Dear Esther (Andy Liu)
+1. https://www.youtube.com/watch?v=LmfhWnesfs4
+2. The game is a first person exporation game using WASD and occasionally Q to swim. The player uses these controls to explore the world and progress through the story the world tells.
+3. There are no procedural aspects of the game, it has a linear story in a predetermined world.
+4. Players that enjoy a good story with minimal actual gameplay will enjoy this game. There isn't any strategy present as the story is linear with no player choices.
+5. It is not a good party game. The game is simple but pretty long for a party game, taking roughly one horu to complete and also does not have any multiplayer aspect. Watching the game would be more like watching a movie than an actual game
