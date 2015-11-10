@@ -196,7 +196,11 @@ That being said, most of the easter eggs require extensive exploration to discov
 Realistic Kissing Simulator
 
 1)	https://www.youtube.com/watch?v=EsZk5L-ImP8
+
 2)	You only need two buttons per player.  Whoever presses both first can ask the other player if they want to kiss. The other player can accept. If a player answers yes, you get to the kissing phase. If you say no, that’s okay too, the game just ends. You start kissing using the same buttons. You control whether your tongue goes up and down. Moving your tongue at all will make it stick out further. You can lick each other’s tongues or try to lick their parts of their face.
+
 3)	No procedural aspects. It seems easy to code relatively. I see they used some javascript libraries so it might not have been that bad. I could see tuning some of the features as very painful, because everything seems very deliberate.
+
 4)	Players react with surprise but not so much surprise that they leave the room and never talk to you again. As for strategy, I think I missed a good opportunity for actual human tenderness because the strategy was to see how you can win instead of to pretend to be actual humans. It looked to silly and I’m too used to playing games where you try to win.
+
 5)	The game is goofy enough to whip out with people without being too weird where you wouldn’t feel comfortable doing it. Once you play the game once, you’ve played it enough. Watching it once is enough too. It’s short, simple, anybody can play, and fun to watch once. (Samir Mohamed)
