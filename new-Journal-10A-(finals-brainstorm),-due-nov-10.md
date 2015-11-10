@@ -42,3 +42,12 @@ At a party full of strangers, a user wants to feel A CONNECTION WITH SOMEBODY EL
 At a crowded party, a user wants to feel ACCOMPLISHED IN A SHORT PERIOD OF TIME. To feel ACCOMPLISHED IN A SHORT PERIOD OF TIME, the game will be competitive and also teach the both users how to play in under 1 minute. The game itself will also be very short (maybe 1 minute). Only one player will win. 
 
 At a small party, a user wants to feel SILLY. To feel SILLY, the game will let them control their character with unfamiliar controls. 
+
+***
+
+At a party, users wants to feel involved. The game should be multiplayers or multi teams. 
+
+At a party, a user does not want to spend time reading rules and playing tutorials. The game should be 
+simple and self-explanatory.
+
+At a party, a user wants to have fun. The game should be competitive and will let them destroy their opponents. (Nick Zheng)
