@@ -114,3 +114,15 @@ Although the image you are trying to mirror is the same each time you take each 
 Initial player reaction is often confusion, and a decent strategy is to trial and error each key at a time, undoing it if it doesn't improve your score. But the decision space is so large that its pretty hard to remember what each key does early on.
 
 If the purpose is to frustrate and confuse, then I guess it would make a good party game. Gameplay sessions will probably be pretty short because the user will give up. However the music and visuals are sort of jarring which makes it slightly difficult to spectate. (Matthew Pon)
+
+***
+1. https://www.youtube.com/watch?v=5f5m2PKlPGA
+
+2. The game has two players. One is a spy at the party, who is trying to complete specific missions; the other is a sniper outside the room who is trying to shoot the spy. Since the sniper only effectively has one shot, he has to make sure he kills the right person. Simlilarly, since the rest of the partygoers are AI, the spy has to blend in as much as possible while still completing objectives. There are controls to move and interact but for the spy there is also a "autopilot" function to let the AI control your character. The sniper can mark player they deem to be suspicious.
+
+3. It seems the characters are generated procedurally (except maybe the ambassador?), so that part should've been easy to code. However, the AI might have been tricky, since it needs to have enough variation that the sniper player would have a challenging, but not impossible, time of trying to figure out who the spy is.
+
+4. It seems the most common strategy elements for the spy are to let the AI takeover the spy player for a while in the beginning and not to make any obvious breaks for the ambassador or any of the other objectives. For the sniper, it is smart to mark and keep track of all the characters, not just the ones they immediately suspect.
+
+5. This looks like a great game, but probably not a good party game. Firstly, there are only two players. Also, the game seems to take a long time. Because the game is centered around hiding information, watching might be interesting but might also be confusing; also those watching wouldn't be able to talk with other watchers without risking affecting gameplay. (Brandon Saunders)
+***
