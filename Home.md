@@ -68,6 +68,8 @@ Andy Liu - http://azcryte.itch.io/cats-vs-butterflies | https://github.com/Azcry
 Samir Mohamed - http://igotdembombs.com/GameDevStudio/ProcThings/ProcThings.html
 https://github.com/SamirMohamedCS/Week10
 
+Mila Mikhitarova - http://lm2745.itch.io/catandmouse // https://github.com/lm2745/ai-simulation
+
 Rafael Mota - http://photonmoton.itch.io/tim-sherry-procedural | https://github.com/PhotonMoton/Tim-Sherry
 
 Brandon Saunders - https://github.com/bas511/OART1612 bas511.itch.io/hw10
