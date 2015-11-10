@@ -59,7 +59,7 @@ https://github.com/xyzheng/GameDevStudio/tree/master/proceduralCatMouse
 Matthew Pon - http://tuna.itch.io/procedural-   
 https://github.com/hatsuna/Game-Dev/tree/master/week10
 
-       
+Kong Huang - http://konghuang.co/gamedev/week10hw/Builds.html | https://github.com/wheressswaldo/NYU-Game-Dev-Studio/tree/master/week09
 
 
 
