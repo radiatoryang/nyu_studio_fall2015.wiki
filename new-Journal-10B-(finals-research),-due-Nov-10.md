@@ -99,7 +99,7 @@ HOT DATE
 
 PANORAMICAL
 
-1. https://vimeo.com/88946422
+1. https://vimeo.com/97956886
 2. You manipulate abstract musical landscapes and morph both visuals and sounds using either: a mouse and keyboard (keys QWE, ASD, ZXC), a gamepad, or a midi-controller 
 3. Yes, there are many procedural aspects to it. It seems like there’s a base structure / mood in each landscape and you can manipulate different components using your controller. Things that were procedural: the music, colors, models (seems like there was a lot of vertex manipulation), particles, shaders… Probably pretty difficult to code since it seems like they built their own engine to support all these crazy shaders and stuff. Also probably required a lot of math and tweaking the controls to make the game feel right. 
 4. Not like a “traditional” game… so there aren’t any strategies really… very experimental and it’s all about finding your own pace. The game encourages you to take screenshots and share via social media. Visually distinct and beautiful. 
