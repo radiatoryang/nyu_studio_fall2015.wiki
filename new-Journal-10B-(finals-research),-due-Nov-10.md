@@ -62,3 +62,9 @@ Elbow Room
 (Fay Koh)
 
 ***
+
+1. https://youtu.be/pbjHcqxEu_U
+2. The game works a simple platformer with typical platformer controls. The main draw of the game is that it lets the audience that is watching the player choose the level design, weapons, and enemies that spawn via a chat voting system. A series of polls ask the viewers to vote on these aspects of the game, altering the game in real time.
+3. Almost everything in the game is procedurally generated dependent upon the audience's votes. If the audience votes for a "small" room, the next few rooms that are created will be small. If the audience voted for a sword as a weapon, the sword will spawn in the next weapon chest. From a engineering perspective, some parts like the procedural levels would be somewhat hard to code. However, the enemy stats, your own stats (such as jump height), or weapons would be relatively easy to code, as they involve just simply changing a few variables.
+4. Typical player strategy is to ask the audience for certain things that they want. For example, some of them think that freeze on attack is overpowered so they ask for it every time it comes up and they usually get it.
+5. It wouldn't be a good party game because it requires way too big of an audience to play efficiently in my opinion. If there are only a few people voting, it's not as fun compared to a few thousand people voting. However, it is a very good game to watch and participate in as a spectator.
