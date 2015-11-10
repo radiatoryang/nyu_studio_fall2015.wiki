@@ -87,3 +87,13 @@ Users will always be able to compare their scores to others, and will be ranked.
 
 At a frat party, users want an excuse to drink.
 The game will have some definition of a “round”. The rounds will be around 1-2 minutes. The game will get exponentially harder as time goes on to ensure rounds end around the same time, no matter the skill level. The game will have one winner per round and multiple losers. This will ensure many people have an excuse to drink frequently. (Samir Mohamed)
+
+***
+
+At a party, people should feel included. To make sure that feeling is achieved, the game should have multiplayer capabilities.
+
+At a party, there shouldn't be a lot of restricting rules. To make the game follow this idea, the mechanics of gameplay should be simple and easy to understand.
+
+At a party, people should be able to interact with other partygoers if they so choose. Therefore, the game should include the capability to interact with other characters in the game. (Brandon Saunders)
+
+ ***
