@@ -145,3 +145,11 @@ To feel safe the game will inidicate where to find my mom to stay close to her.
 (Rafael Mota)
 
 ***
+
+At a party, a user wants to be social and interact with others. The game should allow multiple people to play and interact with each other.
+
+At a party, users want to feel included. The game should allow people of all skill levels to play together without a large skill gap existing, thus  controls should be intuitive and easy to learn. Rounds should also be short, so that eliminated players are not left sitting out for too long. 
+
+At a party, a user wants to have fun. The game should have features that are positively random, funny, and enjoyable. It should avoid punishing players in harsh ways. 
+
+(Andy Liu)
