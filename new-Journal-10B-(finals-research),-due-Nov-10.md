@@ -33,6 +33,13 @@
 add journals below
 ***
 
+Keep Talking and Nobody Explodes (Rameen Shafiee)
+1. https://www.youtube.com/watch?v=BjjzSbSEwXo
+2. This game has 2 players, one is tasked with diffusing a completely foreign looking bomb, and the other has a bulky physical bomb diffusing handbook. The former player has to communicate to the latter what he or she is seeing. The latter player must, in turn, find the proper way to diffuse this bomb within the time limit. 
+3. The bomb is supposed to have different puzzles on it everytime, so those must be procedural. To me personally, this would definitely be hard to code. Yeah.
+4. The players I watched on youtube started off slow in describing the bomb, but the tasks became increasingly complex and harder to communicate, resulting in panic and rushed decisions. I think this is most likely the intention of the mechanics. 
+5. It is definitely one of the most interesting multiplayer games I've seen, but it may be too challenging for a party game. It is relevant in that it could build suspense in a viewing crowd, but only 2 people can play at a time, and the viewers will have to refrain from being too loud or helping someone cheat. 
+
 ***
 1. https://youtu.be/HenBqM-h4M8?t=39
 2. This game is called Punch the Custard. The controls are punching a bowl of custard really fast. Whoever punches the most amount of custard in a minute wins. 
