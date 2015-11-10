@@ -45,6 +45,14 @@ At a small party, a user wants to feel SILLY. To feel SILLY, the game will let t
 
 ***
 
+At a baby shower, people want to pretend they are babies, so the game will have the player able to change between being an adult and a baby by going into a changing/morphing booth.
+
+At a wedding, people want to pretend like they actually care what is going on, so the player can switch control between all characters so they are simultaneously caring/not at all caring.
+
+At a bar mitzvah, guests want to listen to good music, so when the player starts to dance, the terrible music turns into awesome music. (Aaron Keeth)
+
+***
+
 At a party, users wants to feel involved. The game should be multiplayers or multi teams. 
 
 At a party, a user does not want to spend time reading rules and playing tutorials. The game should be 
