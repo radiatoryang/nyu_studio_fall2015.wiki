@@ -78,6 +78,8 @@ Fay Koh - http://faykoh.itch.io/mouse-chase-pt-ii | https://github.com/fayyaf/hw
 
 Michael Perez - http://duhmichael.itch.io/procedural-cat-and-mouse | https://github.com/duhmichael/ProceduralCat
 
+Aran Atsuo- http://xexexe.itch.io/ttt
+
 ***
 # week 9
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-9,-due-Nov-3
