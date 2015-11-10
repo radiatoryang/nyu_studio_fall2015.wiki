@@ -148,3 +148,10 @@ SPACE TEAM
 
 (Michael Perez)
 ***
+
+1. https://www.youtube.com/watch?v=-2gIEJuRYdw
+
+2.In this game, two players use microphones to simultaneously control a guy with a jet pack shooting lasers at various objects. I'm not 100% certain as to how they use the microphones to do this, because I wasn't able to play the game myself, but I imagine some sort of sound input is required which is a really interesting way to engage with a game.
+3. Levels don't seem procedural. I imagine the hardest part to code would have been the control scheme.
+4. I think the main strategy is to move through the levels as fast as you can while also dealing with enemies. It's a shoot em up, so it's mostly about the game-feel.
+5. It's a fairly simple game, intended to have fun and relatively short gameplay it looks like. The levels allow the player to decide how long they want to stay playing the game by providing natural breaks. Since it's 2 player and local multiplayer, this game is probably intended for social situations.
