@@ -26,3 +26,11 @@ At a birthday party, a user wants to feel like they’re the star of the show. T
 At a dinner party, I want everyone to talk to and get to know each other. To get everyone to talk and get to know each other, the game will be inclusive and team-based because being in teams means communication and collaboration.
 
 At a garden party, I want everyone to feel important. To get everyone to feel important, the game will let people customize and individualize their characters to their own unique preferences. (Fay Koh)
+
+***
+
+At a party, sometimes you want to be in multiple places at once to talk to a bunch of people. The game will let you restart and create copies of yourself to do certain tasks, like a time-turner style.
+
+At a party, I might want to hide from certain people. The game should let the player escape people's line of sight by hiding behind obstacles.
+
+At a party, I want to be able to interact with others. The game will allow people to communicate and talk with each other towards a common goal, whatever it may be. (Kong Huang)
