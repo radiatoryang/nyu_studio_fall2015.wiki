@@ -33,6 +33,14 @@
 add journals below
 ***
 
+***
+1. https://youtu.be/HenBqM-h4M8?t=39
+2. This game is called Punch the Custard. The controls are punching a bowl of custard really fast. Whoever punches the most amount of custard in a minute wins. 
+3. He had to code this sensor-thing that registers when the player is hitting the custard, and then make a nice screen to display who is punching the most custard. It seems pretty simple in theory, though the sensor would probably be finicky and difficult to code. 
+4. Players generally enjoy it because it's silly and quirky and it makes them laugh. Also custard has a texture that "gets harder when it's under pressure." So it gets really tough when you punch it and that's interesting to people. Strategy: Punch really fast.
+5. It's definitely short and simple, and if not fun to watch, intriguing. I think it would be a good party game for kids, they could get a kick out of it. It doesn't really appeal to me because it feels like it's trying too hard to be quirky, and once people got over their initial curiosity they would move on and not want to play anymore. (Lucy Ungaro)
+***
+
 1. http://sophieh.itch.io/tapfighter
 2. Each player tries to hit the button that appears on the screen before the other player until their health bar runs out. The controls are keyboard letters.
 3. It doesn’t look like there are any procedural aspects to it. It seems simple to code because there aren't many aspects to the game.
