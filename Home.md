@@ -70,6 +70,9 @@ https://github.com/SamirMohamedCS/Week10
 
 Rafael Mota - http://photonmoton.itch.io/tim-sherry-procedural | https://github.com/PhotonMoton/Tim-Sherry
 
+Madeline Falacci - http://flan.itch.io/lab
+
+***
 # week 9
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-9,-due-Nov-3
 ### LAB: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/week-9-lab,-AI-simulation
