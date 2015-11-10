@@ -76,3 +76,14 @@ At a party of strangers, a user wants to meet someone new. Therefore, the game s
 
 At a party, a user wants to both enjoy intimacy with one or two people, but also feel welcomed and celebrated by the group. Therefore, the game might have events that can enlist varying amounts of people, from 2-3, to the whole room.
 (Matthew Pon)
+
+***
+
+At a family reunion, a user doesn’t want children to be eliminated quickly.
+The game will end if a user is eliminated. This will make sure no one is left out for too long and encourage some level of cooperation.
+
+At a birthday party, a user wants to be the best and win.
+Users will always be able to compare their scores to others, and will be ranked.
+
+At a frat party, users want an excuse to drink.
+The game will have some definition of a “round”. The rounds will be around 1-2 minutes. The game will get exponentially harder as time goes on to ensure rounds end around the same time, no matter the skill level. The game will have one winner per round and multiple losers. This will ensure many people have an excuse to drink frequently. (Samir Mohamed)
