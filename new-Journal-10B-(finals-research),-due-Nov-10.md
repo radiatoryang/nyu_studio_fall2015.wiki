@@ -204,3 +204,14 @@ Realistic Kissing Simulator
 4)	Players react with surprise but not so much surprise that they leave the room and never talk to you again. As for strategy, I think I missed a good opportunity for actual human tenderness because the strategy was to see how you can win instead of to pretend to be actual humans. It looked to silly and I’m too used to playing games where you try to win.
 
 5)	The game is goofy enough to whip out with people without being too weird where you wouldn’t feel comfortable doing it. Once you play the game once, you’ve played it enough. Watching it once is enough too. It’s short, simple, anybody can play, and fun to watch once. (Samir Mohamed)
+***
+
+Drei
+(Rafael Mota)
+
+Drei
+1. https://www.youtube.com/watch?v=yB59qzBfarI
+2.The game has ios touch based controls
+3.The game is not procedural.  It seems easy to code as most of the interactions look physics based using either raycasts or Triggers to make the different pieces interact.  It is made even simpler since most of the game objects seem to use simple geometric shapes other than the player.
+4.The game connects you with players around the world to try to solve puzzles. General reaction is amusement; however, disruptive players can join a puzzle and troll the living heck out of you.  You have to trust the other players to realize what you are working towards and assist to that end.
+5.The game is a good party game.  It is easy to medium difficult puzzles with enough randomness thrown in due to gravity to keep each one interesting.  The chaos or camaraderie that emerges from multiplayer adds that much more enjoyability in watching teamwork win or chaos destroy.
