@@ -98,7 +98,7 @@ Here's a screenshot of one of my pieces of art. [I'm actually really salty about
 
 A multitude of keys on the keyboard do seemingly arbitrary functions to change the way the image looks. From swirling it; shifting it; adding lines in the middle; shifting each of the colors; you attempt to achieve the provided result through pure trial and error.
 
-Although the result image is usually the same, that image that you start with at the beginning seems to be procedurally generated. In addition, during the tutorial mode, the game seems to also make random decisions for you to follow along with.
+Although the image you are trying to mirror is the same each time you take each exam, the image that you have to work with at the beginning seems to be procedurally generated. In addition, during the tutorial mode, the game seems to also make random decisions for you to attempt to follow along with.
 
 Initial player reaction is often confusion, and a decent strategy is to trial and error each key at a time, undoing it if it doesn't improve your score. But the decision space is so large that its pretty hard to remember what each key does early on.
 
