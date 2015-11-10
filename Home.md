@@ -72,6 +72,8 @@ Rafael Mota - http://photonmoton.itch.io/tim-sherry-procedural | https://github.
 
 Madeline Falacci - http://flan.itch.io/lab
 
+Fay Koh - http://faykoh.itch.io/mouse-chase-pt-ii | https://github.com/fayyaf/hw07_proceduralcatmouse
+
 ***
 # week 9
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-9,-due-Nov-3
