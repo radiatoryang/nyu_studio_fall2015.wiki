@@ -34,3 +34,11 @@ At a party, sometimes you want to be in multiple places at once to talk to a bun
 At a party, I might want to hide from certain people. The game should let the player escape people's line of sight by hiding behind obstacles.
 
 At a party, I want to be able to interact with others. The game will allow people to communicate and talk with each other towards a common goal, whatever it may be. (Kong Huang)
+
+***
+
+At a party full of strangers, a user wants to feel A CONNECTION WITH SOMEBODY ELSE IN THE ROOM. To feel THAT CONNECTION, the game will let them (awkwardly) partner up with another player and user the same controller to reach a goal.  
+
+At a crowded party, a user wants to feel ACCOMPLISHED IN A SHORT PERIOD OF TIME. To feel ACCOMPLISHED IN A SHORT PERIOD OF TIME, the game will be competitive and also teach the both users how to play in under 1 minute. The game itself will also be very short (maybe 1 minute). Only one player will win. 
+
+At a small party, a user wants to feel SILLY. To feel SILLY, the game will let them control their character with unfamiliar controls. 
