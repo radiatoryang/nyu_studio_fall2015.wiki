@@ -82,6 +82,8 @@ Michael Perez - http://duhmichael.itch.io/procedural-cat-and-mouse | https://git
 
 Aran Atsuo- http://xexexe.itch.io/ttt  https://github.com/xexexe999/CATM.git
 
+Lucy Ungaro- http://lucyu.itch.io/kill-the-bunnies 
+
 ***
 # week 9
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-9,-due-Nov-3
