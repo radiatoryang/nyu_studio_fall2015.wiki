@@ -87,3 +87,19 @@ Bubsy 3D: Bubsy Visits the James Turrell Retrospective
 4. Because of the unresponsive gliding mechanic, a key strategy seems to be to jump in the direction the player wants to go, and then glide, as opposed to starting to glide and then choosing the direction to go in. 
 5. This is not a good party game because it is single-player, but because of the quirky art style and easy ways to die, it could be fun to watch. It is a humorous game that is not meant to be taken seriously, which could be fun for spectators. 
 (Mila Mikhitarova)
+
+***
+
+Become A Great Artist in Just 10 Seconds - [Ludum Dare page](http://ludumdare.com/compo/ludum-dare-27/?action=preview&uid=4987)
+
+[Youtube video](https://youtu.be/kLHWAqbQvDM)
+
+Here's a screenshot of one of my pieces of art. [I'm actually really salty about my score.](http://imgur.com/cKfIBo3)
+
+A multitude of keys on the keyboard do seemingly arbitrary functions to change the way the image looks. From swirling it; shifting it; adding lines in the middle; shifting each of the colors; you attempt to achieve the provided result through pure trial and error.
+
+Although the result image is usually the same, that image that you start with at the beginning seems to be procedurally generated. In addition, during the tutorial mode, the game seems to also make random decisions for you to follow along with.
+
+Initial player reaction is often confusion, and a decent strategy is to trial and error each key at a time, undoing it if it doesnt improve your score. But the decision space is so large that its pretty hard to remember what each key does early on.
+
+If the purpose is to frustrate and confuse, then I guess it would make a good party game. Gameplay sessions will probably be pretty short because the user will give up. However the music and visuals are sort of jarring which makes it slightly difficult to spectate.
