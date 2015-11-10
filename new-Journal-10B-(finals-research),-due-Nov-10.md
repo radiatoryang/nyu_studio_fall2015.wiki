@@ -63,6 +63,8 @@ Elbow Room
 
 ***
 
+HOT DATE
+
 1. https://www.youtube.com/watch?v=RM2_1oje-sI
 2. The game is framed around Speed Dating pugs. The player selects dialogue options in an attempt to find their perfect match. Unfortunately, all the pugs are super mean and the player ends up quitting bc they are sad, rejected and dejected. The player uses the mouse to click on the aforementioned dialogue options and the right arrow key to elaborate, along with the letter keys to type sometimes and that's about it when it comes to controls.
 3. As far as procedural aspects, I think the dogs must just have a long list of things they could say, and then they say them according to whatever randomization algorithm is present. I saw a lot of the same things come up, and the dogs often said the same insults to me-- which still hurt.
