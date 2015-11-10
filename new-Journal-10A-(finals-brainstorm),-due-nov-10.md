@@ -13,8 +13,8 @@ e.g. "At a ____ party, a user wants to seem (ADJECTIVE)..." // "To seem (ADJECTI
 PUT YOUR RESPONSES BELOW HERE
 ***
 At a masquerade party, the user wants to feel curious about the people around them. The game would allow them to go around and uncover information about party goers to figure out who they really are.
-At a masquerade party, the user wants to seem mysterious. They would have to figure out who the other people are without being discovered themselves.
-At a masquerade party, the user wants to find their beautiful masked soulmate. As the player searches for clues to reveal who everyone else is, they could also search for clues to find out who their soulmate is.
+The user also wants to seem mysterious. They would have to figure out who the other people are without being discovered themselves.
+Obviously the user wants to find their beautiful masked soulmate. As the player searches for clues to reveal who everyone else is, they could also search for clues to find out who their soulmate is.
 (I.e., your soulmate's favorite color is pink. Your best friend would never wear a zebra mask. Like one of those logic puzzles from elementary school).
 (Lucy Ungaro)
 ***
