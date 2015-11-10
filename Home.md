@@ -65,6 +65,9 @@ Jenny Jiao Hsia - http://q_dork.itch.io/evil-bananas-part-2 | https://github.com
 
 Andy Liu - http://azcryte.itch.io/cats-vs-butterflies | https://github.com/Azcryte/Game-dev---AI-simulation
 
+Samir Mohamed - C:\Users\IGDB\Documents\Development\ProcThings\WebBuild
+https://github.com/SamirMohamedCS/Week10
+
 # week 9
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-9,-due-Nov-3
 ### LAB: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/week-9-lab,-AI-simulation
