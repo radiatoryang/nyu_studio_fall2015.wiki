@@ -176,3 +176,20 @@ Dear Esther (Andy Liu)
 3. There are no procedural aspects of the game, it has a linear story in a predetermined world.  
 4. Players that enjoy a good story with minimal actual gameplay will enjoy this game. There isn't any strategy present as the story is linear with no player choices.  
 5. It is not a good party game. The game is simple but pretty long for a party game, taking roughly one horu to complete and also does not have any multiplayer aspect. Watching the game would be more like watching a movie than an actual game
+
+***
+
+1. https://www.youtube.com/watch?v=wAe7oksnHnc
+
+2.The game purports to be a collection of 4 old Sonic games that were discontinued mid-development. However, the scenes gradually tend towards surreality, mixing the innocuous-childrens-game vibe with body horror and confrontational tropes.
+The majority of the game just uses WASD and point&click. Fulfilling the game's basic objectives is simple but discovering most of the hidden stuff requires some mechanical practice.
+
+3.Apart from random name-generation at one point there don't seem to be other procedural aspects. It seems to have been moderately easy to code, however this plays to the 'clunky abandoned game' premise.
+
+4.The typical reaction seems to be 'wtf this is so weird'. There is little requirement for strategy.
+
+5.I think its definitely fun to watch due to its aesthetic visceralness, and the 'disturbing' scenes/ gameplay requirements would probably elict strong crowd responses. There are also rhetorical aspects (alienating aspects of modern technology/insanity of endless franchising) which are easy to read from just a few minutes of watching.
+That being said, most of the easter eggs require extensive exploration to discover, the games are all single-player, and alot of the game seems to revolve around contextual Sonic tropes, so the full experience of the game is unlikely to be felt by all when played at a party.
+(Aran Atsuo)
+
+***
