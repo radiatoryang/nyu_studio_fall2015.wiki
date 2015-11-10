@@ -132,3 +132,16 @@ At a DINNER party, everyone wants to be HUNGRY before the big meal. To become HU
 (Michael Perez)
 
 ***
+
+At a SmashBros party, I want to get the best Gamecube Controller.
+To get the best controller the game will let me press a button to run to get to the console first.
+
+In an JRPG party I want to have the best stats.
+To get the best stats the game will throw alot of enemies at me so that I have alot to grind.
+
+While Shopping in a Party City, I want to feel safe.
+To feel safe the game will inidicate where to find my mom to stay close to her.
+
+(Rafael Mota)
+
+***
