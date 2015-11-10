@@ -18,6 +18,12 @@ PUT YOUR RESPONSES BELOW HERE
 (Madeline Falacci)
 
 ***
+* At a frat party, a player wants to get drunk while playing a game. To get drunk faster, players failing an objective have to drink as a consequence.
+* At a BDSM party, a player wants to have to dopest latex outfit. To have the best latex outfit, a player should be able to customize their character from a myriad of fetishes.
+* At a party, a player wants to impress his crush. To impress his or her crush, a player has to complete "cool guy" objectives to win her favor, but failing the objectives will result in losing her favor. 
+(Rameen Shafiee)
+
+***
 - I don’t want the players to have any hard feelings. Therefore the game should be competitive, but also rely on chance.
 - I want the players to feel relaxed. In order to defuse tension, games should not be too punishing and easy to learn.
 - I want players to collaborate. The game should allow large group of users to play together and on occasion have shared goals.
