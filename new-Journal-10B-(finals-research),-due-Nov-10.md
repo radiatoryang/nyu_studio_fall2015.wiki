@@ -63,6 +63,15 @@ Elbow Room
 
 ***
 
+1. https://www.youtube.com/watch?v=RM2_1oje-sI
+2. The game is framed around Speed Dating pugs. The player selects dialogue options in an attempt to find their perfect match. Unfortunately, all the pugs are super mean and the player ends up quitting bc they are sad, rejected and dejected. The player uses the mouse to click on the aforementioned dialogue options and the right arrow key to elaborate, along with the letter keys to type sometimes and that's about it when it comes to controls.
+3. As far as procedural aspects, I think the dogs must just have a long list of things they could say, and then they say them according to whatever randomization algorithm is present. I saw a lot of the same things come up, and the dogs often said the same insults to me-- which still hurt.
+4. The player has fun at first bc who doesn't want to speed date pugs, but once you figure out most of, if not all, the pugs are super mean, the player doesn't really wanna play anymore. 
+5. It's not a party game. One person plays it at a time. It's fun to watch the first time, but then it's not fun to play once you've already watched. While it has been shown in a gallery setting and is conducive to gallery acclaim, it is definitely not a party game. (Aaron Keeth)
+
+
+***
+
 1. https://youtu.be/pbjHcqxEu_U
 2. The game works a simple platformer with typical platformer controls. The main draw of the game is that it lets the audience that is watching the player choose the level design, weapons, and enemies that spawn via a chat voting system. A series of polls ask the viewers to vote on these aspects of the game, altering the game in real time.
 3. Almost everything in the game is procedurally generated dependent upon the audience's votes. If the audience votes for a "small" room, the next few rooms that are created will be small. If the audience voted for a sword as a weapon, the sword will spawn in the next weapon chest. From a engineering perspective, some parts like the procedural levels would be somewhat hard to code. However, the enemy stats, your own stats (such as jump height), or weapons would be relatively easy to code, as they involve just simply changing a few variables.
