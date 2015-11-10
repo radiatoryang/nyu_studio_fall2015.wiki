@@ -51,3 +51,11 @@ At a party, a user does not want to spend time reading rules and playing tutoria
 simple and self-explanatory.
 
 At a party, a user wants to have fun. The game should be competitive and will let them destroy their opponents. (Nick Zheng)
+
+***
+
+At a party, people want to feel included. Therefore, the game should have a multiplayer function. In addition, the game should not force people to split into teams, but rather choose the teams for them, so that awkward situations where a person isn't wanted in a team don't arise. 
+
+At a party, people want to have fun and have good memories with their friends. The game will be silly, quirky, and humorous to fit the atmosphere of a social gathering, but also allow players to compete with one another.
+
+At a party, people are social and easily distracted, and thus the game should not have too many rules. It should instead have basic controls and structure, so that it is easy to pick up and learn. (Mila Mikhitarova)
