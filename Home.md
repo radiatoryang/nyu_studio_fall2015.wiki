@@ -84,6 +84,9 @@ Aran Atsuo- http://xexexe.itch.io/ttt  https://github.com/xexexe999/CATM.git
 
 Lucy Ungaro- http://lucyu.itch.io/kill-the-bunnies 
 
+Léa Talbot - http://leatalbot.itch.io/procedural-ai-simulation?secret=vXp6I8QGOpKYN5AvwIyfRTi9A8E | https://github.com/LeaTalbot/AI-Simulation
+
+
 ***
 # week 9
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/journal-9,-due-Nov-3
