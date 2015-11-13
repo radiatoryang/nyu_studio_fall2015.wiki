@@ -29,11 +29,14 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 # week 11, systems prototypes for final project
 - development requirements for final project: everyone tries everything!... everyone must document: 
+
 (1) asset task (eg. "made character model, did music")
+
 (2) code task (eg. "coded level gen, coded traps, coded input")
+
 (3) design task (eg. "tuned movement, did level design for map 2")
 
-- coordinate with your group on Slack
+- coordinate with your group on Slack, and do the task people gave you
 
 ### journal 11: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/new:-JOURNAL-11,-due-11-17
 
