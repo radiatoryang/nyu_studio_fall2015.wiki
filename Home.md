@@ -40,7 +40,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### journal 11: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/new:-JOURNAL-11,-due-11-17
 
-### be ready to show your progress to your group next week
+### be ready to show your progress to your group / me / the class next week
 
 
 ***
