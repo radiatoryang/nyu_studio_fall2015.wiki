@@ -20,3 +20,7 @@ Kazemi wrote the book partially as a reaction to a book written about Spec-Ops. 
 Michael Perez
 
 ***
+Kazemi was mainly inspired by Brendan Keogh's book, Killing is Harmless, an analysis of Spec-Ops. He felt that Keogh was too biased, and apologetic towards the game. Instead he wanted to write a book that is a lot more based on fact and history rather than opinion. 
+Sir-Tech began as a hobbyist working on a computer which made shipping calculations for a souvenir spoon company. This was important because many games around the time came about due to hobbyists and other people tinkering with computer systems. Later on, Ian Currie's game Chaser was released through Sir-tech, and he was also involved in developing the first Jagged Alliance, which failed in part because X-COM beat it to market.
+Jagged Alliance 2 is a turn-based game that is centered around tactical squads and mercenaries, with a large map containing various environments, resources, and objectives. As the game advances, players can hire different mercenaries and also equip them with better weapons and armor. (Kong Huang)
+
