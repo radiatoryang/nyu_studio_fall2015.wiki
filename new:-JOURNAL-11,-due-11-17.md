@@ -27,8 +27,11 @@ Jagged Alliance 2 is a turn-based game that is centered around tactical squads a
 ***
 
 Kazemi wanted to write this book because he wanted to look at the game, Jagged Alliance 2, in detail. He analyzed its story and its system, spoke to the people who created the game (programmers, developers, and took a look at the code itself. He wants to talk about JA2, and so this book serves as an outlet for introducing people to the game and bringing it to the forefront.
+
 Sir-Tech was founded by Robert Woodhead and Norman Sirotek; Norman was the son of Frederick Sirotek Jr. who owned a souvenir spoon factory. He needed a computer program that would calculate freight costs automatically and it was this computer (an Apple II) that they used that led to the establishment of Sir-Tech. Robert coded the program that Frederick wanted, but also began prototyping role-playing videogames called Wizardry and Galactic Attack. Sir-Tech was founded shortly after in 1980. It’s important because Wizardry became Wizardry: Proving Grounds of the Mad Overlord which was not only a financial success, but a huge influence in Japan.
+
 Jagged Alliance 1 failed because X-COM came out nine months before JA1 and was so similar to JA1. X-Com became considered the originator of the turn-based tactical genre, though it is possible that if JA1 had been released earlier, it would have gone down in history rather than falling into obscurity.
+
 In Jagged Alliance 2, the player’s goal is to recruit a group of mercenaries to overthrow a despot ruler by making their way from the northernmost part of the country to its southern tip. it is a 2D top-down game consisting of four layers of player: the laptop, strategy, tactics, and adventure layers, each of which highlights a different aspect of the game whether is be economical, strategical, tactical, or social. (Fay Koh)
 
 ***
