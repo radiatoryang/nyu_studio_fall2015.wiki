@@ -41,3 +41,7 @@ Jagged Alliance 1 failed because X-COM came out nine months before JA1 and was s
 In Jagged Alliance 2, the player’s goal is to recruit a group of mercenaries to overthrow a despot ruler by making their way from the northernmost part of the country to its southern tip. it is a 2D top-down game consisting of four layers of player: the laptop, strategy, tactics, and adventure layers, each of which highlights a different aspect of the game whether is be economical, strategical, tactical, or social. (Fay Koh)
 
 ***
+
+Kazemi’s reasoning for writing the book is that he wanted to talk to the people who made the game. For Kazemi, he doesn’t want JA2 to remain obscure. In his 8 years of working as a developer, he says the best part of being in the industry was getting to sit down at dinner with developers and listen to their stories. Sir-Tech started because Robert Sirotek, the son of Frederick Sirotek Jr. was enlisted to code Apple II programs to automate freight calculations for his father’s business. At night, he ended up doing his own thing and producing all these video games. Jagged Alliance 1 failed because X-COM, a very similar product to JA1, beat it to the market and that affected the sales. In Jagged Alliance 2, you play as a tactician and your task is to hire a small mercenary force to depose the country’s despotic ruler. In terms of gameplay, JA2 is 2D and played from a top-down vantage point with aesthetics that echo “cheesy 1980s action mercenary film”. (Jenny Jiao Hsia)
+
+***
