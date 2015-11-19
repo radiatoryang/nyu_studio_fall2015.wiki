@@ -27,6 +27,18 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 12, integrated prototypes for playtesting
+
+### do what your group talked about, integrate your files, be ready to playtest
+
+### journal 12: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/new:-JOURNAL-12,-due-Nov-24
+
+### no class next thursday
+
+***
+
+***
+
 # week 11, systems prototypes for final project
 - development requirements for final project: everyone tries everything!... everyone must document: 
 
