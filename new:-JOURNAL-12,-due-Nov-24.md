@@ -23,3 +23,11 @@ Based on Kazemi’s discussion, I think JA1/JA2 were not realistic but it gave p
 Companies like Sir-tech in the 1990s answered to the founders of the company and only cared about staying financially stable and making good products. Modern companies have to answer to a board of directors, shareholders, and want to beat quarterly profit projections. Modern games also have a larger budget. Games in the 1990s paid more attention to detail because there was no harsh deadline whereas the games today do. (Nick Zheng)
 
 ***
+
+The main distinction is that the diverse characters in the game are due in part to Canada's multiculturalism, in that people generally preserve their own cultures instead of assimilating with the majority. This contrast combined with the high-octane violence and mercenaries leads to the games interesting feels.
+
+I don't think it's that realistic, but it emulates the 'ideal/romanticized' mercenary life that was depicted in action films at the time (kinda like Rambo or MacGyver).The game itself was not exactly rooted in realism when it comes to mechanics, but provided a game-y feel to a tactile, visceral theme like war. 
+
+In the 90s, gaming was still a pretty new industry, and due to that financial stability was very important. However, most developers were independent, so they could spend their time on their products. Now, there are many more factors when it comes to making a game, which leads to harsh deadlines, cuts (both in the game itself and in the staff working on it), and delays. Large retailers also changed the landscape of selling games, as larger companies began to push smaller developers off precious shelf space.
+
+(Michael Perez)
