@@ -37,3 +37,11 @@ In the 90s, gaming was still a pretty new industry, and due to that financial st
 
 (Michael Perez)
 ***
+
+JA1/JA2 feels distinctly “Canadian” because the 62 playable characters mirror the core Canadian value of “multiculturalism,” meaning that Canada welcomes people from all nationalities regardless of religious, linguistic, and cultural differences. It’s why there are a lot more character options than the standard white male and why subjects such as racism and sexism can be touched upon.
+
+I think that JA/1JA2 was realistic in different ways. It was realistic in that the programmers and designers made an effort to research and create guns that were as realistic as possible to real ones. However, like the book says, “the realism of games is precisely the realism of Soldier of Fortune magazine… JA2 presents the player with the feeling of what they imagine being a mercenary is like.” JA2 has created the reality of the fantasy of being a mercenary rather than the reality of being a mercenary.
+
+The differences between the game industry in the 1900s and the game industry in the 2000s are heavily based on technological advances. While in the 1900s, 2D art graphics were relatively simple, in the 2000s, implementing a 3D graphic requires an exponential amount of talent, time, and money. Games made in the 1900s weren’t primarily developed as business investments as they are now; they were about creating the best game possible given current circumstances, which is why there are so many details in JA1 and JA2 that would be cut in today’s development process. (Fay Koh)
+
+***
