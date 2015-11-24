@@ -31,3 +31,4 @@ I don't think it's that realistic, but it emulates the 'ideal/romanticized' merc
 In the 90s, gaming was still a pretty new industry, and due to that financial stability was very important. However, most developers were independent, so they could spend their time on their products. Now, there are many more factors when it comes to making a game, which leads to harsh deadlines, cuts (both in the game itself and in the staff working on it), and delays. Large retailers also changed the landscape of selling games, as larger companies began to push smaller developers off precious shelf space.
 
 (Michael Perez)
+***
