@@ -61,3 +61,8 @@ Jagged Alliance did not realistically depict what real life mercenaries for hire
 The differences between the game industry in the 1990s compared to the 2000s, according to Kazemi, is that small, private businesses were the norm in the 1990s, whereas in the 2000s, only big, AAA titles were able to procure the resources to put a game on store shelves and keep them there. Kazemi contrasts how in the early 90s, your products would be kept on the shelves for a good six months before the question on whether to keep them there or not started being asked. But the same mass merchants in the late 1990s would give you three to four weeks at best. (Andy Liu)
 
 ***
+The game is distinctly Canadian because of its relatively diverse roster, which reflects the core Canadian value of multiculturalism. I doubt the US had many female Jamaican mechanics at the time JA2 came out. 
+No, the game is not realistic because, like in most pop culture, mercenaries are portrayed as colorful, exciting, oftentimes funny yet slightly twisted real life characters. They are scoundrels. In real like, it’s a little less fun and a little more terrifying. 
+Games in the 90s had much more depth of detail than current games. Because art is so expensive to produce now, it takes much more money to add what many producers might see as extraneous details. What this means is that older games have things like flies buzzing around a corpse you left in the street too long, while dead bodies in modern games disappear after a few moments. It’s more cost effective. Even games like Deus Ex that are lauded for the amount of detail don’t compare to games like JA2 that have so many secrets it would be difficult to encounter them on the first few playthroughs. 
+(Lucy Ungaro)
+***
