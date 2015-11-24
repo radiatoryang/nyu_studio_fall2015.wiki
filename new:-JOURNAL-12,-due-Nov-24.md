@@ -15,3 +15,11 @@ The emergence of big retailers by the 2000s changed many dynamics in the industr
 
 
 ***
+
+Jagged Alliance 2’s diversity of characters mimics the Canadian value of multiculturalism where they welcome people from all over the world and encourage them to keep their cultures, as opposed to America’s melting pot culture. 
+
+Based on Kazemi’s discussion, I think JA1/JA2 were not realistic but it gave players the ability to imagine what it feels to be a mercenary for hire. The crafting system is testament to the idea that the development team tried to simulate “the experience of an 80s action movie” and the 1985-1992 television series MacGyver. 
+
+Companies like Sir-tech in the 1990s answered to the founders of the company and only cared about staying financially stable and making good products. Modern companies have to answer to a board of directors, shareholders, and want to beat quarterly profit projections. Modern games also have a larger budget. Games in the 1990s paid more attention to detail because there was no harsh deadline whereas the games today do. (Nick Zheng)
+
+***
