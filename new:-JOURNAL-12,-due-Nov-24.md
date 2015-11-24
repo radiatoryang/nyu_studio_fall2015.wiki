@@ -29,6 +29,14 @@ Companies like Sir-tech in the 1990s answered to the founders of the company and
 
 ***
 
+JA2 is distinctly Canadian because even though it’s a game thematically about fighting and shooting your way to victory (which is ultra-American), apparently Canada is some anti-assimilation haven. Because of this opposite view from America’s melting-pot dynamic, apparently the game embodies some kind of anti-assimilation mentality because of its more diverse cast of characters, including some women and people of different cultures. To me, it seems kind of try-hard, even if it’s for the better.
+
+The game is not realistic, but rather a romanticized version of what people imagined war and conflict to be based on action movies of the time. It makes war look more slick and fun as opposed to the bloody and horrific actual reality of war. JA2 is definitely not a serious game, but rather a game made to reach a wide audience of people who wanted to have fun playing war.
+
+In the 90s, it was just about the game—all-game all the the time, but there are far more things bearing down on a development team now—along with higher-ups pressing constantly. Further, independent publishers were forced out of the market as larger publishers cut deals for the limited shelf-space, really screwing over the smaller independent publishers.  (Aaron Keeth)
+
+***
+
 The main distinction is that the diverse characters in the game are due in part to Canada's multiculturalism, in that people generally preserve their own cultures instead of assimilating with the majority. This contrast combined with the high-octane violence and mercenaries leads to the games interesting feels.
 
 I don't think it's that realistic, but it emulates the 'ideal/romanticized' mercenary life that was depicted in action films at the time (kinda like Rambo or MacGyver).The game itself was not exactly rooted in realism when it comes to mechanics, but provided a game-y feel to a tactile, visceral theme like war. 
