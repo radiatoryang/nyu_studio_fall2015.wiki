@@ -27,6 +27,22 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# WEEK 13, continue iterating on final projects
+
+### GOAL: aim for "GAMEPLAY COMPLETE" version, with most of your gameplay systems prototyped and integrated
+
+### COORDINATE FOR ANOTHER PLAYTEST NEXT WEEK
+- each person should have an IMPORTANT task! think about what's important!
+- try to integrate all your work!... hopefully it'll go better...
+
+### JOURNAL 13: rest of Jagged Alliance 2 book, tba
+
+### REMINDER: NO CLASS ON THURSDAY
+
+***
+
+***
+
 # week 12, integrated prototypes for playtesting
 
 ### do what your group talked about, integrate your files, be ready to playtest
