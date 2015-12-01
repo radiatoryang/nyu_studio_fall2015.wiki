@@ -35,7 +35,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - each person should have an IMPORTANT task! think about what's important!
 - try to integrate all your work!... hopefully it'll go better...
 
-### JOURNAL 13: rest of Jagged Alliance 2 book, tba
+### JOURNAL 13: <s>rest of Jagged Alliance 2 book</s> oops totally forgot to put this up, oh well
 
 ### REMINDER: NO CLASS ON THURSDAY
 
