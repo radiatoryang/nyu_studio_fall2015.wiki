@@ -27,6 +27,14 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# WEEK 14
+
+### final presentations in 2 weeks! we are going into FEATURE-LOCK and CONTENT-LOCK next week
+
+### JOURNAL 14: https://github.com/radiatoryang/nyu_studio_fall2015/wiki/new:-JOURNAL-14,-due-Dec-8
+
+***
+
 # WEEK 13, continue iterating on final projects
 
 ### GOAL: aim for "GAMEPLAY COMPLETE" version, with most of your gameplay systems prototyped and integrated
