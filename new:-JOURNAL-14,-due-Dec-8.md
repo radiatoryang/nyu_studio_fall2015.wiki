@@ -10,3 +10,18 @@ d) is this good game art, or bad game art? what do the other replies think?
 ***
 add your response below      
 ***  
+
+http://polycount.com/discussion/160890/long-term-personal-project-return-to-shadow-moses
+
+Currently they are working on character models, for a remake of the Return to Shadow Moses level from Metal Gear Solid.
+
+It's pretty realistic, similar in style to Uncharted, or the MGS games themselves. 
+
+"Great character model. Did you sculpt the clothing yourself or did you use marvelous designer to generate it?" 
+I assume Marvelous Generator is some sort of sculpting engine...but the word "generator" makes it seem as if the assets could be pre-made, to some extent? Either way, it's probably something related to modeling clothes. Which is cool, I didn't know anything like that existed!
+
+I think it's really, really good. Especially the very first image, the model looks fantastic. If it wasn't for the standard modeling t-pose I'd have thought it was an actual person. I can't even imagine the skill level needed to churn this stuff out at the rate they are. The replies seem to like it a lot as well. 
+
+(Michael Perez)
+
+***
