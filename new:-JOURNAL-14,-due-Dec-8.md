@@ -35,3 +35,16 @@ The game elements look low-poly models. The art reminds me of a Samurai Jack gam
 MODO. I’m guessing it’s a modeling tool and it deals with textures because the OP replied "For this project I'm still using Modo 6.01” to a comment. 
 
 I think the game art is fairly simple yet appealing. The graphics are intended to be simple because only one person is working on the graphics but I think the art worked out great. The levels are creative and the game seems self-explanatory. The replies also think the game looks interesting and fun. (Nick Zheng)
+
+***
+
+http://polycount.com/discussion/160361/ue4-desert-environment
+
+a) This person is making a desert environment; its purpose in a game would be the environment setting that the player interacts in.
+
+b) The art style leans towards high-poly photorealism. It resembles of Prince of Persia: Sands of Time and a few scenes in Indiana Jones: The Last Crusade due to the fact that both of them also take place in a desert environment.
+
+c) “I tried SD: made tesselation material and extruded bricks with height map, but I did not like the result - maybe I need more practice with this workflow.”
+I’m not sure what SD stands for, but based on what the person writes afterwards about tessellation material and extruding bricks with a height map, I can guess that it’s an acronym that has to do with detailing and repetition of an object like a brick or a tile.
+
+d) This is good game art, which is especially apparent towards the end of the thread, when the person posts images of what the environment looks like with the glowing blue magic stones. It’s been constructed with a lot of detailing (doors, arcs and trims, floor tiles). The other replies also think that it’s good game art, though there were some concerns about the scale of the environment and the initial default lightning that was overly harsh. (Fay Koh)
