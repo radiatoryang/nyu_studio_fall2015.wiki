@@ -25,3 +25,13 @@ I think it's really, really good. Especially the very first image, the model loo
 (Michael Perez)
 
 ***
+
+http://polycount.com/discussion/161425/power-hover-pseudo-low-poly-indiegame-about-hover-boarding-robots
+
+They are making an action game about hover boards, similar to the gameplay of Temple Run.
+
+The game elements look low-poly models. The art reminds me of a Samurai Jack game. 
+
+MODO. I’m guessing it’s a modeling tool and it deals with textures because the OP replied "For this project I'm still using Modo 6.01” to a comment. 
+
+I think the game art is fairly simple yet appealing. The graphics are intended to be simple because only one person is working on the graphics but I think the art worked out great. The levels are creative and the game seems self-explanatory. The replies also think the game looks interesting and fun. (Nick Zheng)
