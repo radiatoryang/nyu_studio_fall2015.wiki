@@ -112,3 +112,13 @@ They're making a new map for League of Legends, complete with environmental obje
 This art features handpainted textures combined with custom sculpted models, and reminds me of games like League of Legends itself, Torchlight, and Ratatouille.
 One of the replies says: "its looking nice but your contrasts and lumiance seem pretty off and there is a lot of potential left there. Try playing around with curves a bit or simple use a LUT if you are using a game engine." I'm assuming that the person means the lighting is off and did not represent the art well.
 I think it's pretty good game art as it fits what they are trying to do pretty well, and many of the replies agree with me. However, in terms of actual map design, I feel it has way too much going on for a RTS style game, which might influence the user's ability to see clearly. (Kong Huang)
+
+***
+
+http://polycount.com/discussion/157744/0012-nenadrifle
+
+They are making a model of a sci-fi-esque gun based on concept art made by Nenad Gojkovik. It has a distinct sci-fi feel tht would easily find itself in a futuristic shooter game.
+
+"Awesome. Maybe put it in marmoset viewer for us?" I'm not sure exactly what the marmoset viewer is, but i assume that it is some sort ofsoftware for displaying 3d models. 
+
+The game art looked plain at first, but after implementing input from comments, such as screws to give the model a sense of scale, varying the wear on the gun so that there are large scale wear as well as small scale, the model looks a lot more polished. (Andy Liu)
