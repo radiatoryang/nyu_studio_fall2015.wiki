@@ -10,6 +10,14 @@ d) is this good game art, or bad game art? what do the other replies think?
 ***
 add your response below      
 ***  
+http://polycount.com/discussion/156933/future-policewoman-wip
+a) The person is making a futuristic policewoman model. It could be an NPC and help the player or attack the player for committing a crime, or it could be the player character. 
+b)She kind of looks like Bayonetta to me because of the glasses, curves and skintight outfit. I think maybe it's realist. 
+c)The term "marmoset shaders" was used once or twice. A marmoset is a type of monkey, which doesn't seem very relevant here. They use this term when referring to hair and texture so maybe it has to do with hair textures or colors.
+d)Though I'm not really too fond of the outfit (a policewoman in thigh-high heels and a skirt?) the model still looks really good. I love the texturing, it looks like a more matte and heavier catsuit material. Her hair is pretty too. I agree with one of the commenters that the hip holster looks weird, it should be higher up. Another commenter said that her eyes are open too wide and she is too rigid, and while I don't know about the rigidity, I agree that the eyes look constantly spooked. The colors and armor look sci-fi, so they accomplished that well. Overall, I think it's great. 
+(Lucy Ungaro)
+
+***
 
 http://polycount.com/discussion/160890/long-term-personal-project-return-to-shadow-moses
 
