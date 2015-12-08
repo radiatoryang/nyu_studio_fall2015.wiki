@@ -50,7 +50,10 @@ I’m not sure what SD stands for, but based on what the person writes afterward
 d) This is good game art, which is especially apparent towards the end of the thread, when the person posts images of what the environment looks like with the glowing blue magic stones. It’s been constructed with a lot of detailing (doors, arcs and trims, floor tiles). The other replies also think that it’s good game art, though there were some concerns about the scale of the environment and the initial default lightning that was overly harsh. (Fay Koh)
 
 ***
+http://polycount.com/discussion/152151/needs-more-game-models-in-my-folio#latest
 
 a.) They’re making a real-time character model named Mad Sam. 
+
 b.) This is pretty high-poly modeling… kind of reminds me of team fortress 2 characters. 
+
 c.) "Gonna drop my last "sketch" in here also. Had a lot of fun working on this one. Learned about nano mesh and did some retopo in ZBrush for the first time. That Zmodeler brush really helps make the retopo workflow in ZBrush less painful."--I don’t know what “retopo” means. I guess it might have something to do with mesh topology?? Redoing it maybe? Not exactly sure… This is pretty good game art. A lot of the replies suggested redoing the face because it didn’t quite capture the same expression in the concept. Otherwise, modeling the body is pretty solid and the character is definitely memorable. (Jenny Jiao Hsia)
