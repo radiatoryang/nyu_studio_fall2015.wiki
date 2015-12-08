@@ -70,3 +70,12 @@ Robobear is making scifi art daily for the next month, not specifically for a ga
 Polyflow I'm guessing is along the lines of prototyping the overall shape of the model with basic shapes before delving into the details of the model. You can see this in some of the timelapse videos that are posted. A decent amount of time is spent playing around with basic shapes to get the right general feel of how the resulting model is going to look.
 
 Because Robobear is creating these pieces without a game in mind, I'm inclined to align the work as closer to concept art than to models that someone might actually use in a game.  Most games usually don't go into the same level of micro detail that is present in a lot of the models presented and the level of greeble and mini-details is pretty impressive to me. Some of the other replies seem to find issue with the models not standing out enough from their backgrounds, but most of the commenters seem to enjoy the modeling work. (Matthew Pon)
+
+***
+http://polycount.com/discussion/161994/ue4-hotel-environment
+They're working on a hotel-style environment in Unreal Engine 4. It looks like it doesn't have a specific purpose yet but obviously it could be used in a UE4 game.
+
+"All assets are my originals, I used some texture reference here and there but most of this is Quixel work with some tweaking." - I'm assuming Quixel is some modeling/texturing combo tool, like Zbrush maybe?
+
+Though clearly I'm not in a position to give a qualified opinion, it seems like solid art to me, although some in the thread believe it's pretty 'noisy'. I can understand their issue with that particular quality, as I would have probably gone for something a little more understated as well. (Brandon Saunders)
+***
