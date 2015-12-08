@@ -10,6 +10,13 @@ d) is this good game art, or bad game art? what do the other replies think?
 ***
 add your response below      
 ***  
+http://polycount.com/discussion/161782/cartoony-ice-cream-van
+This guy is converting a 2D image of a cartoon ice cream truck into 3D. The point is to make it for his cartoony zombie-slayer characters. 
+The art style is pretty minimalist, trading detailed models for smooth surfaces and “popping”  colors. I’m not sure if I’ve seen anything like it, but it looks just like the artwork from Lucy, Daughter of The Devil, a cartoon on Adult Swim. 
+“Separate Intersecting Geometry” - I’m assuming this means having objects (cubes, spheres, whatever) pass through each other without having their meshes combined.
+The responses never really got to the “goodness” of the art style, they were mainly concerned with the poly count. I think it is a nice art style, easy on the eyes with satisfyingly clashing colors. It creates a good tone for comedic or education kid games. OR like in this case, ironically innocent looking violence. 
+(Rameen Shafiee)
+***
 http://polycount.com/discussion/156933/future-policewoman-wip
 a) The person is making a futuristic policewoman model. It could be an NPC and help the player or attack the player for committing a crime, or it could be the player character. 
 b)She kind of looks like Bayonetta to me because of the glasses, curves and skintight outfit. I think maybe it's realist. 
