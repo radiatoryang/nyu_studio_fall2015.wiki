@@ -122,3 +122,10 @@ They are making a model of a sci-fi-esque gun based on concept art made by Nenad
 "Awesome. Maybe put it in marmoset viewer for us?" I'm not sure exactly what the marmoset viewer is, but i assume that it is some sort ofsoftware for displaying 3d models. 
 
 The game art looked plain at first, but after implementing input from comments, such as screws to give the model a sense of scale, varying the wear on the gun so that there are large scale wear as well as small scale, the model looks a lot more polished. (Andy Liu)
+
+***
+
+It’s some sweet ass crossbow with like 6 scopes and a freaking bayonet. It’s got that “old meets new this doesn’t make any sense but it’s cool” vibe going for it. It has a few axes on the side. Like all one the same side so they are extremely redundant. The art style is hard to describe. It’s almost realistic. The shininess, the roundness, and the ridiculousness make it like slightly cartoony. It reminds me of Counter Strike Global Offensive.
+
+In the thread, someone asked for the “high poly cage wires”. Turns out that this just means the wireframe of the version of the  model with higher number of polygons. The version that was posted wasn’t triangulated.
+(Samir Mohamed)
