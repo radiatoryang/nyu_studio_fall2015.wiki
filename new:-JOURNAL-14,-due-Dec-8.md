@@ -138,6 +138,7 @@ They are making a model of a sci-fi-esque gun based on concept art made by Nenad
 The game art looked plain at first, but after implementing input from comments, such as screws to give the model a sense of scale, varying the wear on the gun so that there are large scale wear as well as small scale, the model looks a lot more polished. (Andy Liu)
 
 ***
+http://polycount.com/discussion/162006/salamander-crossbow
 
 It’s some sweet ass crossbow with like 6 scopes and a freaking bayonet. It’s got that “old meets new this doesn’t make any sense but it’s cool” vibe going for it. It has a few axes on the side. Like all one the same side so they are extremely redundant. The art style is hard to describe. It’s almost realistic. The shininess, the roundness, and the ridiculousness make it like slightly cartoony. It reminds me of Counter Strike Global Offensive.
 
