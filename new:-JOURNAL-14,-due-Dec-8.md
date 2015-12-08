@@ -90,3 +90,10 @@ After that, the author responds with a whole new model based on the suggestion t
 I would say this is good art, especially after the revisions. I tend to like more cartoony styled visuals. It feels clean and the form is dynamic. Adds a sense of movement and excitement. 
 (Madeline Falacci)
 ***
+
+http://polycount.com/discussion/149722/league-of-legend-environment-fanart
+
+They're making a new map for League of Legends, complete with environmental objects and characters.
+This art features handpainted textures combined with custom sculpted models, and reminds me of games like League of Legends itself, Torchlight, and Ratatouille.
+One of the replies says: "its looking nice but your contrasts and lumiance seem pretty off and there is a lot of potential left there. Try playing around with curves a bit or simple use a LUT if you are using a game engine." I'm assuming that the person means the lighting is off and did not represent the art well.
+I think it's pretty good game art as it fits what they are trying to do pretty well, and many of the replies agree with me. However, in terms of actual map design, I feel it has way too much going on for a RTS style game, which might influence the user's ability to see clearly. (Kong Huang)
