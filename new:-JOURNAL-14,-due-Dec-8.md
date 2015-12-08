@@ -79,3 +79,14 @@ They're working on a hotel-style environment in Unreal Engine 4. It looks like i
 
 Though clearly I'm not in a position to give a qualified opinion, it seems like solid art to me, although some in the thread believe it's pretty 'noisy'. I can understand their issue with that particular quality, as I would have probably gone for something a little more understated as well. (Brandon Saunders)
 ***
+http://polycount.com/discussion/161782/cartoony-ice-cream-van
+
+The artist here is making a cartoonishly styled ice-cream van, presumably to serve as a set piece in the game where other things are in the same style. He used some vinyl figurines as the inspiration for the style. 
+
+One comment is "So you have a LOT of polygons going on in here, and I think you're going to be fighting those as you move forward with the detailing.  I know you said your assignment is 20k polys, but as it stands, you have a lot of polys that aren't doing anything.  They're not adding to the model or enhancing the silhouette much at all."
+
+After that, the author responds with a whole new model based on the suggestion that actually looks really nice. I'm not sure how the commenter would just look at the model and know what to say to make it better. Like, I wouldn't know how to name the problem as accurately as he did.
+
+I would say this is good art, especially after the revisions. I tend to like more cartoony styled visuals. It feels clean and the form is dynamic. Adds a sense of movement and excitement. 
+(Madeline Falacci)
+***
