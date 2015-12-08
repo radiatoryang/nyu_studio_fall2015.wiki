@@ -162,3 +162,13 @@ They are making what is possibly a Hero or enemy boss for an rpg.  It appears to
 I think this means that there was some vectoring or working with grey models.  People generally think this is good art especially the 2d art that is shown in one of the pics.  It looks good to me because it looks alive and seems to have character even though it's not even animated yet.
 
 --Rafael  
+
+***
+Abandoned Stockholm Environment
+
+http://polycount.com/discussion/149207/wip-abandoned-stockholm-environment
+
+a) An abandoned/dilapidated street-intersection, based on a mash-up of real architecture in Stockholm.
+b) Its pretty straightforward, just realism with a post-apocalyptic twist. But the post-apocalyptic twist is fairly tame, looks like its been very recently abandoned. Which I guess it resembles the feel of Songs from the Second Floor by Roy Andersson a little bit.
+c) There isn't much jargon in the thread, maybe just "visual noise", which I guess means unnecessary details that are overly attention-catching.
+d)People seemed supportive albeit not overly enthusiastic. I personally don't like it that much. I feel like apart from the Swedish lettering, the ambiance doesn't feel distinct in any way. It feels completely in-between a fancy Old-World-charm place and a third-tier city, with the result that it just feels generic and lacking mystique. (Aran Atsuo)
