@@ -75,6 +75,17 @@ c.) "Gonna drop my last "sketch" in here also. Had a lot of fun working on this 
 
 ***
 
+http://polycount.com/discussion/146330/fka-twigs-a-likeness-study
+
+a) The person is modeling a head in the likeness of musician FKA Twigs. In a game, it would serve as the head of a game character. And speaking personally, I would definitely play a game in which I could be FKA Twigs.
+b) The model is pretty high-poly and photo-realistic as far as I can tell. Considering they are trying to model a real person in a realistic way, it makes a lot of sense for it to be photo-realistic. As far as things it resembles stylistically, it reminds me of a wax figure that tries it's best to look like the person with something a bit off.
+c) One reply mentioned that at one point the SSS was really messed up, and that adjusting the scale to be smaller would be better. They mentioned the thickness of the skin and how it shouldn't be exactly to-scale as a real person's skin thickness, so I assumed SSS had something to do with the skin and how thick it is. I looked it up and it refers to subsurface scattering and how light passes through the skin, reflects, and comes out somewhere else. If the skin is too thick on the model, the SSS looks weird.
+d) Most of the posts are just talking about how some of the reference pics are from the wrong angle and thus, the person modeling is making her look kind of weird because of it. Someone else said they were white-washing her and ignoring her curviness and darker skin. I don't think the model is the best FKA Twigs likeness model ever, but yeah, I would totally be willing to play a game in which I play as her, especially if her face was animated. I imagine it would look cool-- but this person definitely wasn't trying to make a game model. (Aaron Keeth)
+
+
+
+***
+
 Scifi Things a Day
 
 http://polycount.com/discussion/161312/scifi-things-a-day
