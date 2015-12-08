@@ -153,3 +153,12 @@ This is a graveyard diorama project that the artist was working on in order to c
 I am not sure if this is 3d art jargon, but I wasn't sure what a "moodboard" or "ambient occlusion" were. I think ambient occlusion might be a technique that effects the environmental lighting in some way, because it was said by someone critiquing the work and telling the artist to include ambient occlusion so the piece would be easier to judge, so I feel that would mean fixing the lighting because the graveyard diorama was really dark. I feel a moodboard is probably the act of gathering materials and images for inspiration to evoke a particular style or concept for a project, but I have never heard it be used in relation to 3d modeling before, so I thought that was interesting. 
 
 I think the environment is good game art because it is detailed and appropriately eerie, but it is also a little bit generic. There is nothing that differentiates this graveyard from any other graveyard. The replies indicate that others liked the graveyard as well - most of the suggestions were to help make it more detailed, like adding damaged sections to the walls/pillars/fences, and reducing the noise by going over it with a flat brush or polish brush to smooth out some of the areas. (Mila Mikhitarova) 
+
+***
+
+http://polycount.com/discussion/comment/2310326#Comment_2310326
+They are making what is possibly a Hero or enemy boss for an rpg.  It appears to be a very cartoony or anime style mixed with medieval elements.  It reminds me of something from kingdom hearts or from league of legends.
+"I am rendering this one in the original marmoset, using the line feature. I usually use it to test the flat colors without normals before putting normals on in the second marmoset."
+I think this means that there was some vectoring or working with grey models.  People generally think this is good art especially the 2d art that is shown in one of the pics.  It looks good to me because it looks alive and seems to have character even though it's not even animated yet.
+
+--Rafael  
