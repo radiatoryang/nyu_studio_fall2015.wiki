@@ -28,7 +28,9 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
 # FINAL DELIVERABLE
-due a week after the last day of class
+- the last day of class is 12/15 (no thursday class next week)
+- last day of class: informal presentations of your project, demo and discuss
+- final deliverable (individual + group) is due a week after the last day of class (12/22)
 
 ### (individual) >>> send this as a Slack private message
 - document your tasks (at least 1 of each)
