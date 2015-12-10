@@ -27,6 +27,32 @@ Maya notes:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# FINAL DELIVERABLE
+due a week after the last day of class
+
+### (individual) >>> send this as a Slack private message
+- document your tasks (at least 1 of each)
+- CODE: what did you code?
+- DESIGN: what vars did you tune? what did you build in the Unity editor?
+- ASSET: 3d model? sounds? images?
+
+- peer assessment, foreach ( group member)... 2 positive things / contributions, 2 things they need improvement on
+
+- let me know if you want personal feedback
+
+### (group) 
+- publicly accessible web page (itch.io)... with game title, group members, 1 paragraph description, 1 screenshot, windows / osx standalone builds
+- group post-partum (post-mortem) >>> a wiki page on Github... tell us the general story of dev (100-300 words) + say 3 things that went right, 3 things that went wrong (try not to assign blame to a person, just say what happened)
+
+***
+ADD LINKS TO YOUR PROJECT ITCH.IO PAGE + GITHUB REPO
+***
+
+   
+  
+
+     
+
 # WEEK 14
 
 ### final presentations in 2 weeks! we are going into FEATURE-LOCK and CONTENT-LOCK next week
