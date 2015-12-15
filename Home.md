@@ -43,7 +43,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - let me know if you want personal feedback
 
 ### (group) 
-- publicly accessible web page (itch.io)... with game title, group members, 1 paragraph description, 1 screenshot, windows / osx standalone builds
+- publicly accessible web page (itch.io)... with game title, group members, 1 paragraph description, 1 screenshot, links to download windows and osx standalone builds in separate ZIP files
 - group post-partum (post-mortem) >>> a wiki page on Github... tell us the general story of dev (100-300 words) + say 3 things that went right, 3 things that went wrong (try not to assign blame to a person, just say what happened)
 
 ***
