@@ -40,11 +40,11 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 - peer assessment, foreach ( group member)... 2 positive things / contributions, 2 things they need improvement on
 
-- let me know if you want personal feedback
+- let me know if you want to receive personal feedback; if you don't say anything, I won't send you any
 
 ### (group) 
 - publicly accessible web page (itch.io)... with game title, group members, 1 paragraph description, 1 screenshot, links to download windows and osx standalone builds in separate ZIP files
-- group post-partum (post-mortem) >>> a wiki page on Github... tell us the general story of dev (100-300 words) + say 3 things that went right, 3 things that went wrong (try not to assign blame to a person, just say what happened)
+- group post-partum (post-mortem) >>> a wiki page on your group's Github page... tell us the general story of dev (100-300 words) + say 3 things that went right, 3 things that went wrong (try not to assign blame to a person, just say what happened)
 
 ***
 ADD LINKS TO YOUR PROJECT ITCH.IO PAGE + GITHUB REPO
