@@ -50,7 +50,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ADD LINKS TO YOUR PROJECT ITCH.IO PAGE + GITHUB REPO
 ***
 http://lucyu.itch.io/party-pooper 
-https://github.com/neemar/Final-Project(Aran, Lea, Lucy, Nick, Rameen)
+https://github.com/neemar/Final-Project
+(Aran, Lea, Lucy, Nick, Rameen)
 *** 
 
    
