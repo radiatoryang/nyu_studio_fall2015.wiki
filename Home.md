@@ -53,7 +53,10 @@ http://lucyu.itch.io/party-pooper
 https://github.com/neemar/Final-Project
 (Aran, Lea, Lucy, Nick, Rameen)
 *** 
-
+http://teammilktoast.itch.io/pool-party-pummel
+https://github.com/cutedork/ActualFinalProj
+(Madeline, Aaron, Kong, Jenny)
+***
    
   
 
