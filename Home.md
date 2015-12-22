@@ -57,8 +57,8 @@ http://teammilktoast.itch.io/pool-party-pummel |
 https://github.com/cutedork/ActualFinalProj |
 (Madeline, Aaron, Kong, Jenny)
 ***
-http://runrunrambit.itch.io/run-run-rambit
-https://github.com/hatsuna/GameDevFinal/wiki/POST-PARTUM-:~)  
+http://runrunrambit.itch.io/run-run-rambit | 
+https://github.com/hatsuna/GameDevFinal/wiki/POST-PARTUM-:~)  | 
 (Rafael, Matt, Michael, Brandon)
 ***
   
