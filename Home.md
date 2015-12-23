@@ -62,8 +62,9 @@ https://github.com/hatsuna/GameDevFinal/wiki/POST-PARTUM-:~)  |
 (Rafael, Matt, Michael, Brandon)
 ***
   
-
-     
+http://supernaturalsleepover.itch.io/supernatural-sleepover |
+https://github.com/SamirMohamedCS/GDSFinal |
+(Mila, Fay, Andy, Samir)     
 
 # WEEK 14
 
